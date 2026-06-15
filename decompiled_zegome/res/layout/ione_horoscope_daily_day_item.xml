@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/skype" android:id="@id/ione_horoscope_daily_title_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:shadowColor="#ff000000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="10.0dp">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/ione_horoscope_daily_item_im" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:src="@drawable/zegome_gome_icon" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="start" android:id="@id/ione_horoscope_daily_item_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_toRightOf="@id/ione_horoscope_daily_item_im" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" android:layout_toEndOf="@id/ione_horoscope_daily_item_im" />
+    </RelativeLayout>
+</LinearLayout>

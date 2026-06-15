@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_v2" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/header_height_min">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2_dp" android:textColor="@color/white" android:gravity="center" android:id="@id/ngaytot_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Xem Ngày Đẹp" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" app:useStroke="true" />
+        </RelativeLayout>
+        <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ngaytot_layout_duration" android:paddingLeft="15.0dp" android:paddingTop="6.0dp" android:paddingRight="15.0dp" android:paddingBottom="6.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h4_dp" android:textStyle="bold" android:textColor="@color/black_80" android:id="@id/ngaytot_tv_from_solar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="23 THÁNG 7, 2020" android:textAllCaps="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h4_dp" android:textColor="@color/black_50" android:id="@id/ngaytot_tv_from_lunar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="3/6 Canh Tý" app:fontName="@string/font_times_italic" app:useFont="true" />
+            </LinearLayout>
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:src="@null" android:scaleX="-1.0" app:tint="@color/green_500" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h4_dp" android:textStyle="bold" android:textColor="@color/black_80" android:id="@id/ngaytot_tv_to_solar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="22 THÁNG 8, 2020" android:textAllCaps="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h4_dp" android:textColor="@color/black_50" android:id="@id/ngaytot_tv_to_lunar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="4/7 Canh Tý" app:fontName="@string/font_times_italic" app:useFont="true" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="0.8000001dp" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/bottom_view_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <View android:id="@id/banner_ad_container_divider_line" android:background="@color/silver" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                <FrameLayout android:id="@id/banner_ad_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <View android:layout_width="match_parent" android:layout_height="0.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_view_container">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="#40ffffff" android:layout_width="match_parent" android:layout_height="36.0dp">
+                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h5_dp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_width="140.0dp" android:layout_height="match_parent" android:text="Năm sinh (ÂL)" android:textAllCaps="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                    <View android:background="@color/white" android:layout_width="0.8000001dp" android:layout_height="match_parent" />
+                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h5_dp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_width="140.0dp" android:layout_height="match_parent" android:text="Thời gian" android:textAllCaps="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                </LinearLayout>
+                <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="0.8000001dp" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <RelativeLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingStart="0.0dp" android:paddingEnd="10.0dp">
+                        <com.zegome.support.widget.roll.ZVnDateRollView android:id="@id/ngaytot_roll_born_year" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true" app:roll_calendar_type="year" app:roll_height="120.0dp" app:roll_text_size="18" app:roll_year_width="120.0dp" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingStart="10.0dp" android:paddingEnd="0.0dp">
+                        <com.zegome.support.widget.roll.ZSimpleRollView android:id="@id/ngaytot_roll_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentStart="true" app:roll_height="120.0dp" app:roll_items="@array/ngaytot_duration" app:roll_text_size="15" app:roll_width="120.0dp" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="5.0dp">
+                    <TextView android:textSize="@dimen/text_size_h3_dp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/ngaytot_bt_submit" android:background="@drawable/bt_default" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="200.0dp" android:minHeight="40.0dp" android:text="Xem kết quả" android:textAllCaps="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                    <ImageView android:layout_gravity="end|top" android:id="@id/item_feature_im_vip" android:padding="2.0dp" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_rewarded_video" />
+                </FrameLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="vertical" android:id="@id/ngaytot_layout_warning" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="0.8000001dp" />
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h5_dp" android:textColor="@color/white_80" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kết quả tính toán dựa trên nhiều tài liệu và chỉ mang tính tham khảo. Bạn phải cân nhắc kỹ trước khi áp dụng cho công việc của mình." app:fontName="@string/font_times" app:useFont="true" />
+                        <LinearLayout android:orientation="vertical" android:id="@id/ngaytot_layout_result_overview" android:layout_width="match_parent" android:layout_height="match_parent">
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="#40ffffff" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <com.zegome.support.widget.CircleImageView android:gravity="center" android:id="@id/ngaytot_im_job_type" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/ic_ngaytot_khaitruong" app:civ_border_color="@color/white" app:civ_border_width="1.0dp" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3_dp" android:textColor="@color/white" android:id="@id/ngaytot_tv_result" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tìm thấy 4 Ngày Tốt để Đổ Trần" app:fontName="@string/font_times" app:useFont="true" />
+                                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h4_dp" android:textColor="@color/white_80" android:id="@id/ngaytot_tv_duration" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="(23/7/2020 ~ 22/8/2020)" app:fontName="@string/font_times_italic" app:useFont="true" />
+                                </LinearLayout>
+                            </LinearLayout>
+                            <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="0.8000001dp" />
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/ngaytot_recyclerview" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="ifContentScrolls" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/ngaytot_layout_overlay_fragment" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/fragment_ads_hub" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/fragment_adfly" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center|top" android:layout_gravity="center|top" android:orientation="vertical" android:background="@drawable/bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ScrollView android:id="@id/svContentScroller" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp">
+            <LinearLayout android:gravity="top" android:orientation="vertical" android:id="@id/rlMainLichThang" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <include android:id="@id/topCalendar" android:layout_width="match_parent" android:layout_height="55.0dp" layout="@layout/month_top_frame" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+                    <View android:background="#824300" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                    <View android:background="#ff4d38" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/titleDay" android:background="@color/cGridTitleBG" android:padding="1.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="T2" android:layout_weight="1.0" style="@style/regular_white" />
+                    <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="T3" android:layout_weight="1.0" style="@style/regular_white" />
+                    <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="T4" android:layout_weight="1.0" style="@style/regular_white" />
+                    <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="T5" android:layout_weight="1.0" style="@style/regular_white" />
+                    <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="T6" android:layout_weight="1.0" style="@style/regular_white" />
+                    <TextView android:textColor="#8a1010" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="T7" android:layout_weight="1.0" style="@style/regular_white" />
+                    <TextView android:textColor="#ff0000" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CN" android:layout_weight="1.0" style="@style/regular_white" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <View android:background="#843500" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                    <View android:background="#ff8d51" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                </LinearLayout>
+                <vn.weplay.lichvannien.custom.ExpandableHeightGridView android:layout_gravity="fill_horizontal" android:id="@id/gridDaysInMonth" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:horizontalSpacing="1.0dp" android:verticalSpacing="1.0dp" android:numColumns="7" android:fadeScrollbars="true" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/llMonthButtonTop" android:padding="@dimen/month_text_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_5dp" android:layout_marginTop="@dimen/space_5dp" android:layout_marginRight="@dimen/space_5dp">
+                    <Button android:textSize="16.0dp" android:textColor="@color/color_dark_blue" android:gravity="center" android:layout_gravity="right|top" android:background="@drawable/button_bg_selector" android:paddingLeft="5.0dp" android:paddingTop="2.0dp" android:paddingRight="5.0dp" android:paddingBottom="3.0dp" android:layout_width="130.0dp" android:layout_height="36.0dp" android:layout_marginRight="10.0dp" android:text="Xem lịch ngày" android:onClick="onClickMonthViewDate" />
+                    <ImageView android:id="@id/ivMonthMoveDown" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginLeft="@dimen/space_5dp" android:layout_marginRight="@dimen/space_5dp" android:src="@drawable/ic_down" android:onClick="onClickMonthButtonDown" />
+                    <Button android:textSize="16.0dp" android:textColor="@color/color_dark_blue" android:gravity="center" android:layout_gravity="right|top" android:background="@drawable/button_bg_selector" android:paddingLeft="5.0dp" android:paddingTop="2.0dp" android:paddingRight="5.0dp" android:paddingBottom="3.0dp" android:layout_width="130.0dp" android:layout_height="36.0dp" android:layout_marginLeft="10.0dp" android:text="Thêm ghi chú" android:onClick="onClickMonthWriteNote" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:background="@drawable/round_month_frame" android:padding="@dimen/month_text_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_5dp" android:layout_marginTop="4.0dp" android:layout_marginRight="@dimen/space_5dp">
+                    <TextView android:textSize="@dimen/text_size_15" android:gravity="center" android:id="@id/tvCurrDayOfWeek" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="xx" style="@style/shaddow_regular_white" />
+                    <TextView android:textSize="@dimen/text_size_15" android:gravity="center" android:id="@id/tvDateDetailNgayAL" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="yy" style="@style/shaddow_regular_cyan" />
+                    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/llZodiacDay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tvDateDetailCanChi" android:layout_centerHorizontal="true">
+                        <ImageView android:gravity="right|top" android:layout_gravity="right|top" android:id="@id/imgZodiacDay1" android:layout_width="@dimen/space_13dp" android:layout_height="@dimen/space_13dp" android:layout_marginTop="@dimen/space_8dp" android:layout_marginRight="@dimen/space_3dp" android:src="@drawable/star_yellow" />
+                        <TextView android:textSize="@dimen/text_size_15" android:textColor="#ffff00" android:id="@id/tvZodiacDay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dp" android:text="x14" style="@style/shaddow_regular_cyan" />
+                        <ImageView android:gravity="left|top" android:layout_gravity="left|top" android:id="@id/imgZodiacDay2" android:layout_width="@dimen/space_13dp" android:layout_height="@dimen/space_13dp" android:layout_marginLeft="@dimen/space_3dp" android:layout_marginTop="@dimen/space_8dp" android:src="@drawable/star_dark" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/llDateDetail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+                    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/content_date_detail" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/llMonthButtonsBottom" android:padding="@dimen/month_text_padding" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_5dp" android:layout_marginTop="@dimen/space_5dp" android:layout_marginRight="@dimen/space_5dp" android:layout_marginBottom="@dimen/space_10dp">
+                    <Button android:textSize="15.0dp" android:textColor="@color/color_dark_blue" android:gravity="center" android:layout_gravity="right|top" android:background="@drawable/button_bg_selector" android:paddingLeft="5.0dp" android:paddingTop="2.0dp" android:paddingRight="5.0dp" android:paddingBottom="3.0dp" android:layout_width="130.0dp" android:layout_height="36.0dp" android:layout_marginRight="5.0dp" android:text="Xem lịch ngày" android:onClick="onClickMonthViewDate" />
+                    <ImageView android:id="@id/ivMonthMoveUp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginLeft="@dimen/space_5dp" android:layout_marginRight="@dimen/space_5dp" android:src="@drawable/ic_up" android:onClick="onClickMonthButtonUp" />
+                    <Button android:textSize="@dimen/text_size_15" android:textColor="@color/color_dark_blue" android:gravity="center" android:layout_gravity="right|top" android:background="@drawable/button_bg_selector" android:paddingLeft="5.0dp" android:paddingTop="2.0dp" android:paddingRight="5.0dp" android:paddingBottom="3.0dp" android:layout_width="130.0dp" android:layout_height="36.0dp" android:layout_marginLeft="5.0dp" android:text="Thêm ghi chú" android:onClick="onClickMonthWriteNote" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</RelativeLayout>

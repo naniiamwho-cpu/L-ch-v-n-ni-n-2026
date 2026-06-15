@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Navigate home</string>
+    <string name="abc_action_bar_up_description">Navigate up</string>
+    <string name="abc_action_menu_overflow_description">More options</string>
+    <string name="abc_action_mode_done">Done</string>
+    <string name="abc_activity_chooser_view_see_all">See all</string>
+    <string name="abc_activitychooserview_choose_application">Choose an app</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Search…</string>
+    <string name="abc_searchview_description_clear">Clear query</string>
+    <string name="abc_searchview_description_query">Search query</string>
+    <string name="abc_searchview_description_search">Search</string>
+    <string name="abc_searchview_description_submit">Submit query</string>
+    <string name="abc_searchview_description_voice">Voice search</string>
+    <string name="abc_shareactionprovider_share_with">Share with</string>
+    <string name="abc_shareactionprovider_share_with_application">Share with %s</string>
+    <string name="abc_toolbar_collapse_description">Collapse</string>
+    <string name="ad_attribution">QC</string>
+    <string name="ad_rewarded_asking_button1">Xem ngay</string>
+    <string name="ad_rewarded_asking_button2">Thoát</string>
+    <string name="ad_rewarded_asking_delay">Video sẽ mở sau %1$s giây.</string>
+    <string name="ad_rewarded_asking_message">"Xem video quảng cáo để nhận
+phần thưởng mở khoá nội dung."</string>
+    <string name="ad_rewarded_dismissed1">"Chưa mở khoá được nội dung. 
+Bạn vui lòng thử lại sau."</string>
+    <string name="ad_rewarded_dismissed2">"Chưa mở khoá được nội dung. 
+Bạn vui lòng thử lại."</string>
+    <string name="ad_rewarded_error1">"Lỗi tải video.
+Bạn vui lòng thử lại sau."</string>
+    <string name="ad_rewarded_error2">"Lỗi tải video.
+Bạn vui lòng thử lại."</string>
+    <string name="ad_rewarded_interstitial_inform">"Nhận phần thưởng
+để mở khoá nội dung"</string>
+    <string name="ad_rewarded_loading">Loading...</string>
+    <string name="ad_rewarded_loading_delay">Loading (%1$s) ...</string>
+    <string name="androidx_startup">androidx.startup</string>
+    <string name="app_name">Lịch VN 2026</string>
+    <string name="bach_ky">Bách kỵ</string>
+    <string name="bad_star">Sao xấu:</string>
+    <string name="bg_package">Chọn hình nền</string>
+    <string name="biorhythm">Nhịp sinh học</string>
+    <string name="biorhythm_infor">Tìm hiểu Nhịp sinh học</string>
+    <string name="biorhythm_select">"Xem nhịp sinh học
+trong 30 ngày tới"</string>
+    <string name="biorhythm_title">"Chọn ngày sinh của bạn 
+theo Dương lịch:"</string>
+    <string name="boi">BÓI</string>
+    <string name="boi_ngay">Bói ngày</string>
+    <string name="caution_info">Dữ liệu của ứng dụng được sưu tầm từ nhiều nguồn khác nhau, chỉ mang tính chất tham khảo.</string>
+    <string name="common_google_play_services_enable_button">Enable</string>
+    <string name="common_google_play_services_enable_text">"%1$s won't work unless you enable Google Play services."</string>
+    <string name="common_google_play_services_enable_title">Enable Google Play services</string>
+    <string name="common_google_play_services_install_button">Install</string>
+    <string name="common_google_play_services_install_text">"%1$s won't run without Google Play services, which are missing from your device."</string>
+    <string name="common_google_play_services_install_title">Get Google Play services</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play services availability</string>
+    <string name="common_google_play_services_notification_ticker">Google Play services error</string>
+    <string name="common_google_play_services_unknown_issue">%1$s is having trouble with Google Play services. Please try again.</string>
+    <string name="common_google_play_services_unsupported_text">"%1$s won't run without Google Play services, which are not supported by your device."</string>
+    <string name="common_google_play_services_update_button">Update</string>
+    <string name="common_google_play_services_update_text">"%1$s won't run unless you update Google Play services."</string>
+    <string name="common_google_play_services_update_title">Update Google Play services</string>
+    <string name="common_google_play_services_updating_text">"%1$s won't run without Google Play services, which are currently updating."</string>
+    <string name="common_google_play_services_wear_update_text">New version of Google Play services needed. It will update itself shortly.</string>
+    <string name="common_open_on_phone">Open on phone</string>
+    <string name="common_signin_button_text">Sign in</string>
+    <string name="common_signin_button_text_long">Sign in with Google</string>
+    <string name="contentDescription">description</string>
+    <string name="copy_toast_msg">Link copied to clipboard</string>
+    <string name="danh_ngon">"Danh ngôn
+cuộc sống"</string>
+    <string name="day_bachduong">21/3 - 19/4</string>
+    <string name="day_baobinh">20/1 - 18/2</string>
+    <string name="day_bocap">24/10 - 22/11</string>
+    <string name="day_cugiai">22/6 - 22/7</string>
+    <string name="day_kimnguu">20/4 - 20/5</string>
+    <string name="day_maket">22/12 - 19/1</string>
+    <string name="day_nhanma">23/11 - 21/12</string>
+    <string name="day_songngu">19/2 - 20/3</string>
+    <string name="day_songtu">21/5 - 21/6</string>
+    <string name="day_sutu">23/7 - 22/8</string>
+    <string name="day_thienbinh">23/9 - 23/10</string>
+    <string name="day_to_go_out">1. Ngày xuất hành theo Khổng Minh:</string>
+    <string name="day_xunu">23/8 - 22/9</string>
+    <string name="default_web_client_id">1002613134743-ki5ivdl5uv1iukq07bts131f2hf27qsk.apps.googleusercontent.com</string>
+    <string name="direction_to_go_out">Hướng Xuất hành</string>
+    <string name="email">Email góp ý</string>
+    <string name="fallback_menu_item_copy_link">Copy link</string>
+    <string name="fallback_menu_item_open_in_browser">Open in browser</string>
+    <string name="fallback_menu_item_share_link">Share link</string>
+    <string name="firebase_database_url">https://lich-van-nien-android.firebaseio.com</string>
+    <string name="footer_copyright">(C) 2014 - 2026 WePlay</string>
+    <string name="full_app_name">Lịch Vạn Niên 2026</string>
+    <string name="gcm_defaultSenderId">1002613134743</string>
+    <string name="gift_fb_app_id">1527144800878739</string>
+    <string name="gift_quotation_title">\"RANH\" NGÔN</string>
+    <string name="gift_sms_category_title">THỂ LOẠI SMS</string>
+    <string name="gift_sms_title">SMS KÝ TỰ</string>
+    <string name="gift_title">ỨNG DỤNG HAY</string>
+    <string name="going_out">Lịch xuất hành</string>
+    <string name="good_bad_star">Sao tốt xấu</string>
+    <string name="good_star">Sao tốt:</string>
+    <string name="google_api_key">AIzaSyB146EFnlq002GQesF-zV9BFhfbAXNkkg4</string>
+    <string name="google_app_id">1:1002613134743:android:9e3e2cb28ac5f292</string>
+    <string name="google_crash_reporting_api_key">AIzaSyB146EFnlq002GQesF-zV9BFhfbAXNkkg4</string>
+    <string name="google_storage_bucket">lich-van-nien-android.appspot.com</string>
+    <string name="guitang">Bạn muốn gửi tặng ứng dụng này tới những người thân yêu?</string>
+    <string name="horo_1">Chọn cung hoàng đạo của mình để biết</string>
+    <string name="horo_2">những bí mật của ngày hôm nay nhé</string>
+    <string name="horoscope">Tử vi trọn đời</string>
+    <string name="horoscope_intro">Lưu ý: Dữ liệu tử vi chủ yếu mang tính tham khảo. Bạn cần cân nhắc kỹ trước khi áp dụng thực tế.</string>
+    <string name="horoscope_select">Xem tử vi trọn đời</string>
+    <string name="horoscope_title">TỬ VI TRỌN ĐỜI</string>
+    <string name="horoscope_title_exp">Chọn GIỚI TÍNH và NGÀY SINH (dương lịch)</string>
+    <string name="horoscope_year">Tử vi 2026</string>
+    <string name="hour_to_go_out">2. Giờ xuất hành theo Lý Thuần Phong:</string>
+    <string name="hs_year_select">Xem tử vi 2026</string>
+    <string name="hs_year_title">TỬ VI 2026</string>
+    <string name="info_data">Lưu ý: các dữ liệu chủ yếu dùng để tham khảo.</string>
+    <string name="info_data_short">Các dữ liệu chủ yếu dùng để tham khảo.</string>
+    <string name="info_email">Email: lichvn@weplay.vn</string>
+    <string name="info_refer">Chức năng tính lịch âm được cài đặt theo thuật toán VietCalendar của tác giả Hồ Ngọc Đức.</string>
+    <string name="info_version">Version 5.0</string>
+    <string name="infor">Thông tin</string>
+    <string name="ket_qua">Kết quả</string>
+    <string name="khuon_mat">Khuôn mặt</string>
+    <string name="label">"Giải mã tính cách, tâm hồn và 
+ nhân duyên của bạn"</string>
+    <string name="menu_change_date">Đổi ngày</string>
+    <string name="menu_detail">Chi tiết</string>
+    <string name="menu_month">Lịch tháng</string>
+    <string name="menu_pray">Văn khấn</string>
+    <string name="menu_today">Hôm nay</string>
+    <string name="meovat">MẸO VẶT</string>
+    <string name="meovat_do_dien">Đồ điện</string>
+    <string name="meovat_lam_dep">Làm đẹp</string>
+    <string name="meovat_luu_y">Lưu ý: Dữ liệu được thu thập từ nhiều nguồn khác nhau, tác dụng và hiệu quả có thể không được chuẩn xác 100%. Các bạn cân nhắc khi áp dụng.</string>
+    <string name="meovat_nau_an">Nấu ăn</string>
+    <string name="meovat_noi_that">Nội thất</string>
+    <string name="meovat_sinh_vat_canh">Sinh vật cảnh</string>
+    <string name="meovat_suc_khoe">Sức khoẻ</string>
+    <string name="meovat_thoi_trang">Thời trang</string>
+    <string name="meovat_trai_cay">Trái cây</string>
+    <string name="meovat_van_phong">Văn phòng</string>
+    <string name="meovat_ve_sinh">Vệ sinh</string>
+    <string name="message_dialog_boicung">Ngày sinh theo dương lịch</string>
+    <string name="more_app_title">Giới thiệu ứng dụng</string>
+    <string name="more_apps_title">DANH SÁCH ỨNG DỤNG</string>
+    <string name="morong">MỞ RỘNG</string>
+    <string name="nam_sau">Nam mặt sau</string>
+    <string name="nam_truoc">Nam mặt trước</string>
+    <string name="name_bachduong">Bạch Dương</string>
+    <string name="name_baobinh">Bảo Bình</string>
+    <string name="name_bocap">Bọ Cạp</string>
+    <string name="name_cugiai">Cự Giải</string>
+    <string name="name_kimnguu">Kim Ngưu</string>
+    <string name="name_maket">Ma Kết</string>
+    <string name="name_nhanma">Nhân mã</string>
+    <string name="name_songngu">Song Ngư</string>
+    <string name="name_songtu">Song Tử</string>
+    <string name="name_sutu">Sư Tử</string>
+    <string name="name_thienbinh">Thiên Bình</string>
+    <string name="name_xunu">Xử Nữ</string>
+    <string name="native_body">Body</string>
+    <string name="native_headline">Headline</string>
+    <string name="native_media_view">Media View</string>
+    <string name="notifications_permission_confirm">Allow</string>
+    <string name="notifications_permission_decline">"Don't allow"</string>
+    <string name="notifications_permission_title">Allow app to send you notifications?</string>
+    <string name="nu_sau">Nữ mặt sau</string>
+    <string name="nu_truoc">Nữ mặt trước</string>
+    <string name="offline_notification_text">Tap to open ad</string>
+    <string name="offline_notification_title">View the ad you saved when you were offline</string>
+    <string name="offline_opt_in_confirm">OK</string>
+    <string name="offline_opt_in_confirmation">"You'll get a notification with the link when you're back online"</string>
+    <string name="offline_opt_in_decline">No thanks</string>
+    <string name="offline_opt_in_message">"We'll send you a notification with a link to the advertiser site."</string>
+    <string name="offline_opt_in_title">"Open ad when you're back online."</string>
+    <string name="other_apps">Ứng dụng khác</string>
+    <string name="project_id">lich-van-nien-android</string>
+    <string name="question_and_answer">Hỏi đáp</string>
+    <string name="result_boicung"><u>Bạn thuộc cung:</u></string>
+    <string name="s1">Save image</string>
+    <string name="s2">Allow Ad to store image in Picture gallery?</string>
+    <string name="s3">Accept</string>
+    <string name="s4">Decline</string>
+    <string name="s5">Create calendar event</string>
+    <string name="s6">Allow Ad to create a calendar event?</string>
+    <string name="s7">Test Ad</string>
+    <string name="sHaveNetworkToContinue">Bạn cần có kết nối Internet để tiếp tục.</string>
+    <string name="search_menu_title">Search</string>
+    <string name="setting">Cài đặt</string>
+    <string name="setting0115">Nhắc ngày 01 và 15 Âm lịch.</string>
+    <string name="settingColorCustomize">Tuỳ chỉnh màu sắc màn hình chính.</string>
+    <string name="settingDefault">Trạng thái mặc định</string>
+    <string name="settingFamousEvent">Nhắc sự kiện đặc biệt trong năm (14/2, 08/3, 30/4, 20/11, 10/3 ÂL, 23/12 ÂL,...)</string>
+    <string name="settingHideSystemBar">Ẩn thanh trạng thái hệ thống (dưới đáy màn hình).</string>
+    <string name="settingIntro" />
+    <string name="settingMonthStarting">Mở lịch tháng ngay khi khởi động ứng dụng.</string>
+    <string name="settingNotificationWithSound">Có âm thanh khi nhắc lịch</string>
+    <string name="settingNotificationWithVibration">Có rung khi nhắc lịch</string>
+    <string name="settingQuitMethod">"Thoát ứng dụng bằng nhấn 'back' 2 lần."</string>
+    <string name="settingRemoveAdv">Gỡ bỏ quảng cáo.</string>
+    <string name="settingShowCity">Có tên địa danh dưới icon thời tiết.</string>
+    <string name="settingShowNote">Hiển thị ghi chú thay cho danh ngôn (nếu là ngày có ghi chú).</string>
+    <string name="settingShowVote">Hiện button \"Đánh giá...\" khi thoát ứng dụng.</string>
+    <string name="settingShowWeather">Hiển thị icon thời tiết.</string>
+    <string name="settingShowZodiacDay">Hiển thị ngày hoàng đạo, hắc đạo.</string>
+    <string name="settingSizeOfSolarDay">Chọn cỡ chữ của ngày dương lịch.</string>
+    <string name="settingTimeZone">Múi giờ GMT (không lấy theo múi giờ của hệ thống)</string>
+    <string name="settingTodayEnable">"Hiển thị icon 'Hôm nay' ở màn hình chính (phía trên đỉnh)."</string>
+    <string name="settingWidgetTimerStyle">Kiểu hiển thị đồng hồ Widget:</string>
+    <string name="settingZodiacHour">Hiển thị giờ hoàng đạo.</string>
+    <string name="sharing">Chia sẻ</string>
+    <string name="slide_menu">MENU</string>
+    <string name="sms_doc">SMS Độc</string>
+    <string name="solar_terms">Tiết khí</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="strNoInternet">"Không có kết nối mạng.
+Bạn hãy đảm bảo truy cập Internet ổn định rồi thử lại."</string>
+    <string name="strWeatherCoorAsking">"Địa danh không tồn tại.
+Bạn hãy dùng tính năng định vị GPS để xác định vị trí."</string>
+    <string name="strWeatherCopyright">(Nguồn dữ liệu thời tiết: OpenWeatherMap)</string>
+    <string name="strWeatherExplain">(Ví dụ: \"Hội An, VN\", \"Vũng Tàu, VN\",...)</string>
+    <string name="strWeatherSelectFromList">Hoặc chọn:</string>
+    <string name="strWeatherTitleToChangeLocation">Nhập tìm địa điểm khác:</string>
+    <string name="str_28_stars">Nhị Thập Bát Tú</string>
+    <string name="str_acc_btn_exit">Thoát</string>
+    <string name="str_acc_btn_login">Đăng nhập</string>
+    <string name="str_acc_btn_ok">OK</string>
+    <string name="str_acc_btn_register">Đăng ký</string>
+    <string name="str_acc_del_done">Xóa tài khoản thành công!</string>
+    <string name="str_acc_delete_title">XÓA TÀI KHOẢN</string>
+    <string name="str_acc_doing_delete">Đang thực hiện xóa</string>
+    <string name="str_acc_doing_login">Đang thực hiện đăng nhập</string>
+    <string name="str_acc_doing_register">Đang thực hiện đăng ký</string>
+    <string name="str_acc_email_hint">(Nhập địa chỉ email)</string>
+    <string name="str_acc_email_using">"Bạn đã đăng nhập với email:
+"</string>
+    <string name="str_acc_error_no_email">Chưa có email. Bạn vui lòng nhập email vào ô soạn thảo.</string>
+    <string name="str_acc_error_no_pass">Chưa có mật khẩu.</string>
+    <string name="str_acc_error_wrong_email">Email không đúng, vui lòng nhập lại.</string>
+    <string name="str_acc_login_done">"CHÚC MỪNG BẠN!
+ĐĂNG NHẬP THÀNH CÔNG!"</string>
+    <string name="str_acc_login_suggestion">"Đăng nhập hệ thống để
+ lưu trữ dữ liệu ghi chú an toàn hơn."</string>
+    <string name="str_acc_login_title">ĐĂNG NHẬP</string>
+    <string name="str_acc_no_goback">Không, quay lại</string>
+    <string name="str_acc_operator_name">Tính giá trị:</string>
+    <string name="str_acc_pass_6chars">Mật khẩu cần ít nhất 6 ký tự.</string>
+    <string name="str_acc_pass_hint">(Nhập mật khẩu)</string>
+    <string name="str_acc_pass_suggestion">Mật khẩu có trong email mà bạn đã đăng ký.</string>
+    <string name="str_acc_pls_wait">Vui lòng chờ...</string>
+    <string name="str_acc_register_done">"Đăng ký thành công!
+
+Bạn hãy vào email để lấy mật khẩu."</string>
+    <string name="str_acc_register_title">ĐĂNG KÝ TÀI KHOẢN</string>
+    <string name="str_acc_suggestion">"Bạn hãy nhập email để đăng ký.
+Mật khẩu sẽ được gửi vào email của bạn."</string>
+    <string name="str_acc_try_later">Bạn vui lòng thử lại sau.</string>
+    <string name="str_acc_wrong_operator_result">Kết quả phép tính không đúng.</string>
+    <string name="str_acc_yes_delete">Có, đồng ý xóa</string>
+    <string name="str_add_new_event">Thêm sự kiện</string>
+    <string name="str_add_new_note">Thêm ghi chú</string>
+    <string name="str_advance_boi_cung">Bói cung Hoàng Đạo</string>
+    <string name="str_advance_food">Món ngon 3 miền</string>
+    <string name="str_advance_funny_quote">\"Ranh\" ngôn hài hước</string>
+    <string name="str_advance_handbook">Mẹo vặt cuộc sống</string>
+    <string name="str_advance_law">Tủ sách luật</string>
+    <string name="str_advance_more_bg">Thêm hình nền mới</string>
+    <string name="str_advance_not_ruoi">Bói nốt ruồi</string>
+    <string name="str_advance_phongtuc">Phong tục Việt Nam</string>
+    <string name="str_advance_remove_adv">Gỡ quảng cáo</string>
+    <string name="str_advance_sms">Tin nhắn ký tự</string>
+    <string name="str_advance_tourist">Sổ tay du lịch</string>
+    <string name="str_advance_xoso">Xổ Số Trực Tiếp</string>
+    <string name="str_agree">Đồng ý</string>
+    <string name="str_ask_rate">Đánh giá, cho điểm Lịch Vạn Niên</string>
+    <string name="str_ask_to_quit">Bạn muốn thoát ứng dụng?</string>
+    <string name="str_checkdate_biorhythm">Xem nhịp sinh học</string>
+    <string name="str_checkdate_building">Xem tuổi xây nhà</string>
+    <string name="str_checkdate_goodday">Xem ngày tốt</string>
+    <string name="str_checkdate_wedding">Xem tuổi kết hôn</string>
+    <string name="str_content_of_note">Nội dung ghi chú / sự kiện:</string>
+    <string name="str_continue">Tiếp tục</string>
+    <string name="str_country">{Quốc gia}</string>
+    <string name="str_download">Tải ngay</string>
+    <string name="str_humidity">Độ ẩm</string>
+    <string name="str_humidity_fmt">%s%%</string>
+    <string name="str_inform">Lưu ý</string>
+    <string name="str_location">{Địa điểm}</string>
+    <string name="str_more_bg_tittle">GÓI HÌNH NỀN</string>
+    <string name="str_no_data">...</string>
+    <string name="str_no_save">Không lưu</string>
+    <string name="str_note_warning1">Bạn <b>KHÔNG ĐƯỢC</b> lưu ở đây các dữ liệu cần bảo mật như tài khoản ngân hàng, mật khẩu, thông tin đăng nhập,...</string>
+    <string name="str_note_warning2">Lưu ý: Bạn <b>KHÔNG ĐƯỢC</b> lưu ở đây các dữ liệu cần bảo mật tuyệt đối như tài khoản ngân hàng, mật khẩu, thông tin đăng nhập,... nhằm giữ an toàn cho các hoạt động online của bạn.</string>
+    <string name="str_permission_button_back">Trở lại</string>
+    <string name="str_permission_button_exit">Thoát</string>
+    <string name="str_permission_button_setting">Cấp quyền</string>
+    <string name="str_permission_button_skip">Bỏ qua</string>
+    <string name="str_permission_desc">"Ứng dụng cần được cấp quyền \"Gửi Thông Báo\", phục vụ việc nhắc lịch sự kiện.
+
+Bạn cần CHO PHÉP quyền này để tính năng Nhắc Lịch hoạt động tốt."</string>
+    <string name="str_permission_location">"Ứng dụng cần quyền truy cập vị trí thiết bị, phục vụ định vị địa điểm cho thời tiết.
+
+Bạn cần CHO PHÉP quyền truy cập này để tiếp tục."</string>
+    <string name="str_permission_title">Thông báo</string>
+    <string name="str_quit">Thoát</string>
+    <string name="str_remove_adv_intro">"Nếu bạn đã hài lòng với bản miễn phí có gắn quảng cáo, hãy bỏ qua tính năng này.
+
+Nếu không, bạn có thể trả phí để gỡ bỏ quảng cáo, đồng thời cũng là sự ủng hộ và hỗ trợ đối với tác giả."</string>
+    <string name="str_skip">Bỏ qua</string>
+    <string name="str_temp_title">Nhiệt độ trời:</string>
+    <string name="str_temperature">°C</string>
+    <string name="str_temperature_fmt">%s°C</string>
+    <string name="str_temperature_fmt_f">%s°F</string>
+    <string name="str_title_account">TÀI KHOẢN</string>
+    <string name="str_title_of_note">Ghi chú / Sự kiện</string>
+    <string name="str_understand">TÔI ĐÃ HIỂU</string>
+    <string name="str_view_day_calendar">Xem lịch ngày</string>
+    <string name="str_visi_fmt">%s mi</string>
+    <string name="str_visibility">Tầm nhìn</string>
+    <string name="str_widget_loading">"
+Loading..."</string>
+    <string name="title_dialog_boicung">Giải mã nhân duyên, tính cách, tâm hồn của bạn</string>
+    <string name="title_dialog_boinotruoi">"BÍ ẨN NỐT RUỒI
+TRÊN CƠ THỂ"</string>
+    <string name="title_dialog_boituoi">Xem vận mệnh, phong thủy, kiêng kị của bạn</string>
+    <string name="tong_quan"><u>Tổng quan</u></string>
+    <string name="truc">Trực</string>
+    <string name="type_of_zodiac_day">Loại ngày</string>
+    <string name="watermark_label_prefix">"AdMob - "</string>
+    <string name="weather">Thời tiết</string>
+    <string name="widget_month_calendar">Lịch VN: Widget tháng có nền</string>
+    <string name="widget_month_transparent">Lịch VN: Widget tháng trong suốt</string>
+    <string name="widget_normal">Lịch VN: Widget ngày (nhỡ)</string>
+    <string name="widget_tiny">Lịch VN: Widget ngày (nhỏ)</string>
+    <string name="xemngay_an_tang">Chôn cất, cải mộ</string>
+    <string name="xemngay_cuoi_hoi">Lễ cưới, ăn hỏi</string>
+    <string name="xemngay_kinh_doanh">Khai trương, ký kết hợp đồng, giao dịch</string>
+    <string name="xemngay_xay_dung">Khởi công, đổ mái, cất nóc, nhập trạch</string>
+    <string name="xemtuoikethon_suggestion">"Kết hôn là việc hệ trọng của đời người, trước khi tổ chức hôn lễ, người ta thường xem tuổi của người con gái. Cách tính phổ biến mà dân gian thường dùng là dựa trên hạn Kim Lâu. Tục cưới hỏi được lưu truyền trong dân gian là phải tránh hạn Kim Lâu. 
+
+Tuổi Kim Lâu lấy chồng có sao không? Kim Lâu là một vấn đề về tâm linh, điều cốt yếu là cách sống và cách đối xử tốt với nhau sau khi kết hôn mới là nền tảng của hạnh phúc. Tính tuổi Kim Lâu để lấy chồng chỉ nên áp dụng với người nữ dưới 30, còn trên 30 tuổi thì không thật sự quan trọng, khi đó \"Kim Lâu còn hơn để lâu\" hay \"Kim Lâu không lo bằng ế lâu\", tránh quá tuổi, lỡ lứa, nhỡ việc."</string>
+    <string name="xemtuoixn_suggestion">"Xem tuổi xây nhà là việc rất quan trọng trước khi tiến hành khởi công, phải chọn lựa tuổi của người đứng tên làm nhà, chọn lựa ngày giờ động thổ, xem xét cẩn thận để tránh phạm tuổi hạn. 
+
+Kim Lâu - Hoang Ốc - Tam Tai được xem là 3 hạn đại kỵ cần tránh khi xây dựng nhà ở. Do đó khi làm nhà, thường gia chủ sẽ cẩn thận trong việc chọn năm tiến hành khởi công, tránh làm nhà phạm Kim Lâu - Hoang Ốc - Tam Tai, giúp mang lại may mắn cho gia đình, phòng trừ những rủi ro, bất trắc có thể xảy ra. 
+
+Có nhiều quan niệm khác nhau về những yếu tố ảnh hưởng đến xem tuổi xây nhà, trong đó Kim Lâu - Hoang Ốc - Tam Tai là 3 yếu tố được chấp nhận và được áp dụng nhiều nhất trong dân gian. Ngoài ra, hiện nay một số nơi còn xem xét một vài yếu tố khác như hạn thái tuế, xung hình, trạch tuổi,... những yếu tố này - do không được dùng phổ biến - nên sẽ không tính đến trong ứng dụng này. 
+
+Điều cốt yếu khi xem tuổi xây nhà là phước đức và sự thành tâm của gia chủ, được chứng giám thì sẽ tự nhiên mang đến may mắn và hanh thông. Chủ nhà không nên xem nhiều tư liệu không rõ ràng, tham khảo nhiều nguồn, hay nghe lời bàn tán của những người xung quanh, tránh bị ảnh hưởng tâm lý. 
+"</string>
+    <string name="zodiac12">12 Cung Hoàng Đạo</string>
+    <string name="zodiac12_button">Xem</string>
+    <string name="zodiac12_title">Theo 12 Cung Hoàng Đạo</string>
+    <string name="zodiac_hour">Giờ Hoàng đạo</string>
+</resources>

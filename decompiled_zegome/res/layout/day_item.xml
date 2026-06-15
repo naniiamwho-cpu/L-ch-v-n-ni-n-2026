@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:paddingBottom="5.0dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <com.zegome.support.widget.ZTextView android:textSize="20.0sp" android:textColor="@color/yellow" android:gravity="center" android:id="@id/day_item_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sat, 16 May 2015" app:fontName="@string/font_times_bold" app:useFont="true" />
+    <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+        <ImageView android:id="@id/day_item_icon" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <View android:id="@id/fore_cast_padding" android:background="#ffffffff" android:layout_width="2.0dp" android:layout_height="match_parent" android:layout_toRightOf="@id/day_item_icon" android:layout_toEndOf="@id/day_item_icon" />
+        <LinearLayout android:orientation="vertical" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/fore_cast_padding" android:layout_toEndOf="@id/day_item_icon">
+            <com.zegome.support.widget.ZTextView android:textColor="@color/red" android:id="@id/day_item_temp_current" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="..." app:fontName="@string/font_times_bold" app:useFont="true" />
+            <com.zegome.support.widget.ZTextView android:textColor="@color/white" android:id="@id/day_item_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="..." app:fontName="@string/font_times_bold" app:useFont="true" />
+            <com.zegome.support.widget.ZTextView android:textColor="@color/white" android:id="@id/day_item_temp_high" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cao nhất: " app:fontName="@string/font_times_bold" app:useFont="true" />
+            <com.zegome.support.widget.ZTextView android:textColor="@color/white" android:id="@id/day_item_temp_low" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Thấp nhất: " app:fontName="@string/font_times_bold" app:useFont="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

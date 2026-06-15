@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<View android:id="@id/wead_banner_main" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="50.0dp">
+        <TextView style="@style/WeAdv_AdAttribution" />
+        <LinearLayout android:orientation="vertical" android:paddingLeft="20.0dp" android:paddingTop="3.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/weadv_app_icon" android:paddingRight="5.0dp" android:paddingBottom="5.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:adjustViewBounds="true" android:paddingEnd="5.0dp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/weadv_headline" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:gravity="bottom" android:id="@id/weadv_advertiser" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:id="@id/weadv_body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:layout_marginEnd="20.0dp" />
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/weadv_image" android:layout_width="match_parent" android:layout_height="175.0dp" android:layout_marginTop="5.0dp" />
+                <VideoView android:layout_gravity="center" android:id="@id/weadv_video" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+                <LinearLayout android:layout_gravity="end" android:orientation="horizontal" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:id="@id/weadv_price" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:id="@id/weadv_store" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" />
+                    <Button android:textSize="12.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/weadv_call_to_action" android:background="#a96f1a" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:minWidth="50.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</View>

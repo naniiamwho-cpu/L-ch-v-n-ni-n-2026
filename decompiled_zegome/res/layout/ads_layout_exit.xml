@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:background="#fff0f0f0" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="420.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/ads_text_size_h15" android:textStyle="bold" android:textColor="@android:color/black" android:gravity="center" android:id="@id/ads_nati_exit_tv_title" android:paddingLeft="10.0dp" android:paddingTop="8.0dp" android:paddingRight="10.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ads_native_ad_exit_tv_title" android:paddingHorizontal="10.0dp" android:paddingVertical="8.0dp" />
+    <View android:background="@color/ads_color_black_12_5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="3.0dp" android:layout_marginBottom="3.0dp" android:layout_marginVertical="3.0dp" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="10.0dp" android:paddingTop="16.0dp" android:paddingRight="10.0dp" android:paddingBottom="44.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="10.0dp">
+        <TextView android:textSize="@dimen/ads_text_size_h2" android:textColor="@android:color/black" android:gravity="center" android:id="@id/ads_nati_exit_tv_mess" android:paddingLeft="10.0dp" android:paddingTop="8.0dp" android:paddingRight="10.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ads_native_ad_exit_tv_mess" android:paddingHorizontal="10.0dp" android:paddingVertical="8.0dp" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+            <TextView android:textSize="@dimen/ads_text_size_h4" android:textStyle="bold" android:textColor="#80000000" android:gravity="center" android:id="@id/ads_nati_exit_bt_ok" android:background="@color/ads_color_gradient_top" android:layout_width="wrap_content" android:layout_height="@dimen/ads_button_height_h2" android:minWidth="120.0dp" android:text="@string/ads_native_ad_exit_bt_ok" />
+            <View android:layout_width="24.0dp" android:layout_height="1.0dp" />
+            <TextView android:textSize="@dimen/ads_text_size_h4" android:textStyle="bold" android:textColor="@android:color/black" android:gravity="center" android:id="@id/ads_nati_exit_bt_cancel" android:background="@color/ads_color_gradient_top" android:layout_width="wrap_content" android:layout_height="@dimen/ads_button_height_h2" android:minWidth="120.0dp" android:text="@string/ads_native_ad_exit_bt_cancel" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ads_nati_exit_adview_container" android:paddingBottom="48.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:background="@color/ads_color_black_12_5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="3.0dp" android:layout_marginBottom="3.0dp" android:layout_marginVertical="3.0dp" />
+        <FrameLayout android:id="@id/ads_nati_exit_adview" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

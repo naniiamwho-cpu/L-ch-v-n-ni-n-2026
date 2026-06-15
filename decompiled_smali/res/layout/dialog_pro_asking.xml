@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:id="@id/layoutRate" android:background="#bb3333" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/pro_asking_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="6.0dp">
+            <TextView android:textSize="17.0dp" android:gravity="center" android:id="@id/tvAsk" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" style="@style/shaddow_bold_white" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="6.0dp">
+            <Button android:textSize="16.0dp" android:gravity="center" android:id="@id/btDownload" android:background="@drawable/button_bg_selector" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:text="@string/str_download" android:layout_weight="1.0" style="@style/regular_black" />
+            <Button android:textSize="16.0dp" android:gravity="center" android:id="@id/btQuit" android:background="@drawable/button_bg_selector" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:text="@string/str_quit" android:layout_weight="1.0" style="@style/regular_black" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="center|top" android:id="@id/imgBgContentTop" android:background="@drawable/bg_content_top" android:layout_width="match_parent" android:layout_height="62.0dp" android:layout_marginTop="-26.0dp" android:alpha="0.6" />
+    <ImageView android:layout_gravity="center|bottom" android:id="@id/imgBgContentBottom" android:background="@drawable/bg_content_bottom" android:layout_width="match_parent" android:layout_height="70.0dp" android:layout_marginBottom="-32.0dp" android:alpha="0.6" />
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/item_vanmenh_im_icon" android:layout_width="55.0dp" android:layout_height="55.0dp" android:src="@drawable/ic_tuvi_boi_que" android:scaleType="fitXY" />
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:id="@id/item_vanmenh_tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="Title" android:layout_toRightOf="@id/item_vanmenh_im_icon" android:layout_centerVertical="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+    </RelativeLayout>
+    <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="15.0dp" android:layout_marginTop="6.0dp" />
+</LinearLayout>

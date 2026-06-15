@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#000000" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:id="@id/scrollOne" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <RelativeLayout android:paddingTop="@dimen/marginTB" android:paddingRight="@dimen/marginTB" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/tvCung_result_boi_cung" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/marginL_subject_boi" android:text="@string/result_boicung" style="@style/tv_title_result_boi" />
+            <TextView android:id="@id/tvDactrung_result_boi_cung" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/marginL_content_boi" android:layout_marginTop="@dimen/marginT_subject_boi" android:layout_below="@id/tvCung_result_boi_cung" style="@style/tv_content_result_boi" />
+            <TextView android:id="@id/tvChinhphucNam_result_boi_cung" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/marginL_content_boi" android:layout_marginTop="@dimen/marginT_subject_boi" android:layout_below="@id/tvDactrung_result_boi_cung" style="@style/tv_content_result_boi" />
+            <TextView android:id="@id/tvChinhphucNu_result_boi_cung" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/marginL_content_boi" android:layout_marginTop="@dimen/marginT_subject_boi" android:layout_below="@id/tvChinhphucNam_result_boi_cung" style="@style/tv_content_result_boi" />
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>

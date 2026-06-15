@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.zegome.support.widget.roll.ZDateView android:id="@id/year_month_rollview_zdateview" android:paddingLeft="2.0dp" android:paddingTop="5.0dp" android:paddingRight="2.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" app:roll_calendar_type_zdate="year_month" app:roll_height="120.0dp" app:roll_month_str="月" app:roll_month_width="100.0dp" app:roll_text_size="18" app:roll_year_limited="2100" app:roll_year_str="年" app:roll_year_width="100.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

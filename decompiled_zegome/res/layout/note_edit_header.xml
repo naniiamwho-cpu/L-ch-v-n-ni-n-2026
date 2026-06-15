@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/header_height_min"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2_dp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/note_edit_header_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Tạo ghi chú mới" app:fontName="@string/font_times_bold" app:useFont="true" />
+    <LinearLayout android:layout_gravity="right|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <View android:background="@drawable/note_shape_white" android:layout_width="1.0dp" android:layout_height="match_parent" />
+        <LinearLayout android:id="@id/note_edit_header_delete" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="Xóa" android:layout_centerVertical="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+        </LinearLayout>
+        <View android:background="@drawable/note_shape_white" android:layout_width="1.0dp" android:layout_height="match_parent" />
+        <LinearLayout android:gravity="center" android:id="@id/note_edit_header_save" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="Lưu" android:layout_centerVertical="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

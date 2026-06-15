@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/gift_item_bg" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/imgItem" android:layout_width="70.0dp" android:layout_height="70.0dp" android:layout_marginLeft="5.0dp" android:contentDescription="@string/contentDescription" />
+    <TextView android:textSize="10.0pt" android:textColor="#808080" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_toRightOf="@id/imgItem" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/imgChosse" android:background="@drawable/gift_icon_chosse" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/contentDescription" />
+</RelativeLayout>

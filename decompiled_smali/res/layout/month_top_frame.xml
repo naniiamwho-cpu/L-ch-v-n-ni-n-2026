@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:qwerjk="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/circle_light_frame" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button android:id="@id/btnPrevious" android:background="@drawable/icon_left_arrow" android:layout_width="@dimen/circle_icon_size" android:layout_height="@dimen/circle_icon_size" android:layout_margin="@dimen/month_top_icon2_margin" android:onClick="btnClick" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_10dp" android:layout_marginRight="@dimen/space_10dp">
+                <com.qwerjk.better_text.MagicTextView android:textSize="34.0dp" android:textStyle="bold" android:textColor="#ffff0000" android:gravity="center|bottom" android:id="@id/tvTopCalMonth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="9" qwerjk:strokeColor="#ffffff" qwerjk:strokeJoinStyle="round" qwerjk:strokeMiter="2.0" qwerjk:strokeWidth="2.0" />
+                <com.qwerjk.better_text.MagicTextView android:textSize="34.0dp" android:textStyle="bold" android:textColor="#ffff0000" android:gravity="center|bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/" qwerjk:strokeColor="#ffffff" qwerjk:strokeJoinStyle="round" qwerjk:strokeMiter="2.0" qwerjk:strokeWidth="2.0" />
+                <com.qwerjk.better_text.MagicTextView android:textSize="34.0dp" android:textStyle="bold" android:textColor="#ffff0000" android:gravity="center|bottom" android:id="@id/tvTopCalYear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2018" qwerjk:strokeColor="#ffffff" qwerjk:strokeJoinStyle="round" qwerjk:strokeMiter="2.0" qwerjk:strokeWidth="2.0" />
+            </LinearLayout>
+            <Button android:id="@id/btnNext" android:background="@drawable/icon_right_arrow" android:layout_width="@dimen/circle_icon_size" android:layout_height="@dimen/circle_icon_size" android:layout_margin="@dimen/month_top_icon2_margin" android:onClick="btnClick" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

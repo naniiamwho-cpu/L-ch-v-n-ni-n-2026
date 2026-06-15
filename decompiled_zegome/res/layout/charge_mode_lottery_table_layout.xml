@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/shape_skype_border_only" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/charge_mode_lottery_table_title" android:background="@drawable/shape_opacity_white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.zegome.support.widget.ZTextView android:textSize="18.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_table_title_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+        <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    </LinearLayout>
+    <TableLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <TableRow android:id="@id/charge_mode_lottery_item_prize_row_1" android:background="@drawable/shape_opacity_white" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <com.zegome.support.widget.ZTextView android:textSize="18.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_name_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Giải" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                <com.zegome.support.widget.ZTextView android:textSize="18.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_number_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+        </TableRow>
+        <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TableRow android:id="@id/charge_mode_lottery_item_prize_row_2" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_name_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Đặc Biệt" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/charge_mode_lottery_item_prize_number_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="1.0dp" android:text="Content" android:shadowColor="#ff000000" app:fontName="@string/font_times" app:useFont="true" />
+            </LinearLayout>
+        </TableRow>
+        <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TableRow android:id="@id/charge_mode_lottery_item_prize_row_3" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_name_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Giải Nhất" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/charge_mode_lottery_item_prize_number_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="1.0dp" android:text="Content" android:shadowColor="#ff000000" app:fontName="@string/font_times" app:useFont="true" />
+            </LinearLayout>
+        </TableRow>
+        <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TableRow android:id="@id/charge_mode_lottery_item_prize_row_4" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_name_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Giải Nhì" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/charge_mode_lottery_item_prize_number_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="1.0dp" android:text="Content" android:shadowColor="#ff000000" app:fontName="@string/font_times" app:useFont="true" />
+            </LinearLayout>
+        </TableRow>
+        <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TableRow android:id="@id/charge_mode_lottery_item_prize_row_5" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_name_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Giải Ba" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/charge_mode_lottery_item_prize_number_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="1.0dp" android:text="Content" android:shadowColor="#ff000000" app:fontName="@string/font_times" app:useFont="true" />
+            </LinearLayout>
+        </TableRow>
+        <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TableRow android:id="@id/charge_mode_lottery_item_prize_row_6" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_name_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Giải Tư" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/charge_mode_lottery_item_prize_number_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="1.0dp" android:text="Content" android:shadowColor="#ff000000" app:fontName="@string/font_times" app:useFont="true" />
+            </LinearLayout>
+        </TableRow>
+        <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TableRow android:id="@id/charge_mode_lottery_item_prize_row_7" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_name_7" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Giải Năm" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/charge_mode_lottery_item_prize_number_7" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="1.0dp" android:text="Content" android:shadowColor="#ff000000" app:fontName="@string/font_times" app:useFont="true" />
+            </LinearLayout>
+        </TableRow>
+        <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TableRow android:id="@id/charge_mode_lottery_item_prize_row_8" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_name_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Giải Sáu" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/charge_mode_lottery_item_prize_number_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="1.0dp" android:text="Content" android:shadowColor="#ff000000" app:fontName="@string/font_times" app:useFont="true" />
+            </LinearLayout>
+        </TableRow>
+        <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TableRow android:id="@id/charge_mode_lottery_item_prize_row_9" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_name_9" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Giải Bảy" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/charge_mode_lottery_item_prize_number_9" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="1.0dp" android:text="Content" android:shadowColor="#ff000000" app:fontName="@string/font_times" app:useFont="true" />
+            </LinearLayout>
+        </TableRow>
+        <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TableRow android:id="@id/charge_mode_lottery_item_prize_row_10" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_lottery_item_prize_name_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Giải Tám" android:shadowColor="@color/black" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="5.0">
+                <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/charge_mode_lottery_item_prize_number_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="1.0dp" android:text="Content" android:shadowColor="#ff000000" app:fontName="@string/font_times" app:useFont="true" />
+            </LinearLayout>
+        </TableRow>
+    </TableLayout>
+</LinearLayout>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/bg_v2" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/header_height_min">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h15_dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tuvi_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Tử vi - Vận mệnh" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+        </RelativeLayout>
+        <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/bottom_view_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <View android:id="@id/banner_ad_container_divider_line" android:background="@color/silver" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                <FrameLayout android:id="@id/banner_ad_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <View android:layout_width="match_parent" android:layout_height="0.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_view_container">
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/yellow_500" android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Chọn theo năm Âm Lịch" android:textAllCaps="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="10.0dp" android:paddingTop="5.0dp" android:paddingRight="10.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RelativeLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:layout_weight="1.0">
+                            <ImageView android:id="@id/imbg1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/header_ic_oval" android:scaleType="fitXY" android:adjustViewBounds="true" />
+                            <ImageView android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:src="@drawable/header_ic_drop_down" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                            <Spinner android:id="@id/tuvi_spinner_sex" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignLeft="@id/imbg1" android:layout_alignTop="@id/imbg1" android:layout_alignRight="@id/imbg1" android:layout_alignBottom="@id/imbg1" android:layout_centerInParent="true" />
+                        </RelativeLayout>
+                        <RelativeLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:layout_weight="1.0">
+                            <ImageView android:id="@id/imbg2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/header_ic_oval" android:scaleType="fitXY" android:adjustViewBounds="true" />
+                            <ImageView android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:src="@drawable/header_ic_drop_down" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                            <Spinner android:id="@id/tuvi_spinner_year" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignLeft="@id/imbg2" android:layout_alignTop="@id/imbg2" android:layout_alignRight="@id/imbg2" android:layout_alignBottom="@id/imbg2" android:layout_centerInParent="true" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                    <WebView android:id="@id/tuvi_webview" android:layout_width="match_parent" android:layout_height="match_parent" />
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/fragment_ads_hub" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/fragment_adfly" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/native_ad_container_closable" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

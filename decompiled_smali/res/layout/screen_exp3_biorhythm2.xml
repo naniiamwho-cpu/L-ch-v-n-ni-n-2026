@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="top" android:background="@drawable/slider_main_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+            <TextView android:textSize="17.0dp" android:gravity="left" android:id="@id/tvBirthday" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ngày sinh: 11/11/2011" style="@style/shaddow_regular_white" />
+            <TextView android:textSize="17.0dp" android:gravity="center" android:id="@id/tvDateRange" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="[]" android:layout_weight="1.0" style="@style/shaddow_regular_white" />
+            <TextView android:textSize="17.0dp" android:gravity="right" android:id="@id/tvBirthAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Đã trải qua: 10000 ngày" style="@style/shaddow_regular_white" />
+        </LinearLayout>
+        <ScrollView android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="28.0dp">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp">
+                <LinearLayout android:orientation="vertical" android:id="@id/graph1" android:layout_width="match_parent" android:layout_height="250.0dp" />
+                <TextView android:textSize="17.0dp" android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="5.0dp" android:text="Nhịp sinh học phụ:" style="@style/shaddow_bold_white" />
+                <LinearLayout android:orientation="vertical" android:id="@id/graph2" android:paddingBottom="@dimen/space_15dp" android:layout_width="match_parent" android:layout_height="250.0dp" />
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+</RelativeLayout>

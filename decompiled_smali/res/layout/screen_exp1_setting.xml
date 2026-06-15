@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="top" android:orientation="vertical" android:id="@id/scroll" android:background="@drawable/bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="#00ff00" android:layout_gravity="center" android:id="@id/tvCurrDayOfWeek" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:text="CÀI ĐẶT" android:shadowColor="#000000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" />
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingMonthStarting" android:layout_weight="0.85" style="@style/shaddow_bold_white" />
+                    <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                    <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgMonthStarting" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_unselected" android:onClick="onClickMonthStarting" />
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="vertical" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingNotificationWithVibration" android:layout_weight="0.85" style="@style/shaddow_bold_cyan" />
+                        <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                        <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgNotificationWithVibration" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_selected" android:onClick="onClickNotificationWithVibration" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingNotificationWithSound" android:layout_weight="0.85" style="@style/shaddow_bold_cyan" />
+                        <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                        <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgNotificationWithSound" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_unselected" android:onClick="onClickNotificationWithSound" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="vertical" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/setting0115" style="@style/shaddow_bold_white" />
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <Spinner android:entries="@array/setting_date_announce" android:layout_gravity="center_horizontal" android:id="@id/spAnnounce0115" android:background="@drawable/spinner_bg_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_weight="2.0" android:spinnerMode="dropdown" />
+                        <Button android:id="@id/btnSetTime0115" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="5.0dp" android:minWidth="100.0dp" android:layout_weight="1.0" android:onClick="onclicSetTime0115" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="vertical" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingFamousEvent" style="@style/shaddow_bold_cyan" />
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <Spinner android:entries="@array/setting_date_announce" android:layout_gravity="center_horizontal" android:id="@id/spAnnounceFamousEvent" android:background="@drawable/spinner_bg_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_weight="2.0" android:spinnerMode="dropdown" />
+                        <Button android:id="@id/btnSetTimeFamousEvent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="5.0dp" android:minWidth="100.0dp" android:layout_weight="1.0" android:onClick="onclicSetTimeFamousEvent" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="vertical" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingWidgetTimerStyle" style="@style/shaddow_bold_white" />
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <Spinner android:entries="@array/setting_widget_timer_style" android:layout_gravity="center_horizontal" android:id="@id/spWidgetTimerStyle" android:background="@drawable/spinner_bg_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:spinnerMode="dropdown" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="vertical" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingShowWeather" android:layout_weight="0.85" style="@style/shaddow_bold_white" />
+                        <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                        <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgShowWeather" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_selected" android:onClick="onClickShowWeather" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingShowCity" android:layout_weight="0.85" style="@style/shaddow_bold_white" />
+                        <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                        <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgShowCity" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_selected" android:onClick="onClickShowCity" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:gravity="top" android:layout_width="205.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingColorCustomize" android:layout_weight="0.85" style="@style/shaddow_bold_cyan" />
+                    <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                    <Button android:gravity="center|top" android:layout_gravity="top" android:id="@id/btnColorCustomize" android:layout_width="75.0dp" android:layout_height="42.0dp" android:layout_margin="4.0dp" android:text="..." android:onClick="openColorCustomize" />
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingQuitMethod" android:layout_weight="0.85" style="@style/shaddow_bold_white" />
+                    <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                    <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgQuitMethod" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_unselected" android:onClick="onClickQuitMethod" />
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingTodayEnable" android:layout_weight="0.85" style="@style/shaddow_bold_cyan" />
+                    <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                    <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgShowTodayButton" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_selected" android:onClick="onClickShowTodayButton" />
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingShowNote" android:layout_weight="0.85" style="@style/shaddow_bold_white" />
+                    <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                    <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgShowNote" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_selected" android:onClick="onClickShowNote" />
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="vertical" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingZodiacHour" android:layout_weight="0.85" style="@style/shaddow_bold_cyan" />
+                        <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                        <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgZodiacInMain" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_selected" android:onClick="onClickZodiacInMain" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingShowZodiacDay" android:layout_weight="0.85" style="@style/shaddow_bold_cyan" />
+                        <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                        <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgShowZodiacDay" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_selected" android:onClick="onClickShowZodiacDay" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:layout_width="245.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingShowVote" android:layout_weight="0.85" style="@style/shaddow_bold_white" />
+                    <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                    <ImageView android:gravity="top" android:layout_gravity="top" android:id="@id/imgShowVote" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:src="@drawable/checkbox_selected" android:onClick="onClickShowVoteInQuit" />
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:paddingTop="3.0dp" android:paddingBottom="3.0dp" android:layout_width="175.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/normal_top_margin" android:layout_marginRight="@dimen/normal_top_margin" android:text="@string/settingSizeOfSolarDay" android:layout_weight="0.85" style="@style/shaddow_bold_cyan" />
+                    <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                    <Spinner android:gravity="top" android:entries="@array/solar_day_size" android:layout_gravity="top" android:id="@id/spSizeOfSolarDay" android:background="@drawable/spinner_bg_selector" android:layout_width="105.0dp" android:layout_height="42.0dp" android:layout_margin="4.0dp" android:spinnerMode="dropdown" />
+                </LinearLayout>
+                <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <TextView android:layout_width="195.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingTimeZone" android:layout_weight="0.85" style="@style/shaddow_bold_white" />
+                    <TextView android:layout_width="5.0dp" android:layout_height="wrap_content" android:layout_weight="0.01" />
+                    <TextView android:gravity="center|top" android:layout_gravity="top" android:id="@id/tvTimeZone" android:background="@drawable/round_border_frame" android:layout_width="85.0dp" android:layout_height="35.0dp" android:layout_margin="4.0dp" android:text="GMT +7" style="@style/regular_white" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center|top" android:layout_gravity="top" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+                    <Button android:textSize="17.0dp" android:textColor="#0000aa" android:gravity="center" android:layout_gravity="center" android:id="@id/btnDefaultSetting" android:paddingTop="1.0dp" android:paddingBottom="5.0dp" android:layout_width="250.0dp" android:layout_height="wrap_content" android:text="@string/settingDefault" android:onClick="onClickDefaultSetting" />
+                    <TextView android:textStyle="italic" android:textColor="#00bb00" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/normal_top_margin" android:text="@string/settingIntro" style="@style/shaddow_bold_green" />
+                </LinearLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="40.0dp" />
+            </LinearLayout>
+        </ScrollView>
+        <include android:layout_gravity="top" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/content_top_frame" />
+        <include android:gravity="bottom" android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/content_bottom_frame" />
+    </FrameLayout>
+</RelativeLayout>

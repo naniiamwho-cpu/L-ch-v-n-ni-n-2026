@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/dialog_header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/header_height_min">
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/calendar_lunar_header_tv_size" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/forecast_tv_city" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-5.0dp" android:text="Thanh Hóa" android:shadowColor="#ff000000" android:shadowDx="2.0" android:shadowDy="3.0" android:shadowRadius="2.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+        <ImageButton android:layout_gravity="right|center" android:id="@id/forecast_newcity" android:background="@drawable/map" android:paddingTop="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:layout_marginEnd="5.0dp" />
+    </FrameLayout>
+    <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+    <ListView android:id="@id/fore_cast_list_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

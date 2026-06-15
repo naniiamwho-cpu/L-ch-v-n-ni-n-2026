@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_setting_layout_cb" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/def_checkbox" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h5" android:textColor="@color/white" android:id="@id/item_setting_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:text="@string/swipe_type_cube_out" app:fontName="@string/font_times_bold" app:useFont="true" />
+        </LinearLayout>
+        <CheckBox android:id="@id/item_setting_cb" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/def_checkbox" />
+    </RelativeLayout>
+</LinearLayout>

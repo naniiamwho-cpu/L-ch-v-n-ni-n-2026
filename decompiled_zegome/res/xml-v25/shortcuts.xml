@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:icon="@drawable/ic_shortcut_month" android:enabled="true" android:shortcutId="sc_id_month" android:shortcutShortLabel="@string/sc_label_month" android:shortcutLongLabel="@string/sc_label_month">
+        <intent android:targetPackage="com.zegome.app.lichvannien" android:action="android.intent.action.VIEW" android:data="zglichvanien://lich-thang" android:targetClass="com.zegome.app.lichvannien.MainActivity" />
+    </shortcut>
+    <shortcut android:icon="@drawable/ic_shortcut_calendarhd" android:enabled="true" android:shortcutId="sc_id_calendar_hd" android:shortcutShortLabel="@string/sc_label_calendar_hd" android:shortcutLongLabel="@string/sc_label_calendar_hd">
+        <intent android:targetPackage="com.zegome.app.lichvannien" android:action="android.intent.action.VIEW" android:data="zglichvanien://chi-tiet" android:targetClass="com.zegome.app.lichvannien.MainActivity" />
+    </shortcut>
+    <shortcut android:icon="@drawable/ic_tuvi_boi_que" android:enabled="true" android:shortcutId="sc_id_boique" android:shortcutShortLabel="@string/sc_label_boi" android:shortcutLongLabel="@string/sc_label_boi">
+        <intent android:targetPackage="com.zegome.app.lichvannien" android:action="android.intent.action.VIEW" android:data="zglichvanien://boi-que" android:targetClass="com.zegome.app.lichvannien.MainActivity" />
+    </shortcut>
+    <shortcut android:icon="@drawable/ic_shortcut_trash" android:enabled="true" android:shortcutId="sc_id_uninstall" android:shortcutShortLabel="@string/sc_label_uninstall" android:shortcutLongLabel="@string/sc_label_uninstall">
+        <intent android:targetPackage="com.zegome.app.lichvannien" android:action="android.intent.action.VIEW" android:data="zglichvanien://uninstall-try" android:targetClass="com.zegome.app.lichvannien.MainActivity" />
+    </shortcut>
+</shortcuts>

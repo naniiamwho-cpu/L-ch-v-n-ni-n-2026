@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:gravity="center" android:background="@drawable/bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_gravity="top" android:orientation="vertical" android:id="@id/layoutContentMain" android:background="#44326b29" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ScrollView android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/text_size_18" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_40dp" android:layout_marginBottom="@dimen/space_8dp" android:text="XEM NGÀY TỐT" style="@style/shaddow_bold_green" />
+                    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/round_border_frame_light" android:padding="@dimen/space_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_10dp" android:layout_marginRight="@dimen/space_10dp" android:minWidth="@dimen/morong_doingay_spinner_width" android:layout_weight="1.0">
+                        <TextView android:gravity="center" android:layout_gravity="center" android:padding="@dimen/space_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lĩnh vực xem:" style="@style/shaddow_bold_cyan" />
+                        <Spinner android:entries="@array/arr_type_of_date" android:id="@id/spTypeOfDate" android:background="@drawable/spinner_bg_selector2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/space_5dp" android:minWidth="180.0dp" android:spinnerMode="dropdown" />
+                        <TextView android:textSize="@dimen/text_size_14" android:gravity="center" android:layout_gravity="center" android:id="@id/tvTypeOfDateExp" android:padding="@dimen/space_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/xemngay_xay_dung" android:maxLines="1" style="@style/regular_white" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/round_border_frame_light" android:padding="@dimen/space_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_10dp" android:layout_marginTop="@dimen/space_3dp" android:layout_marginRight="@dimen/space_10dp" android:minWidth="@dimen/morong_doingay_spinner_width">
+                        <TextView android:gravity="center" android:layout_gravity="center" android:padding="@dimen/space_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DƯƠNG LỊCH:" style="@style/shaddow_bold_cyan" />
+                        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <kankan.wheel.widget.WheelView android:id="@id/wheel_solar_day" android:layout_width="@dimen/morong_doingay_spinner_daywidth" android:layout_height="wrap_content" />
+                            <kankan.wheel.widget.WheelView android:id="@id/wheel_solar_month" android:layout_width="@dimen/morong_doingay_spinner_monthwidth" android:layout_height="wrap_content" />
+                            <kankan.wheel.widget.WheelView android:id="@id/wheel_solar_year" android:layout_width="@dimen/morong_doingay_spinner_yearwidth" android:layout_height="wrap_content" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/round_border_frame_light" android:padding="@dimen/space_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_10dp" android:layout_marginTop="@dimen/space_3dp" android:layout_marginRight="@dimen/space_10dp" android:minWidth="@dimen/morong_doingay_spinner_width">
+                        <TextView android:gravity="center" android:layout_gravity="center" android:padding="@dimen/space_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ÂM LỊCH:" style="@style/shaddow_bold_cyan" />
+                        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:paddingLeft="@dimen/space_10dp" android:paddingRight="@dimen/space_10dp" android:paddingBottom="@dimen/space_10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <kankan.wheel.widget.WheelView android:id="@id/wheel_lunar_day" android:layout_width="@dimen/morong_doingay_spinner_daywidth" android:layout_height="wrap_content" />
+                            <kankan.wheel.widget.WheelView android:id="@id/wheel_lunar_month" android:layout_width="@dimen/morong_doingay_spinner_monthwidth" android:layout_height="wrap_content" />
+                            <kankan.wheel.widget.WheelView android:id="@id/wheel_lunar_year" android:layout_width="@dimen/morong_doingay_spinner_yearwidth" android:layout_height="wrap_content" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <ImageView android:background="@drawable/white_line" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_10dp" android:layout_marginTop="@dimen/space_10dp" android:layout_marginRight="@dimen/space_10dp" android:layout_marginBottom="@dimen/space_5dp" />
+                    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/content_xemngaytot_infor" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/space_10dp" />
+                </LinearLayout>
+            </ScrollView>
+        </LinearLayout>
+        <include android:layout_gravity="top" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/content_top_frame" />
+        <include android:gravity="bottom" android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/content_bottom_frame" />
+        <RelativeLayout android:id="@id/rlTextZoom" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:layout_gravity="top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" layout="@layout/subs_text_zoom_icons1" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rlLoadingMask" android:background="#dd887d6f" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ProgressBar android:id="@id/pbLoadingBar" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+            <TextView android:gravity="center_horizontal" android:id="@id/tvLoadingLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_5dp" android:text="Loading..." android:layout_below="@id/pbLoadingBar" android:layout_centerHorizontal="true" style="@style/regular_white" />
+        </RelativeLayout>
+    </FrameLayout>
+</RelativeLayout>

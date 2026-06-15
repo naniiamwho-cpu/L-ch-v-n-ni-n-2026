@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#000000" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rlMainLayout_ketquaboi" android:background="#444444" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/imgLogo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/imgBoiBanner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/imgLogo" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:background="@drawable/boith_dialog_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/marginTB" android:layout_below="@id/imgBoiBanner" android:layout_centerHorizontal="true">
+            <vn.app.boitonghop.ui.custom.TextViewBoiTongHop android:textSize="22.0sp" android:textColor="@color/text_yelow_result" android:gravity="center_horizontal" android:id="@id/tvKQ_ketquaboi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ket_qua" />
+            <RelativeLayout android:id="@id/rlResult_ketquaboi" android:paddingTop="-3.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:layout_marginBottom="@dimen/marginTB" android:layout_below="@id/tvKQ_ketquaboi" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

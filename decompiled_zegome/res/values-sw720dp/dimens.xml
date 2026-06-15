@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="calendar_default_small_font">18.0sp</dimen>
+    <dimen name="calendar_stroke_header">7.0px</dimen>
+    <dimen name="calendar_stroke_lunar_day">7.0px</dimen>
+    <dimen name="calendar_stroke_lunar_header">7.0px</dimen>
+    <dimen name="text_size_h3">18.0sp</dimen>
+    <dimen name="text_size_h3_dp">18.0dp</dimen>
+    <dimen name="text_size_h4">16.0sp</dimen>
+    <dimen name="text_size_h4_dp">16.0dp</dimen>
+    <dimen name="text_size_h5">14.0sp</dimen>
+    <dimen name="text_size_h5_dp">14.0dp</dimen>
+    <dimen name="text_size_h6">12.0sp</dimen>
+    <dimen name="text_size_h6_dp">12.0dp</dimen>
+    <dimen name="text_size_h7">10.0sp</dimen>
+    <dimen name="text_size_h7_dp">10.0dp</dimen>
+</resources>

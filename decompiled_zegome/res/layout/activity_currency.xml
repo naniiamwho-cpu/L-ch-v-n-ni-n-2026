@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/bg_v2" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/bottom_view_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:id="@id/banner_ad_container_divider_line" android:background="@color/silver" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.5dp" />
+        <FrameLayout android:id="@id/banner_ad_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <View android:layout_width="match_parent" android:layout_height="0.0dp" />
+    </LinearLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_view_container">
+        <LinearLayout android:orientation="vertical" android:id="@id/listview_layout_wvcontainer" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/header_height_min">
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h15_dp" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Tỷ giá ngoại tệ" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" app:useStroke="true" />
+            </RelativeLayout>
+            <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+            <RelativeLayout android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/currency_error_notify" android:background="@drawable/bt_default_no_padding" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_alignParentRight="true" android:onClick="onErrorNotify" android:layout_alignParentEnd="true">
+                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Báo lỗi" app:fontName="@string/font_times_bold" app:useFont="true" />
+                </RelativeLayout>
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/yellow_500" android:gravity="center" android:id="@id/currency_day_for_check" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="31-08-2017" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </RelativeLayout>
+            <com.zegome.support.widget.ZSwipeRefreshLayout android:id="@id/currency_swiperefreshlayout" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never">
+                <com.zegome.support.widget.ZNestedScrollView android:id="@id/currency_nestedscrollview" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never">
+                    <LinearLayout android:orientation="vertical" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h4" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Thông tin được cập nhật sớm nhất, nhưng chỉ mang tính tham khảo. Khách hàng nên đến trực tiếp ngân hàng để biết thông tin chính xác nhất!" android:layout_alignParentTop="true" app:fontName="@string/font_times" app:useFont="true" />
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Ngân hàng Vietcombank" android:layout_alignParentTop="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                        <LinearLayout android:orientation="vertical" android:background="@drawable/shape_skype_border_only" android:layout_width="match_parent" android:layout_height="match_parent">
+                            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Mã" app:fontName="@string/font_times_bold" app:useFont="true" />
+                                </LinearLayout>
+                                <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="3.0">
+                                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Ngoại tệ" app:fontName="@string/font_times_bold" app:useFont="true" />
+                                </LinearLayout>
+                                <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Mua tiền mặt" app:fontName="@string/font_times_bold" app:useFont="true" />
+                                </LinearLayout>
+                                <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Mua chuyển khoản" app:fontName="@string/font_times_bold" app:useFont="true" />
+                                </LinearLayout>
+                                <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="2.0">
+                                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Bán ra" app:fontName="@string/font_times_bold" app:useFont="true" />
+                                </LinearLayout>
+                            </LinearLayout>
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/currency_recylerview" android:layout_width="match_parent" android:layout_height="match_parent" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.zegome.support.widget.ZNestedScrollView>
+            </com.zegome.support.widget.ZSwipeRefreshLayout>
+        </LinearLayout>
+        <include layout="@layout/layout_base_send_progress" />
+    </RelativeLayout>
+</RelativeLayout>

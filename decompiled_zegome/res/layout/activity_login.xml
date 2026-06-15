@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/bg_v2" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/login_layout_header" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/login_im_branch_logo" android:layout_width="213.0dp" android:layout_height="125.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/lvn_branch_logo" android:adjustViewBounds="true" />
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2_dp" android:textColor="@color/yellow_500" android:gravity="center" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/login_intro_title" android:textAllCaps="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3_dp" android:textColor="@color/white" android:gravity="center" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/login_intro_detail" app:fontName="@string/font_times" app:useFont="true" />
+    </LinearLayout>
+    <RelativeLayout android:gravity="center_horizontal" android:id="@id/login_layout_footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/login_im_footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/bg_v2_footer" android:adjustViewBounds="true" />
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h4_dp" android:textColor="@color/white" android:gravity="center" android:id="@id/login_tv_terms_intro" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/login_terms_intro" android:layout_centerInParent="true" app:fontName="@string/font_times" app:useFont="true" />
+    </RelativeLayout>
+    <ImageView android:layout_width="80.0dp" android:layout_height="40.0dp" android:layout_marginBottom="-10.0dp" android:src="@drawable/logo_stroke" android:layout_above="@id/login_layout_footer" android:layout_centerHorizontal="true" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/login_layout_header">
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2_dp" android:textColor="@color/white" android:gravity="center" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/login_with" app:fontName="@string/font_times_italic" app:useFont="true" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <RelativeLayout android:id="@id/login_bt_fb" android:background="@drawable/bt_fb_rounded" android:layout_width="135.0dp" android:layout_height="44.0dp">
+                <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_margin="10.0dp" android:src="@drawable/ic_fb_icon" android:layout_centerVertical="true" />
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2_dp" android:textColor="@color/white" android:gravity="center" android:paddingLeft="24.0dp" android:paddingRight="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Facebook" android:layout_centerInParent="true" android:layout_centerVertical="true" android:paddingStart="24.0dp" android:paddingEnd="0.0dp" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/login_bt_google" android:background="@drawable/bt_google_rounded" android:layout_width="135.0dp" android:layout_height="44.0dp" android:layout_marginLeft="10.0dp" android:layout_marginStart="10.0dp">
+                <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_margin="10.0dp" android:src="@drawable/ic_google" android:layout_centerVertical="true" />
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2_dp" android:textColor="@color/black_50" android:gravity="center" android:paddingLeft="24.0dp" android:paddingRight="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="GOOGLE" android:layout_centerInParent="true" android:layout_centerVertical="true" android:paddingStart="24.0dp" android:paddingEnd="0.0dp" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <RelativeLayout android:id="@id/login_bt_apple" android:background="@drawable/bt_google_rounded" android:layout_width="280.0dp" android:layout_height="44.0dp" android:layout_marginTop="15.0dp">
+            <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_margin="10.0dp" android:src="@drawable/ic_apple" android:layout_centerVertical="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2_dp" android:textColor="@color/black" android:gravity="center" android:paddingLeft="24.0dp" android:paddingRight="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sign in with Apple" android:layout_centerInParent="true" android:layout_centerVertical="true" android:paddingStart="24.0dp" android:paddingEnd="0.0dp" app:fontName="@string/font_times_bold" app:useFont="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

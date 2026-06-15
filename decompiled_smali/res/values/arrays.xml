@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="arrGoingOutHour">
+        <item>Giờ Tuyệt Hỷ</item>
+        <item>Giờ Đại An</item>
+        <item>Giờ Tốc Hỷ</item>
+        <item>Giờ Lưu Miền</item>
+        <item>Giờ Xích Khẩu</item>
+        <item>Giờ Tiểu Các</item>
+    </string-array>
+    <string-array name="arr_remove_adv">
+        <item>Chưa gỡ</item>
+        <item>Gỡ 1 năm</item>
+        <item>Gỡ vĩnh viễn</item>
+    </string-array>
+    <string-array name="arr_type_of_date">
+        <item>Xây dựng</item>
+        <item>Kinh doanh</item>
+        <item>Cưới hỏi</item>
+        <item>An táng</item>
+    </string-array>
+    <string-array name="arr_vn_city_list">
+        <item>Tỉnh thành khác</item>
+        <item>Dùng định vị GPS</item>
+        <item>Hà Nội</item>
+        <item>TP Hồ Chí Minh</item>
+        <item>An Giang</item>
+        <item>Bà Rịa - Vũng Tàu</item>
+        <item>Bạc Liêu</item>
+        <item>Bắc Giang</item>
+        <item>Bắc Kạn</item>
+        <item>Bắc Ninh</item>
+        <item>Bến Tre</item>
+        <item>Bình Dương</item>
+        <item>Bình Định</item>
+        <item>Bình Phước</item>
+        <item>Bình Thuận</item>
+        <item>Cao Bằng</item>
+        <item>Cà Mau</item>
+        <item>Cần Thơ</item>
+        <item>Hải Phòng</item>
+        <item>Đà Nẵng</item>
+        <item>Gia Lai</item>
+        <item>Hòa Bình</item>
+        <item>Hà Giang</item>
+        <item>Hà Nam</item>
+        <item>Hà Tĩnh</item>
+        <item>Hưng Yên</item>
+        <item>Hải Dương</item>
+        <item>Hậu Giang</item>
+        <item>Điện Biên</item>
+        <item>Đắk Lắk</item>
+        <item>Đắk Nông</item>
+        <item>Đồng Nai</item>
+        <item>Đồng Tháp</item>
+        <item>Khánh Hòa</item>
+        <item>Kiên Giang</item>
+        <item>Kon Tum</item>
+        <item>Lai Châu</item>
+        <item>Long An</item>
+        <item>Lào Cai</item>
+        <item>Lâm Đồng</item>
+        <item>Lạng Sơn</item>
+        <item>Nam Định</item>
+        <item>Nghệ An</item>
+        <item>Ninh Bình</item>
+        <item>Ninh Thuận</item>
+        <item>Phú Thọ</item>
+        <item>Phú Yên</item>
+        <item>Quảng Bình</item>
+        <item>Quảng Nam</item>
+        <item>Quảng Ngãi</item>
+        <item>Quảng Ninh</item>
+        <item>Quảng Trị</item>
+        <item>Sóc Trăng</item>
+        <item>Sơn La</item>
+        <item>Thanh Hóa</item>
+        <item>Thái Bình</item>
+        <item>Thái Nguyên</item>
+        <item>Thừa Thiên - Huế</item>
+        <item>Tiền Giang</item>
+        <item>Trà Vinh</item>
+        <item>Tuyên Quang</item>
+        <item>Tây Ninh</item>
+        <item>Vĩnh Long</item>
+        <item>Vĩnh Phúc</item>
+        <item>Yên Bái</item>
+    </string-array>
+    <string-array name="note_date_announce">
+        <item>Không nhắc</item>
+        <item>Nhắc trong ngày</item>
+        <item>Nhắc trước 1 ngày</item>
+        <item>Nhắc trước 2 ngày</item>
+        <item>Nhắc trước 3 ngày</item>
+        <item>Nhắc trước 7 ngày</item>
+        <item>Nhắc trước 10 ngày</item>
+        <item>Nhắc trước 15 ngày</item>
+    </string-array>
+    <string-array name="note_priority">
+        <item>Mức quan trọng: 1</item>
+        <item>Mức quan trọng: 2</item>
+        <item>Mức quan trọng: 3</item>
+        <item>Mức quan trọng: 4</item>
+    </string-array>
+    <string-array name="note_repeat">
+        <item>Lặp lại ở mọi năm</item>
+        <item>Chỉ tác dụng trong 1 năm</item>
+        <item>Lặp lại bắt đầu từ năm</item>
+        <item>Lặp lại ở mọi tháng</item>
+    </string-array>
+    <string-array name="note_solar_lunar">
+        <item>Theo Dương lịch</item>
+        <item>Theo Âm lịch</item>
+    </string-array>
+    <string-array name="setting_date_announce">
+        <item>Trước 1 ngày</item>
+        <item>Trong ngày</item>
+        <item>Không nhắc</item>
+        <item>Trước 2 ngày</item>
+    </string-array>
+    <string-array name="setting_widget_timer_style">
+        <item>Giờ:phút, VD: 3:05</item>
+        <item>Giờ:phút:giây, VD: 3:05:09</item>
+        <item>Giờ:phút AM/PM, VD: 3:05 AM</item>
+        <item>Giờ:phút:giây AM/PM, VD: 3:05:09 AM</item>
+        <item>Giờ:phút (24 giờ), VD: 15:05</item>
+        <item>Giờ:phút:giây (24 giờ), VD: 15:05:09</item>
+    </string-array>
+    <string-array name="setting_widget_timer_style_format">
+        <item>h:mm</item>
+        <item>h:mm:ss</item>
+        <item>h:mm a</item>
+        <item>h:mm:ss a</item>
+        <item>H:mm</item>
+        <item>H:mm:ss</item>
+    </string-array>
+    <string-array name="solar_day_size">
+        <item>Lớn</item>
+        <item>Nhỏ</item>
+    </string-array>
+    <string-array name="travel_title">
+        <item>VIỆT NAM</item>
+        <item>QUỐC TẾ</item>
+    </string-array>
+    <string-array name="zodiac_type">
+        <item>XEM TÍNH CÁCH</item>
+        <item>XEM TÌNH YÊU</item>
+    </string-array>
+</resources>

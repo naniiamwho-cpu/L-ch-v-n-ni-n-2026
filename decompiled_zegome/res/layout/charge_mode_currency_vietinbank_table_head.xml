@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <TextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Mã" android:shadowColor="@color/gray" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" />
+    </LinearLayout>
+    <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+    <LinearLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.5">
+        <TextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Tỷ giá LNH" android:shadowColor="@color/gray" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" />
+    </LinearLayout>
+    <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+    <RelativeLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="4.0">
+        <TextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/idtvc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Tỷ giá mua" android:shadowColor="@color/gray" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/idtvc">
+            <TextView android:textSize="12.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Tiền mặt và Sec" android:shadowColor="@color/gray" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" android:layout_weight="1.0" />
+            <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Chuyển khoản" android:shadowColor="@color/gray" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+    <View android:background="@color/blue_sky" android:layout_width="1.0dp" android:layout_height="match_parent" />
+    <LinearLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="2.0">
+        <TextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Bán ra" android:shadowColor="@color/gray" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" />
+    </LinearLayout>
+</LinearLayout>

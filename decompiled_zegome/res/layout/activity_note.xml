@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/activity_note" android:background="@drawable/bg_v2" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/header_height_min" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2_dp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/note_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="Ghi chú ngày 09/09/2017" android:shadowColor="#ff000000" android:shadowDx="2.0" android:shadowDy="3.0" android:shadowRadius="3.0" android:layout_centerVertical="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/header_shape_top">
+        <LinearLayout android:orientation="vertical" android:id="@id/bottom_view_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <View android:id="@id/banner_ad_container_divider_line" android:background="@color/silver" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <FrameLayout android:id="@id/banner_ad_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <View android:layout_width="match_parent" android:layout_height="0.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_view_container" android:layout_alignParentTop="true">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.zegome.support.widget.ZToggleButton android:textSize="@dimen/text_size_h4" android:textColor="@color/white" android:id="@id/note_bt_day" android:background="@drawable/bt_note_date_selection" android:paddingLeft="8.0dp" android:paddingTop="2.0dp" android:paddingRight="8.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:checked="true" android:textOn="Ngày" android:textOff="Ngày" android:minWidth="0.0dp" android:minHeight="0.0dp" android:layout_alignParentRight="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                    <com.zegome.support.widget.ZToggleButton android:textSize="@dimen/text_size_h4" android:textColor="@color/white" android:id="@id/note_bt_month" android:background="@drawable/bt_note_date_selection" android:paddingLeft="8.0dp" android:paddingTop="2.0dp" android:paddingRight="8.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:checked="false" android:textOn="Tháng" android:textOff="Tháng" android:minWidth="0.0dp" android:minHeight="0.0dp" android:layout_alignParentRight="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                    <com.zegome.support.widget.ZToggleButton android:textSize="@dimen/text_size_h4" android:textColor="@color/white" android:id="@id/note_bt_year" android:background="@drawable/bt_note_date_selection" android:paddingLeft="8.0dp" android:paddingTop="2.0dp" android:paddingRight="8.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:checked="false" android:textOn="Năm" android:textOff="Năm" android:minWidth="0.0dp" android:minHeight="0.0dp" android:layout_alignParentRight="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                </LinearLayout>
+                <LinearLayout android:gravity="end|center" android:id="@id/note_layout_date" android:background="@drawable/shape_round_stroke" android:paddingLeft="8.0dp" android:paddingTop="2.0dp" android:paddingRight="8.0dp" android:paddingBottom="2.0dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:id="@id/note_tv_date" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="9/9/2017" app:fontName="@string/font_times_bold" app:useFont="true" />
+                    <ImageView android:id="@id/note_im_date_dropdown" android:paddingLeft="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/header_ic_drop_down" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </LinearLayout>
+            </RelativeLayout>
+            <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="8.0dp" />
+            <RelativeLayout android:paddingTop="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/note_recyclerview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentTop="true" android:overScrollMode="never" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

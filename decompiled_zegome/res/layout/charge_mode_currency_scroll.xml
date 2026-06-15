@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/charge_mode_currency_scroll_root" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textColor="@color/blue_sky" android:gravity="center" android:layout_gravity="center" android:id="@id/vcb_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Thông tin được cập nhật sớm nhất, nhưng chỉ mang tính tham khảo. Khách hàng nên đến trực tiếp ngân hàng để biết thông tin chính xác nhất!" android:shadowColor="@color/gray" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" android:layout_alignParentTop="true" />
+            <Button android:theme="@style/MyButtonStyle" android:textSize="@dimen/text_size_h2" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_currency_error_notify" android:background="@drawable/bt_default" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:text="Báo lỗi" android:layout_below="@id/vcb_title" android:layout_alignParentRight="true" android:onClick="onErrorNotify" android:layout_alignParentEnd="true" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/charge_mode_currency_error_notify">
+                <TextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Ngân hàng Vietcombank" android:shadowColor="@color/gray" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" android:layout_alignParentTop="true" />
+                <ListView android:id="@id/charge_mode_currency_listview_vcb" android:background="@drawable/shape_skype_border_only" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <ProgressBar android:id="@id/charge_mode_currency_progressbar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="?android:progressBarStyleLarge" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="vertical" android:id="@id/charge_mode_currency_vietinbank_table" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp">
+            <TextView android:textSize="16.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/charge_mode_currency_vietinbank_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Ngân hàng VietinBank" android:shadowColor="@color/gray" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" android:layout_alignParentTop="true" />
+            <LinearLayout android:orientation="vertical" android:id="@id/vietinbank_table" android:background="@drawable/shape_skype_border_only" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/charge_mode_currency_vietinbank_tv">
+                <include layout="@layout/charge_mode_currency_vietinbank_table_head" />
+                <View android:background="@color/blue_sky" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                <ListView android:id="@id/charge_mode_currency_listview_vietinbank" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textColor="@color/yellow" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="@string/currency_vietinbank" android:shadowColor="@color/gray" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" android:layout_below="@id/vietinbank_table" />
+            <ProgressBar android:id="@id/charge_mode_currency_vietinbank_progressbar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="?android:progressBarStyleLarge" />
+        </RelativeLayout>
+    </LinearLayout>
+</ScrollView>

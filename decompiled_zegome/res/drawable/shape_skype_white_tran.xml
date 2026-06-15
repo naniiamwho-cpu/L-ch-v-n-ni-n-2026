@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="2.0px" android:color="@color/skype" />
+    <gradient android:startColor="#44ffffff" android:endColor="#44ffffff" android:angle="0.0" />
+    <padding android:left="5.0dp" android:top="5.0dp" android:right="5.0dp" android:bottom="5.0dp" />
+</shape>

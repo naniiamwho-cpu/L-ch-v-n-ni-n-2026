@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/main_center_day" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/center_day_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:qwerjk="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center|top" android:id="@id/imgBG" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="5.0dp" android:layout_marginBottom="140.0dp" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center|top" android:orientation="vertical" android:id="@id/rlDate" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/tvTopSpace" android:layout_width="match_parent" android:layout_height="30.0dp" android:text=" " />
+        <com.qwerjk.better_text.MagicTextView android:textSize="165.0dp" android:textStyle="bold" android:textColor="#074196" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvDateNumber" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="70.0dp" android:text="15" qwerjk:outerShadowColor="#777777" qwerjk:outerShadowDx="3.0" qwerjk:outerShadowDy="5.0" qwerjk:outerShadowRadius="5.0" qwerjk:strokeColor="#ffffff" qwerjk:strokeJoinStyle="round" qwerjk:strokeMiter="2.0" qwerjk:strokeWidth="3.0" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center|bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/rlDanhNgon" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="45.0dp" layout="@layout/item_famous_saying" />
+        <include android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="220.0dp" layout="@layout/item_current_day" />
+        <TextView android:textSize="16.0sp" android:layout_gravity="center_horizontal" android:id="@id/tvBottomSpace" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="50.0dp" android:text=" " />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,52 @@
+.class Lz5/b$d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lz5/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "d"
+.end annotation
+
+
+# static fields
+.field private static final a:Lz5/b;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lz5/b;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, Lz5/b;-><init>(Lz5/c;)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lz5/b$d;->a:Lz5/b;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method static bridge synthetic a()Lz5/b;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lz5/b$d;->a:Lz5/b;
+
+    return-object v0
+.end method

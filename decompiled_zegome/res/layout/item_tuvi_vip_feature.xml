@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.zegome.support.widget.CircleImageView android:gravity="center" android:id="@id/item_tuvi_vip_feature_im_icon" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_margin="8.0dp" android:src="@drawable/ic_ngaytot" app:civ_border_color="@color/white" app:civ_border_width="1.0dp" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.zegome.support.widget.CircleImageView android:id="@id/item_tuvi_vip_feature_layout_right" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="8.0dp" android:src="@drawable/ic_vip_icon" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:civ_border_color="@color/white" app:civ_border_width="1.0dp" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/item_tuvi_vip_feature_layout_right" android:layout_centerVertical="true" android:layout_toStartOf="@id/item_tuvi_vip_feature_layout_right">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:id="@id/item_tuvi_vip_feature_tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Xem Ngày Tốt" android:maxLines="1" android:textAllCaps="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h4" android:textColor="@color/white" android:id="@id/item_tuvi_vip_feature_tv_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Giúp tra cứu và chọn Ngày Tốt khi muốn làm các việc đại sự. Thông tin chi tiết, dễ hiểu, dễ so sánh" android:maxLines="3" app:fontName="@string/font_times_italic" app:useFont="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

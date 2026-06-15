@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center_horizontal" android:id="@id/item_current_day" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvCurrDayOfWeek1" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/day_of_week1" />
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvCurrDayOfWeek2" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/day_of_week2" />
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvCurrDayOfWeek3" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/day_of_week3" />
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvCurrDayOfWeek4" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/day_of_week4" />
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvCurrDayOfWeek5" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/day_of_week" />
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvCurrDayOfWeek6" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/day_of_week" />
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvCurrDayOfWeek7" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/day_of_week" />
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvCurrDayOfWeek8" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/day_of_week" />
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvCurrDayOfWeek" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thứ..." style="@style/day_of_week" />
+</FrameLayout>

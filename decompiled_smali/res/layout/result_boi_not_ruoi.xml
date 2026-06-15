@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#000000" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+      xmlns:gesture-image="http://schemas.polites.com/android">
+        <TextView android:gravity="center" android:id="@id/tvLoaiBoi_result_boi_not_ruoi" android:background="@drawable/boith_bg_dialog_sl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/marginTB" android:text="@string/nam_sau" android:layout_centerHorizontal="true" style="@style/tv_title_result_boi" />
+        <com.polites.android.GestureImageView android:id="@id/imgLoaiBoi_result_boi_not_ruoi" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/marginT_subject_boi" android:scaleType="centerInside" android:layout_below="@id/tvLoaiBoi_result_boi_not_ruoi" gesture-image:max-scale="5.0" gesture-image:min-scale="0.75" />
+        <RelativeLayout android:id="@id/rlLoadingMask" android:background="#dd4c808d" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ProgressBar android:id="@id/pbLoadingBar" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+            <TextView android:gravity="center_horizontal" android:id="@id/tvLoadingLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_5dp" android:text="@string/ad_rewarded_loading" android:layout_below="@id/pbLoadingBar" android:layout_centerHorizontal="true" style="@style/regular_white" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

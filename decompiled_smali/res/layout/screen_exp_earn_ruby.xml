@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/earn_content" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5.0dp" android:layout_marginTop="3.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="3.0dp">
+        <TextView android:textSize="16.0dp" android:gravity="center_horizontal" android:id="@id/tvMessage" android:padding="8.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="25.0dp" android:text="@null" />
+        <ListView android:id="@id/listApp2EarnRuby" android:paddingTop="4.0dp" android:paddingBottom="@dimen/space_55dp" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:dividerHeight="5.0dp" />
+        <RelativeLayout android:id="@id/rlSpace" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/space_55dp" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="@dimen/space_5dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <CheckedTextView android:textSize="@dimen/text_size_18" android:textColor="@color/color_cyan" android:gravity="left|center" android:id="@id/tvItemHeadline" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Abc" android:drawableLeft="@drawable/icon_content_close" android:drawablePadding="@dimen/space_5dp" />
+        <TextView android:textSize="@dimen/text_size_16" android:textColor="@color/color_white" android:id="@id/tvItemContent" android:padding="@dimen/space_5dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_12dp" android:layout_marginTop="@dimen/space_5dp" />
+    </LinearLayout>
+</LinearLayout>

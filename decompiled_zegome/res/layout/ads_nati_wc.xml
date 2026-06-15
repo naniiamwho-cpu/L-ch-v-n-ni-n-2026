@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/ads_color_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ads_nati_wc_im" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/ads_color_black_80" android:id="@id/ads_nati_wc_tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="36.0dp" android:layout_marginRight="36.0dp" android:layout_marginBottom="4.0dp" android:text="@string/ads_wcb_content" android:layout_above="@id/ads_nati_wc_bt_continue" android:layout_centerHorizontal="true" android:textAlignment="center" android:layout_marginHorizontal="36.0dp" />
+    <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="@color/ads_color_grey_500" android:id="@id/ads_nati_wc_bt_continue" android:paddingLeft="24.0dp" android:paddingTop="16.0dp" android:paddingRight="24.0dp" android:paddingBottom="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ads_wcb_continue" android:layout_above="@id/ads_nati_wc_container" android:layout_centerHorizontal="true" android:paddingHorizontal="24.0dp" android:paddingVertical="16.0dp" />
+    <FrameLayout android:id="@id/ads_nati_wc_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:minHeight="190.0dp" android:layout_alignParentBottom="true">
+        <include layout="@layout/ads_nati_banner_shimmer" />
+    </FrameLayout>
+</RelativeLayout>

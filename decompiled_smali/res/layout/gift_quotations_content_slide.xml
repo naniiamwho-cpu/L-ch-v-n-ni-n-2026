@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/layoutSlideQuotation" android:background="@drawable/gift_quotation_bg_repeated" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/quotations_title" android:background="@drawable/gift_quotation_title_bg_repeated" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/quotations_back" android:padding="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/gift_quotations_back_selector" android:layout_centerVertical="true" android:contentDescription="@string/contentDescription" />
+            <TextView android:textSize="22.0sp" android:gravity="left|center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="@string/gift_quotation_title" android:layout_centerVertical="true" style="@style/shaddow_bold_white" />
+            <ImageView android:id="@id/quotations_email" android:background="@drawable/gift_btn_email" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:onClick="onClickEmail" android:contentDescription="@string/contentDescription" />
+            <ImageView android:id="@id/quotations_share" android:background="@drawable/gift_btn_share" android:padding="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_toLeftOf="@id/quotations_email" android:layout_centerVertical="true" android:onClick="onClickSharing" android:contentDescription="@string/contentDescription" />
+        </RelativeLayout>
+        <androidx.viewpager.widget.ViewPager android:layout_gravity="top" android:id="@id/quotations_slide_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rlLoadingMask" android:background="#cca78c60" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ProgressBar android:id="@id/pbLoadingBar" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        <TextView android:gravity="center_horizontal" android:id="@id/tvLoadingLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_5dp" android:text="@string/ad_rewarded_loading" android:layout_below="@id/pbLoadingBar" android:layout_centerHorizontal="true" style="@style/regular_white" />
+    </RelativeLayout>
+</FrameLayout>

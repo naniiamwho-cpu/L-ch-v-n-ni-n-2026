@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#a1a1a1" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/native_ad_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    <androidx.viewpager.widget.ViewPager android:orientation="horizontal" android:id="@id/ngaytot_detail_vp" android:paddingLeft="25.0dp" android:paddingTop="10.0dp" android:paddingRight="25.0dp" android:paddingBottom="10.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/native_ad_container" android:paddingHorizontal="25.0dp" android:paddingVertical="10.0dp" />
+    <ImageView android:id="@id/ngaytot_detail_bt_close" android:padding="13.0dp" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/ic_close" android:scaleType="fitXY" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

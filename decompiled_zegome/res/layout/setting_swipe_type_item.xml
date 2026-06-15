@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/wall_trungthu" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/num1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/n_red3" />
+        <ImageView android:id="@id/num2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/n_red0" android:layout_toRightOf="@id/num1" />
+    </RelativeLayout>
+    <RelativeLayout android:orientation="vertical" android:background="@drawable/lich_solar_textbg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:textSize="15.0sp" android:textStyle="italic" android:textColor="#ff11219c" android:gravity="center" android:id="@id/lich_solar_text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Đạo đức không gì hơn là lòng tôn kính cuộc sống." android:maxLines="4" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="15.0sp" android:textStyle="italic" android:textColor="@color/red" android:gravity="center" android:id="@id/lich_solar_text2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Albert Scheweitzer" android:layout_below="@id/lich_solar_text1" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

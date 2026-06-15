@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ads_nati_loading_root" android:background="@color/ads_color_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/ads_nati_loading_progress" android:layout_width="40.0dp" android:layout_height="40.0dp" android:indeterminate="true" android:indeterminateTint="@color/ads_color_black_80" style="?android:progressBarStyle" />
+        <TextView android:textSize="20.0dp" android:textColor="@color/ads_color_black_80" android:id="@id/ads_nati_loading_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/ads_loading" />
+    </LinearLayout>
+</FrameLayout>

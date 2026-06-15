@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/rlWidgetMonth" android:background="@drawable/round_border_frame" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="390.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dp">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="180.0dp" android:layout_height="wrap_content">
+            <TextView android:textSize="34.0dp" android:gravity="center|bottom" android:id="@id/tvWidgetTopCalMonth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12" style="@style/widget_shaddow_bold_cyan" />
+            <TextView android:textSize="34.0dp" android:gravity="center|bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/" style="@style/widget_shaddow_bold_cyan" />
+            <TextView android:textSize="34.0dp" android:gravity="center|bottom" android:id="@id/tvWidgetTopCalYear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2018" style="@style/widget_shaddow_bold_cyan" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/rlMainLichThang" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+            <TextView android:background="#824300" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <TextView android:background="#ff4d38" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/titleDay" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Hai" android:layout_weight="1.0" style="@style/widget_shaddow_regular_white" />
+            <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ba" android:layout_weight="1.0" style="@style/widget_shaddow_regular_white" />
+            <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tư" android:layout_weight="1.0" style="@style/widget_shaddow_regular_white" />
+            <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Năm" android:layout_weight="1.0" style="@style/widget_shaddow_regular_white" />
+            <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sáu" android:layout_weight="1.0" style="@style/widget_shaddow_regular_white" />
+            <TextView android:textColor="#9a1010" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Bảy" android:layout_weight="1.0" style="@style/widget_regular_white" />
+            <TextView android:textColor="#ff0000" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CN" android:layout_weight="1.0" style="@style/widget_regular_white" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0.0dp">
+            <TextView android:background="#824300" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <TextView android:background="#ff4d38" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        </LinearLayout>
+        <TextView android:textSize="20.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/empty_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/str_widget_loading" />
+        <LinearLayout android:orientation="vertical" android:id="@id/widget_calendar_grid" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_margin="0.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

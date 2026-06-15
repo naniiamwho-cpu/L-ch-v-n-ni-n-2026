@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/and_trans" android:clickable="false" android:layout_width="300.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/popup_layout_container" android:background="@drawable/bg_dialog_review" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/dialog_permission_request_layout_rating" android:paddingTop="10.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/dialog_permission_request_im_appicon" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@mipmap/ic_launcher" android:scaleType="fitXY" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3_dp" android:textColor="@color/black_70" android:id="@id/dialog_permission_request_tv_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/permission_notification" android:maxLines="5" android:layout_marginStart="10.0dp" android:layout_marginEnd="8.0dp" app:fontName="@string/font_times" app:useFont="true" />
+        </LinearLayout>
+        <View android:id="@id/dialog_permission_request_line_horizontal" android:background="#b0b0b0" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="40.0dp">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3_dp" android:textColor="#b0b0b0" android:gravity="center" android:id="@id/dialog_permission_request_tv_bt_negative" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/permission_ask_cancel" android:layout_weight="1.0" android:textAllCaps="false" app:fontName="@string/font_times" app:useFont="true" />
+            <View android:id="@id/dialog_permission_request_line_vertical" android:background="#b0b0b0" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2_dp" android:textColor="@color/blue_500" android:gravity="center" android:id="@id/dialog_permission_request_tv_bt_positive" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/permission_ask_ok" android:layout_weight="1.0" android:textAllCaps="false" app:fontName="@string/font_times_bold" app:useFont="true" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

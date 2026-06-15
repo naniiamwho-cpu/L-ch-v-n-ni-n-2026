@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="8.0dp" android:paddingTop="5.0dp" android:paddingRight="8.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/handbook_item_img" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_tet_item" android:scaleType="fitXY" />
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:id="@id/item_handbook_tv_title" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" app:fontName="@string/font_times_bold" app:useFont="true" />
+    </LinearLayout>
+    <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="50.0dp" android:layout_marginStart="15.0dp" />
+</LinearLayout>

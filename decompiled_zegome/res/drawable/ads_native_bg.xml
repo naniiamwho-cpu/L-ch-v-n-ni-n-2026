@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/ads_native_ad_corner_radius" />
+    <solid android:color="@android:color/transparent" />
+    <stroke android:width="@dimen/ads_native_ad_stroke_width" android:color="@color/ads_color_native_ad_stroke_color" />
+    <padding android:left="@dimen/ads_native_ad_padding" android:top="@dimen/ads_native_ad_padding" android:right="@dimen/ads_native_ad_padding" android:bottom="@dimen/ads_native_ad_padding" />
+</shape>

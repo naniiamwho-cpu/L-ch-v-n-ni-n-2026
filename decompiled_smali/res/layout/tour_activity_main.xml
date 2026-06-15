@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#000000" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="vertical" android:id="@id/rlMain" android:background="#dcdbd6" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textSize="18.0sp" android:textColor="#0000ee" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="38.0dp" android:text="SỔ TAY DU LỊCH" />
+            <vn.app.tourist_book.Libraries.PagerSlidingTabStrip android:id="@id/tabs" android:background="@color/background_tab" android:layout_width="match_parent" android:layout_height="40.0dp" />
+            <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_below="@id/tabs" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="top" android:id="@id/imvPlane" android:background="@drawable/plane" android:visibility="gone" android:layout_width="150.0dp" android:layout_height="45.0dp" />
+        <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/rlDownloading" android:background="#77000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ProgressBar android:id="@id/progressbar" android:layout_width="80.0dp" android:layout_height="80.0dp" android:indeterminate="true" android:layout_centerInParent="true" />
+            <TextView android:textSize="14.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tvLoading" android:layout_width="60.0dp" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="0%" android:layout_centerInParent="true" />
+            <TextView android:textSize="16.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Đang tải dữ liệu..." android:layout_below="@id/progressbar" />
+        </RelativeLayout>
+    </FrameLayout>
+</RelativeLayout>

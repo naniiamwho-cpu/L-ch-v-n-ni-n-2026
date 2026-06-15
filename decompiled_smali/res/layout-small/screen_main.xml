@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/rlMainScreen" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="top" android:layout_gravity="top" android:background="@drawable/bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="65.0dp">
+        <androidx.viewpager.widget.ViewPager android:id="@id/pager" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:layout_gravity="center|top" android:id="@id/topCalendar" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/main_top_frame" />
+        <include android:id="@id/weather" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="-20.0dp" android:layout_below="@id/topCalendar" layout="@layout/main_weather" />
+        <include android:layout_gravity="center|bottom" android:id="@id/rlMainLunarCal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" layout="@layout/main_lunar_area" />
+    </RelativeLayout>
+</FrameLayout>

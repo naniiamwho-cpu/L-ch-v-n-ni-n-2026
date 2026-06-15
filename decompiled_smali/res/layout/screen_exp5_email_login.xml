@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:gravity="center" android:background="@drawable/bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="#44326b29" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="45.0dp" />
+            <TextView android:textSize="@dimen/text_size_18" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/space_5dp" android:text="@string/str_acc_login_title" style="@style/shaddow_bold_cyan" />
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/space_5dp">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/llREgisterForm" android:background="@drawable/round_border_frame" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp">
+                        <TextView android:textSize="15.0dp" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="80.0dp" android:text="Email: " style="@style/shaddow_bold_white" />
+                        <EditText android:textSize="@dimen/text_size_16dp" android:id="@id/etEmail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_5dp" android:minWidth="240.0dp" android:hint="@string/str_acc_email_hint" android:inputType="textEmailAddress" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_5dp">
+                        <TextView android:textSize="15.0dp" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="80.0dp" android:text="Mật khẩu: " style="@style/shaddow_bold_white" />
+                        <EditText android:textSize="@dimen/text_size_16dp" android:id="@id/etPassword" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_5dp" android:minWidth="240.0dp" android:hint="@string/str_acc_pass_hint" android:inputType="textPassword" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/space_15dp">
+                        <Button android:textSize="16.0dp" android:gravity="center" android:id="@id/btLogInCancel" android:background="@drawable/button_bg_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/space_15dp" android:minWidth="130.0dp" android:text="@string/str_quit" style="@style/regular_black" />
+                        <Button android:textSize="16.0dp" android:gravity="center" android:id="@id/btLogInAccept" android:background="@drawable/button_bg_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_15dp" android:minWidth="130.0dp" android:text="@string/str_acc_btn_login" style="@style/regular_black" />
+                    </LinearLayout>
+                    <TextView android:textSize="@dimen/text_size_16dp" android:textStyle="italic" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/space_10dp" android:text="@string/str_acc_pass_suggestion" style="@style/regular_white" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/llLogInLoading" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textColor="@color/color_yellow" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_15dp" android:layout_marginBottom="@dimen/space_5dp" android:text="@string/str_acc_doing_login" style="@style/regular_white" />
+                    <ProgressBar android:layout_gravity="center" android:layout_width="100.0dp" android:layout_height="100.0dp" />
+                    <TextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/space_5dp" android:text="@string/str_acc_pls_wait" style="@style/regular_white" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/text_size_16dp" android:textColor="@color/color_yellow" android:gravity="center" android:id="@id/tvLogInResultMessage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_20dp" android:layout_marginBottom="@dimen/space_10dp" android:text="Message" style="@style/shaddow_bold_white" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/llRegisterArea" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:background="#858585" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="@dimen/space_40dp" android:layout_marginRight="@dimen/space_40dp" />
+                <TextView android:textSize="15.0dp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_10dp" android:layout_marginBottom="@dimen/space_10dp" android:text="Nếu chưa có tài khoản, bạn hãy đăng ký:" style="@style/shaddow_bold_white" />
+                <Button android:textSize="16.0dp" android:gravity="center" android:id="@id/btnRegister" android:background="@drawable/button_bg_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/space_15dp" android:minWidth="130.0dp" android:text="Đăng ký" style="@style/regular_black" />
+            </LinearLayout>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="3.0" />
+        </LinearLayout>
+        <include android:layout_gravity="top" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/content_top_frame" />
+        <include android:gravity="bottom" android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/content_bottom_frame" />
+    </FrameLayout>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.zegome.support.widget.pagers.TabStrip android:layout_gravity="center" android:id="@id/support_container_tabstrip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginLeft="0.0dp" android:layout_marginRight="0.0dp" app:pstsIndicatorColor="#ccffffff" app:pstsIndicatorHeight="3.0dp" app:pstsShouldExpand="false" app:pstsTextAllCaps="false" app:pstsUnderlineColor="#10000000" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/support_container_pager" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

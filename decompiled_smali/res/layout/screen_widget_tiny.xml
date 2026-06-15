@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layoutWidget" android:background="@drawable/widget_tiny_bg" android:padding="1.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/space_5dp" android:minHeight="72.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/space_5dp">
+        <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="0.01">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/space_3dp" android:src="@drawable/widget_sun" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="0.1">
+            <TextView android:textSize="26.0dp" android:textColor="#ff935e" android:id="@id/tvWidgetTinySolarDay" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="dd" android:layout_alignParentRight="true" style="@style/widget_shaddow_bold_white" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/widget_line1" />
+            <TextView android:textSize="26.0dp" android:textColor="#ff935e" android:id="@id/tvWidgetTinySolarMonth" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="mm" android:layout_alignParentRight="true" style="@style/widget_shaddow_bold_white" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text=" " android:layout_weight="0.18" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="0.5">
+            <TextClock android:textSize="38.0dp" android:gravity="center" android:layout_gravity="center" android:id="@id/tcClock" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_5dp" android:layout_marginRight="@dimen/space_5dp" android:format12Hour="h:mm" style="@style/widget_shaddow_bold_green" />
+            <TextView android:textSize="25.0dp" android:textStyle="bold" android:id="@id/tvWidgetDayOfWeek" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/space_5dp" android:layout_marginTop="2.0dp" android:text="Chủ Nhật" style="@style/widget_shaddow_bold_white" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text=" " android:layout_weight="0.18" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="0.1">
+            <TextView android:textSize="26.0dp" android:textColor="#01baff" android:id="@id/tvWidgetTinyLunarDay" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="d" android:layout_alignParentRight="true" style="@style/widget_shaddow_bold_white" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/widget_line2" />
+            <TextView android:textSize="26.0dp" android:textColor="#01baff" android:id="@id/tvWidgetTinyLunarMonth" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="m" android:layout_alignParentRight="true" style="@style/widget_shaddow_bold_white" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="0.01">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/space_3dp" android:src="@drawable/widget_moon" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

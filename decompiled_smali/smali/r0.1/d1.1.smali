@@ -1,0 +1,59 @@
+.class public final synthetic Lr0/d1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic n:Lr0/h1;
+
+.field public final synthetic o:Landroid/content/Context;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lr0/h1;Landroid/content/Context;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lr0/d1;->n:Lr0/h1;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lr0/d1;->o:Landroid/content/Context;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lr0/d1;->n:Lr0/h1;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lr0/d1;->o:Landroid/content/Context;
+
+    .line 4
+    .line 5
+    const/4 v2, 0x0
+
+    .line 6
+    invoke-virtual {v0, v1, v2}, Lr0/h1;->l(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method

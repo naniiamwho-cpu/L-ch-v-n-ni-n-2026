@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h1" android:textColor="@color/yellow_500" android:gravity="center" android:id="@id/phongtho_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Phong thủy phòng thờ" app:fontName="@string/font_times_bold" app:useFont="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:id="@id/phongtho_content" android:paddingTop="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hoatay_intro" app:fontName="@string/font_times" app:useFont="true" />
+            <View android:layout_width="match_parent" android:layout_height="10.0dp" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

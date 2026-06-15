@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#666666" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/date_selection_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="1.0dp">
+        <RelativeLayout android:background="#66111111" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/text_size_16" android:textColor="@color/color_white" android:id="@id/tvTitle" android:padding="@dimen/space_8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chọn ngày" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/text_size_17" android:textColor="@color/color_cyan" android:layout_gravity="center" android:id="@id/tvSubTitle" android:padding="@dimen/space_18dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chọn ngày theo dương lịch:" />
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/round_border_frame" android:paddingLeft="@dimen/space_15dp" android:paddingRight="@dimen/space_15dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_10dp" android:weightSum="3.0">
+                <TextView android:textSize="@dimen/text_size_16" android:textColor="@color/color_yellow" android:gravity="center" android:layout_gravity="bottom" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Ngày" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/text_size_16" android:textColor="@color/color_yellow" android:gravity="center" android:layout_gravity="bottom" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Tháng" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/text_size_16" android:textColor="@color/color_yellow" android:gravity="center" android:layout_gravity="bottom" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Năm" android:layout_weight="1.0" />
+            </LinearLayout>
+            <DatePicker android:layout_gravity="center" android:id="@id/dpSelectionDate" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="@dimen/content_date_picker_height" android:startYear="1900" android:endYear="2100" android:spinnersShown="true" android:calendarViewShown="false" android:datePickerMode="spinner" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/text_size_15" android:textColor="@color/color_white" android:layout_gravity="center" android:id="@id/tvExplaination" android:padding="@dimen/space_10dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lưu ý: Giải thích" />
+        <LinearLayout android:orientation="horizontal" android:background="#999999" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_15dp">
+            <Button android:textColor="@color/color_white" android:id="@id/btCancel" android:background="@color/color_dialog_button_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_marginRight="1.0dp" android:minHeight="@dimen/space_35dp" android:text="Cancel" android:layout_weight="1.0" />
+            <Button android:textColor="@color/color_white" android:id="@id/btOK" android:background="@color/color_dialog_button_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:minHeight="@dimen/space_35dp" android:text="OK" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

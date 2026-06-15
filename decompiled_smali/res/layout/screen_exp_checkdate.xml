@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/llSlidemenuitem" android:background="#86723b" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/layoutIndex" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@id/slideMenuGoodDay" android:background="@drawable/slider_item_selector_checkdate" android:paddingLeft="@dimen/slide_menu_padding_left" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_checkdate_goodday" android:drawableLeft="@drawable/slide_checkdate_goodday" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_checkdate_item" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" " android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="right|center" android:paddingRight="10.0dp" android:layout_width="34.0dp" android:layout_height="29.0dp" android:src="@drawable/icon_videoad" style="@style/slide_item" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/slideMenuWedding" android:background="@drawable/slider_item_selector_checkdate" android:paddingLeft="@dimen/slide_menu_padding_left" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_checkdate_wedding" android:drawableLeft="@drawable/slide_checkdate_wedding" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_checkdate_item" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" " android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="right|center" android:paddingRight="10.0dp" android:layout_width="34.0dp" android:layout_height="29.0dp" android:src="@drawable/icon_videoad" style="@style/slide_item" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/slideMenuHomeBuild" android:background="@drawable/slider_item_selector_checkdate" android:paddingLeft="@dimen/slide_menu_padding_left" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_checkdate_building" android:drawableLeft="@drawable/slide_checkdate_building" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_checkdate_item" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" " android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="right|center" android:id="@id/imgMoreBgsRubyIcon" android:paddingRight="10.0dp" android:layout_width="34.0dp" android:layout_height="29.0dp" android:src="@drawable/icon_videoad" style="@style/slide_item" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/slideMenuBiorhythm" android:background="@drawable/slider_item_selector_checkdate" android:paddingLeft="@dimen/slide_menu_padding_left" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_checkdate_biorhythm" android:drawableLeft="@drawable/slide_checkdate_biorhythm" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_checkdate_item" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" " android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="right|center" android:paddingRight="10.0dp" android:layout_width="34.0dp" android:layout_height="29.0dp" android:src="@drawable/icon_videoad" style="@style/slide_item" />
+            </LinearLayout>
+            <LinearLayout android:paddingLeft="@dimen/slide_menu_padding_left" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="@dimen/space_55dp" android:layout_marginTop="2.0dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

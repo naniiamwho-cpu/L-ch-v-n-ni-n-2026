@@ -1,0 +1,789 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="CM_APP_KEY">cfe343ef9da97b1c1872d9bd35374f05bda269180bf7841ea64cb77c5668d9df</string>
+    <string name="abc_action_bar_home_description">Navigate home</string>
+    <string name="abc_action_bar_up_description">Navigate up</string>
+    <string name="abc_action_menu_overflow_description">More options</string>
+    <string name="abc_action_mode_done">Done</string>
+    <string name="abc_activity_chooser_view_see_all">See all</string>
+    <string name="abc_activitychooserview_choose_application">Choose an app</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Search…</string>
+    <string name="abc_searchview_description_clear">Clear query</string>
+    <string name="abc_searchview_description_query">Search query</string>
+    <string name="abc_searchview_description_search">Search</string>
+    <string name="abc_searchview_description_submit">Submit query</string>
+    <string name="abc_searchview_description_voice">Voice search</string>
+    <string name="abc_shareactionprovider_share_with">Share with</string>
+    <string name="abc_shareactionprovider_share_with_application">Share with %s</string>
+    <string name="abc_toolbar_collapse_description">Collapse</string>
+    <string name="action_settings">Settings</string>
+    <string name="ad_attribution">AD</string>
+    <string name="ad_id">ca-app-pub-8201673446162725/8933374498</string>
+    <string name="admob_app_id">ca-app-pub-8201673446162725~3166042491</string>
+    <string name="ads_attribution">AD</string>
+    <string name="ads_des_icon">icon</string>
+    <string name="ads_des_media">media</string>
+    <string name="ads_des_rating">rating</string>
+    <string name="ads_dynamic_status_connect">Đang kết nối với máy chủ …</string>
+    <string name="ads_dynamic_status_init">Đang khởi tạo …</string>
+    <string name="ads_dynamic_status_personalize">Đang cá nhân hoá dữ liệu …</string>
+    <string name="ads_dynamic_status_resource">Đang tải tài nguyên …</string>
+    <string name="ads_dynamic_status_setup">Đang thiết lập ứng dụng …</string>
+    <string name="ads_gradient_direction">vertical</string>
+    <string name="ads_intro_tv_get_started">Start</string>
+    <string name="ads_intro_tv_next">Next</string>
+    <string name="ads_lang_all_language">All languages</string>
+    <string name="ads_lang_apply_done">Language applied %s</string>
+    <string name="ads_lang_apply_screen_title">Language</string>
+    <string name="ads_lang_applying">Applying language …</string>
+    <string name="ads_lang_auto_select">Auto-select later (%1$ds) …</string>
+    <string name="ads_lang_defautl_system">Default</string>
+    <string name="ads_lang_loading">Loading system language …</string>
+    <string name="ads_lang_next">Next</string>
+    <string name="ads_lang_system_default_language">System default language</string>
+    <string name="ads_loading">Ad loading ...</string>
+    <string name="ads_loading_content">Loading ...</string>
+    <string name="ads_native_ad_exit_bt_cancel">Cancel</string>
+    <string name="ads_native_ad_exit_bt_ok">Yes</string>
+    <string name="ads_native_ad_exit_tv_mess">Do you want to exit?</string>
+    <string name="ads_native_ad_exit_tv_title">Exit the app</string>
+    <string name="ads_wcb_content">"It's great to see you again!"</string>
+    <string name="ads_wcb_continue">Continue</string>
+    <string name="android.credentials.TYPE_PASSWORD_CREDENTIAL">Password</string>
+    <string name="androidx.credentials.TYPE_PUBLIC_KEY_CREDENTIAL">Passkey</string>
+    <string name="androidx_startup">androidx.startup</string>
+    <string name="api_dialog_cancel">Hủy</string>
+    <string name="api_dialog_ignore">Bỏ qua</string>
+    <string name="api_dialog_ok">Đồng ý</string>
+    <string name="api_dialog_retry">Thử lại</string>
+    <string name="api_dialog_update">Nâng cấp</string>
+    <string name="api_error_2000">Không thể lấy dữ liệu từ máy chủ, vui lòng quay lại sau!</string>
+    <string name="api_error_3000_feature">"Phiên bản ứng dụng đã cũ không thể sử dụng chức năng này.
+Hãy cập nhật phiên bản mới ngay!"</string>
+    <string name="api_error_4000_application">"Lịch Vạn Niên đã cập nhật phiên bản mới tốt hơn.
+Hãy cập nhật phiên bản mới ngay!"</string>
+    <string name="api_error_default">Không thể lấy dữ liệu từ máy chủ, vui lòng quay lại sau!</string>
+    <string name="api_error_network">Không thể lấy dữ liệu từ máy chủ, vui lòng kiểm tra kết nối mạng và thử lại!</string>
+    <string name="api_error_timeout">"Kết nối hết hạn. 
+Vui lòng quay lại sau!"</string>
+    <string name="app_name">Lịch Vạn Niên</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="autoscroll_coachmark_badge">MỚI</string>
+    <string name="autoscroll_coachmark_got_it">Đã hiểu</string>
+    <string name="autoscroll_coachmark_message">Bấm ▶ để tự động cuộn, rảnh tay khi khấn vái</string>
+    <string name="autoscroll_reached_bottom">Đã hết bài</string>
+    <string name="autoscroll_speed_1">Rất chậm</string>
+    <string name="autoscroll_speed_2">Chậm</string>
+    <string name="autoscroll_speed_3">Vừa</string>
+    <string name="autoscroll_speed_4">Nhanh</string>
+    <string name="autoscroll_speed_5">Rất nhanh</string>
+    <string name="autoscroll_speed_button_format">%1$s ▾</string>
+    <string name="autoscroll_speed_title">Tốc độ cuộn</string>
+    <string name="birthday">"Ngày
+sinh"</string>
+    <string name="born_year">"Chọn
+năm
+sinh"</string>
+    <string name="bottom_sheet_behavior">com.google.android.material.bottomsheet.BottomSheetBehavior</string>
+    <string name="bottomsheet_action_collapse">Collapse the bottom sheet</string>
+    <string name="bottomsheet_action_expand">Expand the bottom sheet</string>
+    <string name="bottomsheet_action_expand_halfway">Expand halfway</string>
+    <string name="bottomsheet_drag_handle_clicked">Drag handle double-tapped</string>
+    <string name="bottomsheet_drag_handle_content_description">Drag handle</string>
+    <string name="bt_get_started">Bắt đầu</string>
+    <string name="bt_next">Tiếp</string>
+    <string name="bt_skip">Bỏ qua</string>
+    <string name="call_notification_answer_action">Answer</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Decline</string>
+    <string name="call_notification_hang_up_action">Hang Up</string>
+    <string name="call_notification_incoming_text">Incoming call</string>
+    <string name="call_notification_ongoing_text">Ongoing call</string>
+    <string name="call_notification_screening_text">Screening an incoming call</string>
+    <string name="campaign.appName">getAppName</string>
+    <string name="campaign.iconUrl">getIconUrl</string>
+    <string name="campaign.imageUrl">getImageUrl</string>
+    <string name="character_counter_content_description">Characters entered %1$d of %2$d</string>
+    <string name="character_counter_overflowed_content_description">Character limit exceeded %1$d of %2$d</string>
+    <string name="character_counter_pattern">%1$d/%2$d</string>
+    <string name="clear_text_end_icon_content_description">Clear text</string>
+    <string name="colorpicker_title">Chọn màu chủ đề</string>
+    <string name="com.google.firebase.crashlytics.mapping_file_id">00d3e39459e34b988cb9f1fb25fe752c</string>
+    <string name="com_facebook_device_auth_instructions">Visit &lt;b>facebook.com/device&lt;/b> and enter the code shown above.</string>
+    <string name="com_facebook_image_download_unknown_error">Unexpected error while downloading an image.</string>
+    <string name="com_facebook_internet_permission_error_message">WebView login requires INTERNET permission</string>
+    <string name="com_facebook_internet_permission_error_title">AndroidManifest Error</string>
+    <string name="com_facebook_like_button_liked">Liked</string>
+    <string name="com_facebook_like_button_not_liked">Like</string>
+    <string name="com_facebook_loading">Loading…</string>
+    <string name="com_facebook_loginview_cancel_action">Cancel</string>
+    <string name="com_facebook_loginview_log_in_button">Log in</string>
+    <string name="com_facebook_loginview_log_in_button_continue">Continue with Facebook</string>
+    <string name="com_facebook_loginview_log_in_button_long">Log in with Facebook</string>
+    <string name="com_facebook_loginview_log_out_action">Log out</string>
+    <string name="com_facebook_loginview_log_out_button">Log out</string>
+    <string name="com_facebook_loginview_logged_in_as">Logged in as: %1$s</string>
+    <string name="com_facebook_loginview_logged_in_using_facebook">Logged in using Facebook</string>
+    <string name="com_facebook_send_button_text">Send</string>
+    <string name="com_facebook_share_button_text">Share</string>
+    <string name="com_facebook_smart_device_instructions">To connect your account, open the Facebook app on your mobile device and check for notifications.</string>
+    <string name="com_facebook_smart_device_instructions_or">- OR -</string>
+    <string name="com_facebook_smart_login_confirmation_cancel">Not you?</string>
+    <string name="com_facebook_smart_login_confirmation_continue_as">Continue as %1$s</string>
+    <string name="com_facebook_smart_login_confirmation_title">Confirm Login</string>
+    <string name="com_facebook_tooltip_default">"You're in control - choose what info you want to share with apps."</string>
+    <string name="common_google_play_services_enable_button">Enable</string>
+    <string name="common_google_play_services_enable_text">Google Play services must be enabled for %1$s.</string>
+    <string name="common_google_play_services_enable_title">Enable Google Play services</string>
+    <string name="common_google_play_services_install_button">Install</string>
+    <string name="common_google_play_services_install_text">Install Google Play services to continue using %1$s.</string>
+    <string name="common_google_play_services_install_title">Install Google Play services</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play services availability</string>
+    <string name="common_google_play_services_notification_ticker">Google Play services error</string>
+    <string name="common_google_play_services_signin_required_text">"%1$s couldn't connect to Google Play services. Please sign-in to your Google account."</string>
+    <string name="common_google_play_services_signin_required_title">Sign-in required</string>
+    <string name="common_google_play_services_try_again_text">"%1$s couldn't connect to Google Play services. Please try again."</string>
+    <string name="common_google_play_services_try_again_title">Please try again</string>
+    <string name="common_google_play_services_unknown_issue">%1$s is having trouble with Google Play services. Please try again.</string>
+    <string name="common_google_play_services_unsupported_text">"%1$s can't run because your device doesn't support Google Play services. Please use a supported device."</string>
+    <string name="common_google_play_services_unsupported_title">Device not compatible</string>
+    <string name="common_google_play_services_update_button">Update</string>
+    <string name="common_google_play_services_update_text">Update Google Play services to use %1$s.</string>
+    <string name="common_google_play_services_update_title">Update Google Play services</string>
+    <string name="common_google_play_services_updating_client_title">Google Play services updating</string>
+    <string name="common_google_play_services_updating_text">%1$s will be available once the Google Play services update is complete.</string>
+    <string name="common_google_play_services_wear_update_text">Update Google Play services to use %1$s.</string>
+    <string name="common_open_on_phone">Open on phone</string>
+    <string name="common_signin_button_text">Sign in</string>
+    <string name="common_signin_button_text_long">Sign in with Google</string>
+    <string name="common_tab">\t</string>
+    <string name="copy_toast_msg">Link copied to clipboard</string>
+    <string name="crop__cancel">CANCEL</string>
+    <string name="crop__done">DONE</string>
+    <string name="crop__pick_error">No image sources available</string>
+    <string name="crop__saving">Saving picture…</string>
+    <string name="crop__wait">Please wait…</string>
+    <string name="currency_vietinbank">"# : Áp dụng cho EUR, USD có mệnh giá 50, 100 
+ &amp; : Áp dụng cho EUR, USD có mệnh giá nhỏ hơn 50"</string>
+    <string name="default_notification_channel_id">Cloud Message</string>
+    <string name="default_web_client_id">530914008278-afuqkl4ohh0a9ob0k07r86btke3cht1q.apps.googleusercontent.com</string>
+    <string name="defaults">default</string>
+    <string name="des_icon">icon</string>
+    <string name="dialog_bt_cancel">Huỷ</string>
+    <string name="dialog_bt_exit">Thoát</string>
+    <string name="dialog_bt_ok">Đồng ý</string>
+    <string name="dialog_bt_retry">Thử lại</string>
+    <string name="dialog_consent_error">"Publisher misconfiguration! Failed to read publisher's account configuration"</string>
+    <string name="dialog_error_title">Error</string>
+    <string name="dialog_network_error">Kết nối mạng không khả dụng! Hãy kiểm tra và thử lại sau!</string>
+    <string name="dialog_title_network_error">Network Error</string>
+    <string name="dialog_vip_feature_alert_rewardedvideo_intro">"Tính năng này dành riêng cho tài khoản VIP của Lịch Vạn Niên %d - Lịch Việt.
+Bạn cũng có thể truy cập ngay sau khi Nâng cấp VIP hoặc xem 1 video quảng cáo."</string>
+    <string name="dialog_vip_feature_alert_xemngaytot_description">Giúp tra cứu và chọn Ngày Tốt khi muốn làm các việc đại sự: Cưới Hỏi, Khai Trương, Động Thổ, Khởi Công, Đổ Trần, Nhập Trạch, Mua Nhà, Mua Xe, Xuất Hành.</string>
+    <string name="dyAction.getClick">click</string>
+    <string name="dyAction.getLogicClick">click|alecfc</string>
+    <string name="dyAction.getLongClick">longclick</string>
+    <string name="dyAction.getMove">move</string>
+    <string name="dyAction.getWobble">wobble</string>
+    <string name="dyEffect.getCountDown">countdown</string>
+    <string name="dyEffect.getVisible">visible</string>
+    <string name="dyEffect.getVisibleParam">visible|parent</string>
+    <string name="dyEffect.getWobble">wobble</string>
+    <string name="dyStrategy.feedback">feedback</string>
+    <string name="dyStrategy.getActivity">activity</string>
+    <string name="dyStrategy.getClose">close</string>
+    <string name="dyStrategy.getDeeplink">deeplink</string>
+    <string name="dyStrategy.getDownload">download</string>
+    <string name="dyStrategy.notice">notice</string>
+    <string name="dyStrategy.permissionInfo">permissionInfo</string>
+    <string name="dyStrategy.privateAddress">privateAddress</string>
+    <string name="error_a11y_label">Error: invalid</string>
+    <string name="error_icon_content_description">Error</string>
+    <string name="exo_download_completed">Download completed</string>
+    <string name="exo_download_description">Download</string>
+    <string name="exo_download_downloading">Downloading</string>
+    <string name="exo_download_failed">Download failed</string>
+    <string name="exo_download_notification_channel_name">Downloads</string>
+    <string name="exo_download_paused">Downloads paused</string>
+    <string name="exo_download_paused_for_network">Downloads waiting for network</string>
+    <string name="exo_download_paused_for_wifi">Downloads waiting for WiFi</string>
+    <string name="exo_download_removing">Removing downloads</string>
+    <string name="exposed_dropdown_menu_content_description">Show dropdown menu</string>
+    <string name="fab_transformation_scrim_behavior">com.google.android.material.transformation.FabTransformationScrimBehavior</string>
+    <string name="fab_transformation_sheet_behavior">com.google.android.material.transformation.FabTransformationSheetBehavior</string>
+    <string name="facebook_app_id">646941388680375</string>
+    <string name="facebook_app_name">Lịch Vạn Niên</string>
+    <string name="facebook_client_token">855ee16089c0136a6fd6fb764a9ede25</string>
+    <string name="fallback_menu_item_copy_link">Copy link</string>
+    <string name="fallback_menu_item_open_in_browser">Open in browser</string>
+    <string name="fallback_menu_item_share_link">Share link</string>
+    <string name="fb_login_protocol_scheme">fb646941388680375</string>
+    <string name="fb_provider_id">com.facebook.app.FacebookContentProvider646941388680375</string>
+    <string name="fcm_fallback_notification_channel_label">Miscellaneous</string>
+    <string name="firebase_database_url">https://lichvannien-db2ba.firebaseio.com</string>
+    <string name="font_times">fonts/times.ttf</string>
+    <string name="font_times_bold">fonts/timesbd.ttf</string>
+    <string name="font_times_italic">fonts/timesi.ttf</string>
+    <string name="footer_advance">Khám phá</string>
+    <string name="footer_boi_que">Bói Quẻ</string>
+    <string name="footer_boi_que_ex">"Bói Quẻ
+Khổng Minh"</string>
+    <string name="footer_calendar_hd">Ngày Âm</string>
+    <string name="footer_month">Lịch Tháng</string>
+    <string name="footer_month_short">Tháng</string>
+    <string name="footer_tuvi">Tử Vi</string>
+    <string name="footer_xem_ngay_dep">Ngày Tốt</string>
+    <string name="footer_xem_ngay_dep_ex">"Xem
+Ngày Tốt"</string>
+    <string name="gcm_defaultSenderId">530914008278</string>
+    <string name="gender">"Giới
+tính"</string>
+    <string name="google_api_key">AIzaSyAqngY2ON4rRa2iHpWt0XgfzJswO7wtdA4</string>
+    <string name="google_app_id">1:530914008278:android:51a3a3bd43d14269</string>
+    <string name="google_crash_reporting_api_key">AIzaSyAqngY2ON4rRa2iHpWt0XgfzJswO7wtdA4</string>
+    <string name="google_storage_bucket">lichvannien-db2ba.appspot.com</string>
+    <string name="hide_bottom_view_on_scroll_behavior">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>
+    <string name="hoatay_intro">Hoa tay của bạn có thể nói lên rất nhiều điều về tính cách và khả năng của bạn. Hãy thử xem bạn có bao nhiêu hoa tay!</string>
+    <string name="horo_daily_title">"Tử vi hàng ngày
+12 cung hoàng đạo"</string>
+    <string name="icon_content_description">Dialog Icon</string>
+    <string name="intro_guideline_1">Lịch Vạn Niên chuẩn nhất. Xem Âm Dương, ngày Hoàng đạo, nhắc giỗ, rằm, mồng một.</string>
+    <string name="intro_guideline_2">Bói Khổng Minh, Xem Tử Vi, Văn hoá Phong tục, Lễ hội Việt Nam</string>
+    <string name="intro_guideline_3">Xem ngày tốt làm đại sự: Động thổ, Làm nhà, Mua nhà, Nhập trạch, Khai trương, Cưới hỏi</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="login_intro_detail">Đăng nhập để khám phá được nhiều hơn các tính năng hữu ích: đồng bộ ghi chú, nâng cấp VIP bỏ quảng cáo, …</string>
+    <string name="login_intro_title">"Lịch Vạn Niên - Lịch Việt
+Văn Hoá Việt"</string>
+    <string name="login_later"><u>ĐỂ SAU</u></string>
+    <string name="login_terms_intro">"Sử dụng Lịch Vạn Niên, bạn đồng ý với 
+"<u>điều khoản và chính sách</u> của Zegome</string>
+    <string name="login_with">Đăng nhập với</string>
+    <string name="lunar_good_time">"Dần, Thìn, Tỵ,
+ Thân, Dậu, Hợi"</string>
+    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
+    <string name="m3_ref_typeface_brand_medium">sans-serif-medium</string>
+    <string name="m3_ref_typeface_brand_regular">sans-serif</string>
+    <string name="m3_ref_typeface_plain_medium">sans-serif-medium</string>
+    <string name="m3_ref_typeface_plain_regular">sans-serif</string>
+    <string name="m3_sys_motion_easing_emphasized">path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)</string>
+    <string name="m3_sys_motion_easing_emphasized_accelerate">cubic-bezier(0.3, 0, 0.8, 0.2)</string>
+    <string name="m3_sys_motion_easing_emphasized_decelerate">cubic-bezier(0.1, 0.7, 0.1, 1)</string>
+    <string name="m3_sys_motion_easing_emphasized_path_data">M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1</string>
+    <string name="m3_sys_motion_easing_legacy">cubic-bezier(0.4, 0, 0.2, 1)</string>
+    <string name="m3_sys_motion_easing_legacy_accelerate">cubic-bezier(0.4, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_legacy_decelerate">cubic-bezier(0, 0, 0.2, 1)</string>
+    <string name="m3_sys_motion_easing_linear">cubic-bezier(0, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_standard">cubic-bezier(0.2, 0, 0, 1)</string>
+    <string name="m3_sys_motion_easing_standard_accelerate">cubic-bezier(0.3, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_standard_decelerate">cubic-bezier(0, 0, 0, 1)</string>
+    <string name="mSplashData.setAdClickText">getAdClickText</string>
+    <string name="mSplashData.setAppInfo">getAppInfo</string>
+    <string name="mSplashData.setCountDownText">getCountDownText</string>
+    <string name="mSplashData.setLogoImage">getLogoImage</string>
+    <string name="mSplashData.setLogoText">getLogoText</string>
+    <string name="mSplashData.setNoticeImage">getNoticeImage</string>
+    <string name="material_clock_display_divider">:</string>
+    <string name="material_clock_toggle_content_description">Select AM or PM</string>
+    <string name="material_hour_24h_suffix">%1$s hours</string>
+    <string name="material_hour_selection">Select hour</string>
+    <string name="material_hour_suffix">"%1$s o'clock"</string>
+    <string name="material_minute_selection">Select minutes</string>
+    <string name="material_minute_suffix">%1$s minutes</string>
+    <string name="material_motion_easing_accelerated">cubic-bezier(0.4, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_decelerated">cubic-bezier(0.0, 0.0, 0.2, 1.0)</string>
+    <string name="material_motion_easing_emphasized">path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)</string>
+    <string name="material_motion_easing_linear">cubic-bezier(0.0, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_standard">cubic-bezier(0.4, 0.0, 0.2, 1.0)</string>
+    <string name="material_slider_range_end">Range end</string>
+    <string name="material_slider_range_start">Range start</string>
+    <string name="material_slider_value">Value</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Switch to clock mode for the time input.</string>
+    <string name="material_timepicker_hour">Hour</string>
+    <string name="material_timepicker_minute">Minute</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Select time</string>
+    <string name="material_timepicker_text_input_mode_description">Switch to text input mode for the time input.</string>
+    <string name="mbridge_cm_feedback_btn_text">feedback</string>
+    <string name="mbridge_cm_feedback_dialog_close_close">Close</string>
+    <string name="mbridge_cm_feedback_dialog_close_submit">Submit</string>
+    <string name="mbridge_cm_feedback_dialog_content_fraud">Fraud</string>
+    <string name="mbridge_cm_feedback_dialog_content_misleading">Misleading</string>
+    <string name="mbridge_cm_feedback_dialog_content_not_play">Not playing</string>
+    <string name="mbridge_cm_feedback_dialog_content_other">Other issues</string>
+    <string name="mbridge_cm_feedback_dialog_content_por_violence">Pornography &amp; Violence</string>
+    <string name="mbridge_cm_feedback_dialog_content_sound_problems">Sound problems</string>
+    <string name="mbridge_cm_feedback_dialog_privacy_des">Mintegral Privacy Policy</string>
+    <string name="mbridge_cm_feedback_dialog_submit_notice">Thanks for your feedback</string>
+    <string name="mbridge_cm_feedback_dialog_title">Report Ads</string>
+    <string name="mbridge_download_notify_cancel">取消</string>
+    <string name="mbridge_download_notify_continue">继续</string>
+    <string name="mbridge_download_notify_download_failed">下载失败</string>
+    <string name="mbridge_download_notify_download_finish_to_install">下载完成，点击安装</string>
+    <string name="mbridge_download_notify_download_interrupt">下载失败，请检查网络</string>
+    <string name="mbridge_download_notify_downloading">下载中</string>
+    <string name="mbridge_download_notify_ins">安装</string>
+    <string name="mbridge_download_notify_ins_progress_des">下载完成</string>
+    <string name="mbridge_download_notify_network_error">网络异常</string>
+    <string name="mbridge_download_notify_open">打开</string>
+    <string name="mbridge_download_notify_open_progress_des">安装完成</string>
+    <string name="mbridge_download_notify_pause">暂停</string>
+    <string name="mbridge_download_notify_prefix_download">下载：</string>
+    <string name="mbridge_download_notify_prefix_pause">暂停:</string>
+    <string name="mbridge_download_notify_start_download">开始下载</string>
+    <string name="mbridge_download_notify_update_finish_to_install">更新完成，点击安装</string>
+    <string name="mbridge_download_notify_update_package">正在更新安装包</string>
+    <string name="mbridge_reward_appdesc">app desc</string>
+    <string name="mbridge_reward_apptitle">app title</string>
+    <string name="mbridge_reward_clickable_cta_btntext">Play Game</string>
+    <string name="mbridge_reward_dialog_close">Close it</string>
+    <string name="mbridge_reward_dialog_content">You will not be rewarded after closing the window</string>
+    <string name="mbridge_reward_dialog_continue">Continue</string>
+    <string name="mbridge_reward_dialog_title">Confirm to close?</string>
+    <string name="mbridge_reward_endcard_ad">AD</string>
+    <string name="mbridge_reward_endcard_vast_notice">Do you want to learn more?</string>
+    <string name="mbridge_reward_heat_count_unit">w</string>
+    <string name="mbridge_reward_install">Install Now</string>
+    <string name="mbridge_reward_video_view_reward_time_complete">you have been rewarded</string>
+    <string name="mbridge_reward_video_view_reward_time_left">s left to be rewarded</string>
+    <string name="mbridge_reward_video_view_reward_time_left_skip_time">s left to skip</string>
+    <string name="mbridge_reward_viewed_text_str">Viewed</string>
+    <string name="mbridge_splash_count_time_can_skip">SKIP</string>
+    <string name="mbridge_splash_count_time_can_skip_not">Auto close after</string>
+    <string name="mbridge_splash_count_time_can_skip_s">s</string>
+    <string name="momo_guide_1"><b>Gói VIP</b> Bấm Chọn <b>thông tin gói mua và thanh toán</b> bạn muốn mua. Khi màn hình <b>tuỳ chọn thanh toán GPay</b> hiện lên, bấm vào <font color="#96055A">1. </font> để thêm/thay đổi phương thức thanh toán.</string>
+    <string name="momo_guide_2"><b>Phương thức thanh toán (Payment methods)</b> Tại màn hình <b>Thêm Ví MoMo(Add MoMo e-wallet)</b>, chọn <b>Tiếp tục(Continue)</b>, rồi bấm <font color="#96055A">2. </font></string>
+    <string name="momo_guide_3"><b>Xác nhận</b> Đăng nhập lại vào ví MoMo và chọn <b>Cấp quyền truy cập</b> tại màn hình <font color="#96055A">3. </font></string>
+    <string name="momo_guide_4"><b>thông tin gói mua và thanh toán</b> Nếu liên kết thành công, bạn sẽ được đưa trở lại màn hình <b>tuỳ chọn thanh toán GPay</b> ban đầu với <b>Mua với 1 nhấn (1 - Tap Buy)</b> là Ví MoMo vừa mới thêm. Sau đó bấm <font color="#96055A">4. </font> và xác nhận mật khẩu/vân tay để hoàn tất giao dịch</string>
+    <string name="mtrl_badge_numberless_content_description">New notification</string>
+    <string name="mtrl_checkbox_button_icon_path_checked">M14,18.2 11.4,15.6 10,17 14,21 22,13 20.6,11.6z</string>
+    <string name="mtrl_checkbox_button_icon_path_group_name">icon</string>
+    <string name="mtrl_checkbox_button_icon_path_indeterminate">M13.4,15 11,15 11,17 13.4,17 21,17 21,15z</string>
+    <string name="mtrl_checkbox_button_icon_path_name">icon path</string>
+    <string name="mtrl_checkbox_button_path_checked">M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z</string>
+    <string name="mtrl_checkbox_button_path_group_name">button</string>
+    <string name="mtrl_checkbox_button_path_name">button path</string>
+    <string name="mtrl_checkbox_button_path_unchecked">M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z M23,23H9V9h14V23z</string>
+    <string name="mtrl_checkbox_state_description_checked">Checked</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Partially checked</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Not checked</string>
+    <string name="mtrl_chip_close_icon_content_description">Remove %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">More than %1$d new notifications</string>
+    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
+    <string name="mtrl_picker_a11y_next_month">Change to next month</string>
+    <string name="mtrl_picker_a11y_prev_month">Change to previous month</string>
+    <string name="mtrl_picker_announce_current_range_selection">Start date selection: %1$s – End date selection: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Current selection: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">none</string>
+    <string name="mtrl_picker_cancel">Cancel</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Select Date</string>
+    <string name="mtrl_picker_date_header_unselected">Selected date</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">End date %1$s</string>
+    <string name="mtrl_picker_invalid_format">Invalid format.</string>
+    <string name="mtrl_picker_invalid_format_example">Example: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Use: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Invalid range.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Navigate to current year %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Navigate to year %1$d</string>
+    <string name="mtrl_picker_out_of_range">Out of range: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Start date – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – End date</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Select Range</string>
+    <string name="mtrl_picker_range_header_unselected">Start date – End date</string>
+    <string name="mtrl_picker_save">Save</string>
+    <string name="mtrl_picker_start_date_description">Start date %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Date</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">End date</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Start date</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">Today %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Switch to calendar input mode</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Tap to switch to Calendar view</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Switch to text input mode</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Tap to switch to year view</string>
+    <string name="mtrl_switch_thumb_group_name">circle_group</string>
+    <string name="mtrl_switch_thumb_path_checked">M4,16 A12,12 0 0,1 16,4 H16 A12,12 0 0,1 16,28 H16 A12,12 0 0,1 4,16</string>
+    <string name="mtrl_switch_thumb_path_morphing">M0,16 A11,11 0 0,1 11,5 H21 A11,11 0 0,1 21,27 H11 A11,11 0 0,1 0,16</string>
+    <string name="mtrl_switch_thumb_path_name">circle</string>
+    <string name="mtrl_switch_thumb_path_pressed">M2,16 A14,14 0 0,1 16,2 H16 A14,14 0 0,1 16,30 H16 A14,14 0 0,1 2,16</string>
+    <string name="mtrl_switch_thumb_path_unchecked">M8,16 A8,8 0 0,1 16,8 H16 A8,8 0 0,1 16,24 H16 A8,8 0 0,1 8,16</string>
+    <string name="mtrl_switch_track_decoration_path">M1,16 A15,15 0 0,1 16,1 H36 A15,15 0 0,1 36,31 H16 A15,15 0 0,1 1,16</string>
+    <string name="mtrl_switch_track_path">M0,16 A16,16 0 0,1 16,0 H36 A16,16 0 0,1 36,32 H16 A16,16 0 0,1 0,16</string>
+    <string name="mtrl_timepicker_cancel">Cancel</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="native_ad_hub_later"><u>KHÔNG, ĐỂ SAU</u></string>
+    <string name="native_ad_hub_remove_ads">BỎ QUẢNG CÁO</string>
+    <string name="native_ad_hub_title"><p>"Quảng cáo này giúp bạn
+dùng ứng dụng "<font color="#FF5722">MIỄN PHÍ</font></p></string>
+    <string name="native_body">Body</string>
+    <string name="native_headline">Headline</string>
+    <string name="native_media_view">Media View</string>
+    <string name="note_spin">Loại báo thức</string>
+    <string name="notifications_permission_confirm">Allow</string>
+    <string name="notifications_permission_decline">"Don't allow"</string>
+    <string name="notifications_permission_title">Allow app to send you notifications?</string>
+    <string name="offline_dialog_image_description">Icon</string>
+    <string name="offline_dialog_text">"Thanks for your interest.
+We will share more once you're back online."</string>
+    <string name="offline_notification_title">"You are back online! Let's pick up where we left off"</string>
+    <string name="offline_notification_title_with_advertiser">You are back online! Continue learning about %s</string>
+    <string name="offline_opt_in_confirm">OK</string>
+    <string name="offline_opt_in_decline">No thanks</string>
+    <string name="offline_opt_in_message">"We'll send you a notification with a link to the advertiser site."</string>
+    <string name="offline_opt_in_title">"Open ad when you're back online."</string>
+    <string name="password_toggle_content_description">Show password</string>
+    <string name="path_password_eye">M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z</string>
+    <string name="path_password_eye_mask_strike_through">M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_eye_mask_visible">M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_strike_through">M3.27,4.27 L19.74,20.74</string>
+    <string name="permission_ask_cancel">Để sau</string>
+    <string name="permission_ask_ok">Cho phép</string>
+    <string name="permission_notification">LỊCH VẠN NIÊN cần sự Cho phép của bạn để gửi nhắc nhở Ghi chú, Ngày Rằm, Mồng Một, Lễ Tết …</string>
+    <string name="project_id">lichvannien-db2ba</string>
+    <string name="root_loading_content">Hành động này có thể chứa quảng cáo</string>
+    <string name="s1">Save image</string>
+    <string name="s2">Allow Ad to store image in Picture gallery?</string>
+    <string name="s3">Accept</string>
+    <string name="s4">Decline</string>
+    <string name="s5">Create calendar event</string>
+    <string name="s6">Allow Ad to create a calendar event?</string>
+    <string name="s7">Test Ad</string>
+    <string name="sc_label_boi">Bói Quẻ Khổng Minh</string>
+    <string name="sc_label_calendar_hd">Lịch Ngày - Âm Lịch</string>
+    <string name="sc_label_month">Lịch Tháng</string>
+    <string name="sc_label_uninstall">Gỡ cài đặt</string>
+    <string name="sc_lable_horo">Tử Vi 12 cung hoàng đạo</string>
+    <string name="sc_lable_horo_detail">Tử Vi 12 cung hoàng đạo hàng ngày</string>
+    <string name="sc_lable_lucky_day">Xem ngày đẹp</string>
+    <string name="sc_lable_zodiac">Tử Vi 12 con giáp</string>
+    <string name="sc_lable_zodiac_detail">Tử Vi 12 con giáp hàng ngày</string>
+    <string name="search_menu_title">Search</string>
+    <string name="searchbar_scrolling_view_behavior">com.google.android.material.search.SearchBar$ScrollingViewBehavior</string>
+    <string name="searchview_clear_text_content_description">Clear text</string>
+    <string name="searchview_navigation_content_description">Back</string>
+    <string name="side_sheet_accessibility_pane_title">Side Sheet</string>
+    <string name="side_sheet_behavior">com.google.android.material.sidesheet.SideSheetBehavior</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="swipe_type_accordion">Accordion</string>
+    <string name="swipe_type_cube_in">CubeIn</string>
+    <string name="swipe_type_cube_out">CubeOut</string>
+    <string name="swipe_type_flip_horizotal">FlipHorizontal</string>
+    <string name="swipe_type_flip_vertical">FlipVertical</string>
+    <string name="swipe_type_rotate_down">RotateDown</string>
+    <string name="swipe_type_rotate_up">RotateUp</string>
+    <string name="swipe_type_stack">Stack</string>
+    <string name="swipe_type_standard">Standard</string>
+    <string name="swipe_type_tablet">Tablet</string>
+    <string name="swipe_type_zoom_in">ZoomIn</string>
+    <string name="swipe_type_zoom_out">ZoomOut</string>
+    <string name="temp_sign">°</string>
+    <string name="tt_00_00">00:00</string>
+    <string name="tt_ad_close_text">Ad closed</string>
+    <string name="tt_ad_data_error">Response data error</string>
+    <string name="tt_ad_is_closed">Ads Closed</string>
+    <string name="tt_ad_logo_txt">AD</string>
+    <string name="tt_add_bad_reason">Add the reason you think bad</string>
+    <string name="tt_adslot_empty">No request ad slot</string>
+    <string name="tt_adslot_id_error">Illegal ad slot id</string>
+    <string name="tt_adslot_size_empty">Empty ad slot size</string>
+    <string name="tt_agree_privacy">You agree to the terms of use and Privacy Policy</string>
+    <string name="tt_app_empty">No request app</string>
+    <string name="tt_auto_fill_contact_info">Autofill Contact Information</string>
+    <string name="tt_autofill">Autofill</string>
+    <string name="tt_autofill_payment_info">Autofill Payment Information</string>
+    <string name="tt_bad">Bad</string>
+    <string name="tt_banner_ad_load_image_error">Banner loading failed</string>
+    <string name="tt_browsing_data">Browsing Data</string>
+    <string name="tt_choose_language">en</string>
+    <string name="tt_comment_num">%1$s reviews</string>
+    <string name="tt_content_type">Http content type error</string>
+    <string name="tt_cookies_and_cache">Cookies and Cache</string>
+    <string name="tt_cookies_clear">Clear</string>
+    <string name="tt_cookies_clear_and_cache">Clear cookies and cache?</string>
+    <string name="tt_cookies_clear_message">If you clear, the cookies and cache from web pages you have visited through TikTok will be cleared from your phone.</string>
+    <string name="tt_cookies_cleared_successfully">Cleared successfully</string>
+    <string name="tt_count_down_view">Skip</string>
+    <string name="tt_dislike_header_tv_back">Back</string>
+    <string name="tt_dislike_header_tv_title">Select</string>
+    <string name="tt_display_error">Display error</string>
+    <string name="tt_done">Done</string>
+    <string name="tt_error_access_method_pass">Illegal access method</string>
+    <string name="tt_error_ad_able_false_msg">Prohibit request ads by compliance, please check GDPR settings</string>
+    <string name="tt_error_ad_type">Illegal ad type</string>
+    <string name="tt_error_adtype_differ">Ad type error</string>
+    <string name="tt_error_apk_sign_check_error">Illegal apk sha1 value</string>
+    <string name="tt_error_bidding_type">Placement is not bidding type, please check placement bidding type</string>
+    <string name="tt_error_code_adcount_error">Incorrect number of ad</string>
+    <string name="tt_error_code_click_event_error">Click event error</string>
+    <string name="tt_error_device_ip">Please check the country of the IP of the ad requesting device in service country</string>
+    <string name="tt_error_empty_content">IP is empty or ua is empty</string>
+    <string name="tt_error_image_size">Illegal image size</string>
+    <string name="tt_error_interstitial_version">The sdk version used for the new insertion style is too low. Please upgrade to version 3550 and above</string>
+    <string name="tt_error_media_id">Illegal media id</string>
+    <string name="tt_error_media_type">Illegal media type</string>
+    <string name="tt_error_new_register_limit">New ad slot exceeded daily request limit</string>
+    <string name="tt_error_origin_ad_error">Origin type error</string>
+    <string name="tt_error_package_name">Package name error</string>
+    <string name="tt_error_redirect">Redirect error</string>
+    <string name="tt_error_request_invalid">Invalid request</string>
+    <string name="tt_error_slot_id_app_id_differ">SlotId and AppId match error</string>
+    <string name="tt_error_splash_ad_type">Splash ad type error</string>
+    <string name="tt_error_union_os_error">Os type error</string>
+    <string name="tt_error_union_sdk_too_old">Sdk version too low</string>
+    <string name="tt_error_unknow">Unknown error</string>
+    <string name="tt_error_update_version">Please update to version 2310 or later</string>
+    <string name="tt_error_verify_reward">Reward verify error</string>
+    <string name="tt_feedback_experience_text">"We'll continue to improve our service."</string>
+    <string name="tt_feedback_submit_text">"You've submitted feedback! Please don't submit again."</string>
+    <string name="tt_feedback_thank_text">Thanks for your feedback!</string>
+    <string name="tt_feel_hint">Tell us how this ad made you feel</string>
+    <string name="tt_frequent_call_erroe">Ad requests are too frequent</string>
+    <string name="tt_full_screen_skip_tx">Skip after 5S</string>
+    <string name="tt_good">Good</string>
+    <string name="tt_history_a_week_ago">A Week Ago</string>
+    <string name="tt_history_cancel">Cancel</string>
+    <string name="tt_history_confirm_maintitle">Are you sure of deleting all？</string>
+    <string name="tt_history_confirm_subtitle">This cannot be undone</string>
+    <string name="tt_history_delete">Delete</string>
+    <string name="tt_history_delete_all">Delete All</string>
+    <string name="tt_history_delete_successful">Deleted successfully</string>
+    <string name="tt_history_invalid_link">The ad link is not available.</string>
+    <string name="tt_history_no_data">No history yet</string>
+    <string name="tt_history_placeholder_submessage">Only websites you visited in the past 30 days will be displayed here.</string>
+    <string name="tt_history_this_week">This week</string>
+    <string name="tt_history_title">Ads Link History</string>
+    <string name="tt_init_setting_config_not_complete">Setting initialization is not completed</string>
+    <string name="tt_insert_ad_load_image_error">Interstitial loading failed</string>
+    <string name="tt_lack_android_manifest_configuration">Initialization check error, please check the AndroidManifest</string>
+    <string name="tt_like_this_ad">Like this ad?</string>
+    <string name="tt_list_end_tip">"You've seen all the content"</string>
+    <string name="tt_load_creative_icon_error">Icon loading failed</string>
+    <string name="tt_load_creative_icon_response_error">Icon loading error</string>
+    <string name="tt_loading_language">Landing page loading……</string>
+    <string name="tt_loading_more">Loading more...</string>
+    <string name="tt_logo_cn">AD</string>
+    <string name="tt_logo_en">Ad</string>
+    <string name="tt_more_browser_setting">Browser Settings</string>
+    <string name="tt_more_copy_link">Copy Link</string>
+    <string name="tt_more_history">History</string>
+    <string name="tt_more_open_browser">Open in Browser</string>
+    <string name="tt_more_report">Report</string>
+    <string name="tt_more_retry">Retry</string>
+    <string name="tt_more_share">Share</string>
+    <string name="tt_more_title">More</string>
+    <string name="tt_msgPlayable">Finish playing to get rewards</string>
+    <string name="tt_multiple_ad_indicator">ad %1$d of %2$d</string>
+    <string name="tt_multiple_playable_next_ad_tips">Next Ad</string>
+    <string name="tt_multiple_playable_wait_tips">Next ad in %1$ds</string>
+    <string name="tt_negtiveBtnBtnText">Leave</string>
+    <string name="tt_negtive_txt">Cancel</string>
+    <string name="tt_net_error">Network error</string>
+    <string name="tt_no_ad">No ad</string>
+    <string name="tt_no_ad_parse">Parsing data without ad</string>
+    <string name="tt_no_network">Network is unavailable, please try again later.</string>
+    <string name="tt_not_bad">Not bad</string>
+    <string name="tt_other_reason">Other reasons</string>
+    <string name="tt_parse_fail">Parsing error</string>
+    <string name="tt_postiveBtnText">Resume</string>
+    <string name="tt_postiveBtnTextPlayable">Continue playing</string>
+    <string name="tt_postive_txt">OK</string>
+    <string name="tt_prefill_contact_info">Prefill Contact Information</string>
+    <string name="tt_privacy">Privacy Policy</string>
+    <string name="tt_privacy_title">Privacy Policy</string>
+    <string name="tt_reder_ad_load_timeout">Template loading timeout</string>
+    <string name="tt_render_diff_template_invalid">Template diff invalid</string>
+    <string name="tt_render_fail_meta_invalid">Template invalid</string>
+    <string name="tt_render_fail_template_parse_error">Template parsing error</string>
+    <string name="tt_render_fail_timeout">Render timeout</string>
+    <string name="tt_render_fail_unknown">Render failed unknown</string>
+    <string name="tt_render_main_template_invalid">Main template invalid</string>
+    <string name="tt_render_render_parse_error">Render parsing failed</string>
+    <string name="tt_report_this_ad">Report this ad to help us improve</string>
+    <string name="tt_request_body_error">Request entity is empty</string>
+    <string name="tt_request_pb_error">Http request pb error</string>
+    <string name="tt_reward_feedback">Feedback</string>
+    <string name="tt_reward_full_skip">Skip after %1$ss</string>
+    <string name="tt_reward_msg">Watch the entire video to claim your reward</string>
+    <string name="tt_reward_screen_skip_tx">Skip</string>
+    <string name="tt_ror_code_show_event_error">Show event error</string>
+    <string name="tt_select_reason">Please select reason</string>
+    <string name="tt_skip_ad_time_text">Skip after %ds</string>
+    <string name="tt_slide_up_3d">wipe up</string>
+    <string name="tt_splash_ad_load_image_error">Splash loading failed</string>
+    <string name="tt_splash_brush_mask_hint">Jump to details page or third party application</string>
+    <string name="tt_splash_brush_mask_title">Slide or click to Polish</string>
+    <string name="tt_splash_cache_expired_error">Cache expired</string>
+    <string name="tt_splash_cache_parse_error">Cache parsing failed</string>
+    <string name="tt_splash_default_click_shake">Shake or click to learn more</string>
+    <string name="tt_splash_not_have_cache_error">No splash cache</string>
+    <string name="tt_splash_rock_text">Go to details page or third-party application</string>
+    <string name="tt_splash_rock_top_text">Shake or click the icon</string>
+    <string name="tt_splash_wriggle_text">Go to details page or third-party application</string>
+    <string name="tt_splash_wriggle_top_text">Twist the phone</string>
+    <string name="tt_splash_wriggle_top_text_style_17">Twist the phone or tap the icon</string>
+    <string name="tt_suggestion_commit">Submit</string>
+    <string name="tt_sys_error">System error</string>
+    <string name="tt_template_load_fail">main template load fail !</string>
+    <string name="tt_text_privacy_app_version">Version：V</string>
+    <string name="tt_text_privacy_development">Developer：</string>
+    <string name="tt_try_now">Try now</string>
+    <string name="tt_video_bytesize">Data</string>
+    <string name="tt_video_dial_phone">DialNow</string>
+    <string name="tt_video_download_apk">Download Now</string>
+    <string name="tt_video_mobile_go_detail">View Now</string>
+    <string name="tt_video_retry_des_txt">load fail ，please retry</string>
+    <string name="tt_video_without_wifi_tips">Playing this content will use %.2f MB of data</string>
+    <string name="tt_wap_empty">No request wap</string>
+    <string name="tt_web_title_default">Advertise</string>
+    <string name="uninstall_issues_feature_not_work">Tính năng không hoạt động đúng</string>
+    <string name="uninstall_issues_no_longer_need">Tôi không có nhu cầu dùng nữa</string>
+    <string name="uninstall_issues_title">Có quá nhiều vấn đề gặp phải khi sử dụng ứng dụng</string>
+    <string name="uninstall_issues_too_many_ads">Quá nhiều quảng cáo</string>
+    <string name="uninstall_note"><u>Chú ý</u></string>
+    <string name="uninstall_send_feedback">Gửi góp ý hoặc phản hồi</string>
+    <string name="uninstall_still_want_to_remove">Vẫn muốn gỡ cài đặt</string>
+    <string name="uninstall_sub_title">Thử tắt hoàn toàn và khởi động lại.</string>
+    <string name="uninstall_title">"Nếu bạn thấy Lịch Vạn Niên 
+không hoạt động như mong đợi."</string>
+    <string name="uninstall_try_again">Tiếp tục sử dụng</string>
+    <string name="vendor_email">services.zegome@gmail.com</string>
+    <string name="vendor_name">Zegome</string>
+    <string name="vendor_privacy_policy">https://zegome.com/privacy-policy</string>
+    <string name="vendor_terms">https://zegome.com/terms</string>
+    <string name="view_year">"Chọn
+năm
+xem"</string>
+    <string name="view_year_xaynha">"Năm
+xây
+nhà"</string>
+    <string name="vip_no_card_guide">Bạn muốn thanh toán qua <b>MoMo</b>"
+hoặc liên hệ với chúng tôi để được hỗ trợ?"</string>
+    <string name="watermark_label_prefix">"AdMob - "</string>
+    <string name="widget_day">Lịch Ngày-Zegome</string>
+    <string name="widget_month">Lịch Tháng-Zegome</string>
+    <string name="widget_note">Ghi chú</string>
+    <string name="widget_shortcut">Lối tắt mở nhanh Tính năng</string>
+    <string name="xem_huong_nha_dangiai_main">"● Trong phong thủy nhà ở, khi tiến hành xây nhà gia chủ cần phải chú ý xem hướng nhà theo tuổi bởi nó ảnh hưởng rất nhiều đến cuộc sống của gia đình mình. Vì thế dân gian ta mới có câu: “Lấy vợ hiền hòa, xây nhà hướng Nam” như một đúc kết kinh nghiệm cuộc sống.
+ ● Về việc chọn hướng nhà theo mệnh cung riêng của các gia chủ, thuật phong thủy phân con người ra hai nhóm: Đông tứ mệnh và Tây tứ mệnh; đất đai cũng có hai loại là Đông tứ trạch và Tây tứ trạch.
+ ● Dựa vào năm sinh dương lịch, phong thủy bát trạch cũng chia con người thành 8 phi cung là Càn, Khảm, Cấn, Chấn, Tốn, Ly, Khôn, Đoài.
+ ● Những người thuộc bốn phi cung Khảm, Chấn, Tốn, Ly thuộc Đông tứ mệnh. Đi cùng bốn cung này là hợp với kiểu nhà Đông tứ trạch bao gồm bốn hướng: Đông, Đông Nam, Bắc, Nam.
+ ● Bốn phi cung còn lại là Càn, Cấn, Khôn, Đoài thuộc Tây tứ mệnh. Bốn hướng: Tây Nam, Tây Bắc, Đông Bắc và chính Tây phù hợp với hướng nhà người Tây tứ mệnh.
+"</string>
+    <string name="xem_huong_nha_detail">"● Hướng Sinh khí: Là cát khí, là thông suốt, là sinh sôi, nảy nở. Sinh khí là kết quả tiến hành thuận lợi, hanh thông. Sinh khí chủ về phát phúc, chủ sự hòa hợp, thăng tiến, lại cũng chủ về sự thông minh sáng suốt, trí tuệ, hiếu lễ, sự trung hậu, trước sau cẩn thận.
+ ● Hướng Thiên y: Là cát khí, biểu hiện sự tăng tài tiến lộc; là sự gia tăng sinh khí; là sự hóa giải các vướng mắc trong cuộc sống mọi mặt. quẻ biến thành thiên y là cát, là được hộ trì. Thiên y là có giao, hợp, chính, hò.
+ ● Hướng Diên niên: Là cát khí, biểu hiện sự vững vàng, thuận hòa, êm đẹp. Gặp khí Diên Niên là có sự may mắn, vui vẻ trong các mối quan hệ tình cảm gia đình và xã hội. Gặp Diên Niên là kinh doanh tăng tiến, giao dịch thuận lợi, mưu sự đạt kết quả, tình duyên êm đềm.
+ ● Hướng Phục vị: Là khí biến ngang hòa. Gặp quẻ biến thành Phục Vị là trở lại vị trí ban đầu của khí chất quẻ gốc, quẻ biến. Vì vậy khí Phục vị là khí quân bình cát hung.
+ ● Hướng Tuyệt mệnh: Là hung khí. Tuyệt mệnh là hết đời, là sự chia cắt, ly xa, là tai ương, tật ách. Gặp Tuyệt Mệnh khí là kết quả tiến hành gặp trở ngại, không thành. Bệnh tật nguy khốn, hôn nhân, sinh sản, gia đạo bất an, gặp sự chẳng lành, quan hệ tình duyên, giao dịch trì trệ ngưng đọng, gặp nhiều phiền phức, hối cữu, công việc, kinh doanh, mưu sự vướng mắc, gãy đoạn, khó thành.
+ ● Hướng Ngũ quỷ: Là năm thứ tà khí quấy rối đời sống, quấy rối quan hệ con người. Khí ra Ngũ Quỷ là hung; là kết quả tiến hành gặp nhiều trắc trở, lận đận khó thành; là bất nhất trước sau, là vô tiền khoáng hậu. Gặp Ngũ Quỷ dễ gây ra tai vạ, tranh cãi, thị phi khẩu thiệt, gặp những sự quấy rối, phá ngang.
+ ● Hướng Lục sát: Là hung khí, biểu hiện có sự thiệt hại, đứt đoạn, chia ly, thương tổn, mất mát những gì thuộc về chủ thể có quyền chăm sóc, giáo dục hay có quyền sở hữu. Lục Sát còn gọi là Vãng vong, là kết quả tiến hành gặp trở ngại, hao tán, mất mát mà không thành.
+ ● Hướng Hoạ hại: Là hung khí, biểu hiện có sự thiệt hại, mất mát, hao tổn, tán tài, tán vật thuộc chủ quyền quản lý, sử dụng hay quyền sở hữu của thủ thể. Gặp Họa Hại là mưu sự khó thành, tình duyên chia cắt, giao dịch thua thiệt, bệnh gia tăng, khí lực tổn thất, gia đạo bát an. Hôn nhân, sinh sản đều phải đề phòng cẩn thận."</string>
+    <string name="xem_huong_nha_diennien">● Trung Cát: Tốt thứ ba là Diên niên - mọi sự ổn định.</string>
+    <string name="xem_huong_nha_hoahai">● Hung tinh là Họa hại - nhà có hung khí.</string>
+    <string name="xem_huong_nha_lucsat">● Hung tinh là Lục Sát -nhà có sát khí.</string>
+    <string name="xem_huong_nha_nguquy">● Hung tinh là Ngũ quỷ - gặp tai họa.</string>
+    <string name="xem_huong_nha_phucvi">● Tiểu Cát: Tốt thứ tư là Phục vị - được sự giúp đỡ.</string>
+    <string name="xem_huong_nha_sinhkhi">● Đại Cát - Tốt nhất Sinh khí - phúc lộc vẹn toàn</string>
+    <string name="xem_huong_nha_thieny">● Trung Cát: Tốt thứ hai Thiên y - gặp thiên thời, được che chở</string>
+    <string name="xem_huong_nha_tuyetmenh">● Đại Hung - Đại kị: hung tinh ghê gớm nhất Tuyệt mệnh -chết chóc.</string>
+    <string name="xemtuoi_dangiai_note">"● Những người cùng tuổi sẽ có chung những đặc tính về phương diện phong thủy, tuy nhiên ở đây còn phân biệt ra nam và nữ. Thí dụ: cùng sinh năm 1960, nam sẽ được quẻ Khôn, hành Thổ, thuộc Tây trạch; còn nữ sẽ thuộc quẻ Khảm, hành Thủy, thuộc Đông trạch.
+ ● Tuổi được xác định theo năm sinh. Điều cần lưu ý là trong cách tính Bát trạch, năm khởi đầu từ tiết Lập Xuân (thường ứng với ngày 4 hoặc 5 tháng 2 Dương lịch): sinh trước Lập Xuân thì tính vào năm trước, còn sau Lập Xuân thì tính vào năm sau.
+"</string>
+    <string name="xemtuoi_kethon_dangiai">"● Xem tuổi kết hôn là một trong những công việc cực kỳ quan trọng khi các bạn có ý định tiến tới kết hôn với bạn đời của mình. Lịch Vạn Niên sẽ cho bạn biết sự xung hợp giữ các tuổi, kết hôn với tuổi nào thì sẽ có cuộc sống hạnh phúc, kết hôn với tuổi nào thì sẽ gặp đại kỵ từ đó để các bạn xem xét tuổi và bạn đời của bạn.
+ ● Lịch Vạn Niên sẽ tổng hợp lại sự xung hợp giữa các tuổi thông qua các tiêu chí: Mệnh, Thiên can, Địa Chi, Cung mệnh (bát trạch nhân duyên) và Thiên mệnh năm sinh đưa ra kết luận để bạn chọn tuổi kết hôn hợp với mình."</string>
+    <string name="xemtuoi_laman_dangiai">"● Xưa nay khi hợp tác làm ăn, kinh doanh buôn bán, khi xem tuổi vợ chồng, khi xem tuổi kết hôn hay xem tuổi thì ông cha ta thường xem hai tuổi có hợp nhau không, hai tuổi có xung khắc với nhau không. Mục đích xem hợp tuổi ở đây về hợp tác làm ăn kinh doanh thì sẽ chọn được người hợp tuổi làm ăn với mình để dễ thành công hơn và tránh thất bại trong kinh doanh; về kết hôn, vợ chồng thì sẽ chọn được vợ, chồng hợp tuổi, hợp mệnh như vậy làm ăn mới phát đạt mới gặp nhiều may mắn, hạnh phúc và tránh được những tai ương trong cuộc sống và chuyện tình yêu dễ thành công.
+ ● Theo ông cha ta khi xem hợp tuổi làm ăn, kết hôn, vợ chồng thì nên chọn người có mệnh, thiên can, địa chi, cung mệnh và Thiên mệnh năm sinh tương sinh, tam hợp, lục hợp với với tuổi bạn để bạn xem xét. Trong đó Mệnh và Cung được chú trọng hơn cả. Thường thì Mệnh và Cung tốt, Thiên can và Địa chi không xung khắc là đã chấp nhận được."</string>
+    <string name="xemtuoi_vochong_dangiai">"● Vợ chồng là do duyên số, duyên phận với nhau chứ không phải muốn lấy nhau là được. Phần lớn là do duyên số quyết định. Từ lâu, việc xem tuổi vợ chồng có xung khắc với nhau hay không là cực kỳ quan trọng, xem bói tuổi vợ chồng có hợp nhau hay không.
+ ● Xem tuổi vợ chồng bạn để biết sự xung khắc trong quan hệ vợ chồng bạn từ đó tìm ra cách hóa giải làm cho gia đình bạn sống hạnh phúc hơn. Xem tuổi vợ chồng giúp bạn tra cứu sự xung khắc trong mối quan hệ vợ chồng thông qua các tiêu chí: Mệnh, Thiên can, Địa Chi, Cung mệnh và Thiên mệnh năm sinh của vợ chồng bạn."</string>
+    <string name="xemtuoi_xaynha_dangiai_hoagiai_vanhan">" Các chuyên gia cho biết, theo tài liệu cổ và kinh nghiệm dân gian nếu gặp những năm tứ kim lâu, lục hoang ốc hoặc tam tai thì không nhất thiết không xây dựng hoặc cưới gả. Theo cách có đóng, có mở rất linh hoạt và giải toả tâm lý cho gia chủ có thể hoá giải như sau: 
+ Nếu gặp năm Tứ kim lâu hoặc Tam tai thì gia chủ có thể mượn tuổi nghĩa là nhờ một người khác (thường là người thân) có tuổi không phạm phải Tứ kim lâu và Tam tai đứng ra thay để thực hiện công việc (cúng bái, động thổ, trông coi việc xây cất...). Nếu gặp năm Hoang ốc thì sau khi xây cất xong, gia chủ trước khi đến ở (nhập) cho người khác (thường là người thân, không chạm Hoàng ốc) đến ở một thời gian, sau đó mới dọn đến ở chính thức. Việc cưới xin nếu gặp Kim lâu thì xin dâu hai lần để hoá giải việc đứt gánh giữa đường."</string>
+    <string name="xemtuoi_xaynha_dangiai_hoangoc">"Theo các tài liệu về Trạch cát dân gian, vòng tính tuổi Hoang Ốc chia ra làm 6 cung: nhất Cát (Kiết), nhì Nghi, tam Địa Sát, tứ Tấn Tài, ngũ Thọ Tử, lục Hoang Ốc. Cách tính là khởi tuổi bắt đầu 10 tại nhất Cát, 20 tại nhì Nghi, 30 tại tam Đại Sát, 40 tại tứ Tấn Tài, 50 tại ngũ Thọ Tử, 60 tại lục Hoang Ốc, 70 lại bắt đầu từ nhất Cát…
+ Ý nghĩa của lục cung Hoang Ốc:
+ 1. Nhất Cát (hay Kiết cũng vậy): Làm nhà tuổi này sẽ có chốn an cư tốt, mọi việc hanh thông, thuận lợi (Nhất kiết an cư, thông vạn sự).
+ 2. Nhì Nghi: Làm nhà tuổi này sẽ có lợi, nhà cửa hưng vượng, giàu có (Nhì nghi tấn thất địa sinh tài).
+ 3. Tam Địa Sát: Tuổi này làm nhà là phạm, gia chủ sẽ mắc bệnh tật (Tam sát nhơn do giai đắc mệnh).
+ 4. Tứ Tấn Tài: Làm nhà tuổi này thì phúc lộc sẽ tới (Tứ tấn tài chi phước lộc lai).
+ 5. Ngũ Thọ Tử: Tuổi này làm nhà là phạm, trong nhà chia rẽ, lâm vào cảnh tử biệt sinh ly (Ngũ tử ly thân phòng tử biệt).
+ 6. Lục Hoang Ốc: Tuổi này làm nhà cũng bị phạm, khó mà thành đạt được (Lục ốc tạo gia bất khả thành).
+ Nhìn vào đây có thể thấy, tuổi gia chủ ở vào các cung: nhất Cát, nhì Nghi, tứ Tấn Tài mà làm nhà thì thuận tốt. Còn nếu ở vào các cung: tam Địa Sát, ngũ Thọ Tử, lục Hoang Ốc thì bị phạm, phải kiêng tránh.
+ Giả sử xem tuổi 35 làm nhà có được không? Ta lấy 30 khởi từ tam Địa Sát, theo chiều kim đồng hồ thì 31 là tứ Tấn Tài, 32 ngũ Thọ Tử, 33 lục Hoang Ốc, 34 nhất Cát, tới tuổi 35 thuộc cung nhì Nghi. Vậy là tuổi đó không phạm Hoang Ốc. Ta cũng có thể dùng phép bấm đốt tay để tính tuổi Hoang Ốc.
+ Các tuổi Hoang Ốc cần tránh: 12, 14, 15, 18, 21, 23, 24, 27, 29, 30, 32, 33, 36, 38, 39, 41, 42 , 45, 47, 48, 50, 51, 54, 56, 57, 60, 63, 65, 66, 69, 72, 74, 75.
+ *) Trường hợp đặc biệt, nếu người chồng của gia đình đó đã mất thì lấy tuổi của con trai để tính việc xây nhà. Nếu gia đình đó không có con trai thì lấy tuổi của người đàn bà tính Hoang ốc và Kim lâu cũng như trên để xây nhà."</string>
+    <string name="xemtuoi_xaynha_dangiai_kimlau">"Cách tính tuổi Kim lâu được viết trong cuốn sách Thông thư” của Trung Hoa cổ. Theo như sách viết, khi dựng vợ, gả chồng, cần tránh 3 tuổi Kim Lâu, Hoang Ốc, và Tam tai. 
+
+    Cách tính tuổi Kim Lâu như sau: lấy tuổi mụ của người trụ cột trong gia đình chia hết cho 9:
+
+
++ Nếu dư 1 là phạm Kim lâu thân (Gây tai hoạ cho bản thân người chủ);
+
+
++ Nếu dư 3 là phạm Kim lâu thê (Gây tai hoạ cho vợ của người chủ);
+
+
++ Nếu dư 6 là phạm Kim lâu tử (Gây tai hoạ cho con của người chủ);
+
+
++ Nếu dư 8 là phạm Kim lục súc (Gây tai hoạ cho con vật nuôi trong nhà); Riêng cái này có phạm cũng không sao nếu bạn không phải người kinh doanh chăn nuôi hoặc quá yêu quý động vật .
+
+
++ Nếu chia hết hoặc có số dư khác các số nêu trên là chọn được tuổi làm nhà không phạm Kim lâu.
+
+
+  Tóm lại, Các tuổi Kim Lâu cần tránh: 12, 15, 17, 19, 21, 24, 26, 28, 30, 33, 35, 37, 39, 42, 44, 46, 48, 51, 53, 55, 57, 60, 62, 64, 66, 69, 71, 73, 75.  "</string>
+    <string name="xemtuoi_xaynha_dangiai_main">Việc chọn thời điểm xây nhà là vô cùng quan trọng. Khi đã chọn được vị trí tốt để xây nhà, thiết kế hướng và các yếu tố trong ngôi nhà phù hợp, thì công việc còn lại là xác định thời điểm xây nhà, tức là xác định yếu tố Thiên Thời. Nếu việc lựa chọn thời điểm xây dựng, tức ngày, giờ, tháng năm tốt sẽ khiến cho Phong Thuỷ nhà ở đã tốt càng tốt hơn gấp bội, gia chủ sẽ nhanh chóng thịnh vượng, tài vận hanh thông. Ngược lại, việc chọn ngày, giờ, tháng năm xây nhà không tốt, nhất là vi phạm các cấm kỵ Phong Thuỷ thì làm giảm sự tốt đẹp của Phong Thuỷ ngôi nhà, gây suy bại và nhiều điều xấu cho gia đình.</string>
+    <string name="xemtuoi_xaynha_dangiai_note">"● Khi xem tuổi làm nhà, quan trọng nhất vẫn là hạn Kim lâu vì đây là yếu tố có từ rất lâu được cổ nhân bao đời nay áp dụng. Nếu cả ba yếu tố trên đều không bị phạm là tốt nhất, còn nếu phạm Tam Tai mà không phạm Kim Lâu, Hoang Ốc thì cũng có thể chấp nhận được. Phạm vào Kim Lâu hoặc Hoang Ốc thì tuyệt đối không nên tiến hành xây dựng, sửa chữa nhà cửa, mà nên đợi năm khác, hoặc tiến hành thủ tục mượn tuổi. Còn các yếu tố khác không cần quan tâm nhiều bởi chúng gây tâm lý nhiễu loạn khiến Thân – Tâm bất an mà mọi sự không thành.
+ ● Đối với những tuổi làm nhà không đẹp thì tùy vào mức độ mà chuẩn bị các thủ tục cần thiết trước khi tiến hành.
+ ● Nếu không được tuổi mà công việc xây dựng, sửa chữa nhà cửa chưa thật sự gấp gáp thì có thể lùi lại sang năm khác thuận lợi hơn.
+ ● Trong trường hợp được tuổi nhưng gia chủ đang vận khăn xám, trong nhà có thai phụ thì không nên làm nhà, động thổ, cất nóc… hoặc các việc tương tự."</string>
+    <string name="xemtuoi_xaynha_dangiai_tamtai">"- Người tuổi Dần, Ngọ, Tuất: bị hạn liên tiếp trong 3 năm Thân - Dậu - Tuất.
+ - Người tuổi Thân, Tý, Thìn: gặp các năm Dần - Mão - Thìn.
+ - Người tuổi Tỵ, Dậu, Sửu: gặp các năm Hợi - Tý - Sửu.
+ - Người tuổi Hợi, Mão, Mùi: gặp các năm Tỵ - Ngọ - Mùi.
+ Những năm bị tam tai thì không được làm nhà, nhưng cũng có lập luận cho rằng những năm tam tai vẫn có thể làm nhà được để “của đi thay người”. Đây cũng là một kiểu lập luận mang tính hóa giải tương đối trong Phong Thủy, vì thực ra người hiện nay không còn làm nhà theo kiểu dân gian ngày xưa, chủ nhà cũng tham gia cùng với thợ thuyền, nên yếu tố kiêng kỵ này không quá khắt khe nữa."</string>
+    <string name="xemtuoi_xaynha_dangiai_tuoimu">"Tuổi để tính xây nhà là Tuổi Mụ
+Tuổi Mụ = Năm xây nhà – năm sinh + 1"</string>
+    <string name="xemtuoi_xaynha_detail_dongtho">"● Trong lễ động thổ ngày xưa phải cúng tam sinh, ngày nay đơn giản hơn, nhưng phải là con gà, đĩa xôi, hương, hoa quả, vàng mã...
+ ● Sau khi làm lễ gia chủ (hoặc người được mượn tuổi nếu có) là người cầm cuốc bổ những nhát đầu tiên, trình với Thổ thần xin được động thổ, tiếp sau đó, mới cho thợ đào.
+ ● Trước khi khấn phải thắp nén nhang vái bốn phương, tám hướng rồi quay mặt vào mâm lễ mà khấn.
+"</string>
+    <string name="xemtuoi_xaynha_referrence">" Nguồn thamkhảo: 
+Sách Xây Dựng Nhà Ở Theo Địa Lý - Thiên Văn - Dịch Lý của tác giả Trần Văn Tam - NXB Văn hóa thông tin năm 2002"</string>
+    <string name="xongdat_dangiai">"● Theo kinh nghiệm dân gian, khi chọn người xông đất nên chọn người có Thiên can, Địa chi, Ngũ hành tương sinh với Gia chủ. Đồng thời Thiên can, Địa chi, Ngũ hành của năm mới cũng cần tương sinh với người đó.
+ ● Chúng tôi sẽ dựa vào các yếu tố trên để tính ra tuổi của người đến xông đất sao cho phù hợp với Gia chủ vào đầu năm mới."</string>
+    <string name="zgmc_app_review_edittext_hint">Write a description of your experience (optional)</string>
+    <string name="zgmc_app_review_feedback_call_action_message">Are you enjoy our app? Please rate us!</string>
+    <string name="zgmc_app_review_feedback_call_action_message_lead">Wow! 🎉🎉🎉 You are using the app on a regular basis!</string>
+    <string name="zgmc_app_review_feedback_title_2">Your feedback</string>
+    <string name="zgmc_app_review_toast_thanks">Thank you for your feedback</string>
+    <string name="zgmc_button_cancel">Cancel</string>
+    <string name="zgmc_button_continue">Continue</string>
+    <string name="zgmc_button_exit">Exit</string>
+    <string name="zgmc_button_later">Later</string>
+    <string name="zgmc_button_ok">OK</string>
+    <string name="zgmc_button_retry">Retry</string>
+    <string name="zgmc_button_send">Send</string>
+    <string name="zgmc_button_update">Update</string>
+    <string name="zgmc_des_icon">icon</string>
+    <string name="zgmc_des_star">star</string>
+    <string name="zgmc_dialog_exiting_confirm_message">Are you sure exit application?</string>
+    <string name="zgmc_network_error_default">Unable to connect to server, please come back later!</string>
+    <string name="zgmc_network_error_no_connection">Unable to connect to server, please come back later!</string>
+    <string name="zgmc_network_error_timeout">Connection timeout. Please come back later!</string>
+</resources>

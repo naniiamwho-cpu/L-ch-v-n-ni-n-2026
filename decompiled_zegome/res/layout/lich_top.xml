@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/header_height_min"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:id="@id/lich_top_thu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="Thứ 4" android:layout_centerVertical="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+    <com.zegome.support.widget.ZTextView android:textSize="32.0sp" android:textColor="@color/white" android:id="@id/lich_top_nam" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2017" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:id="@id/lich_top_thang" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:text="Tháng 1" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+</RelativeLayout>

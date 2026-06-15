@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layoutWidget" android:background="@drawable/widget_bg" android:padding="1.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:minHeight="210.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:paddingLeft="7.0dp" android:paddingRight="7.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+        <TextView android:textSize="22.0dp" android:textStyle="bold" android:id="@id/tvWidgetDayOfWeek" android:paddingLeft="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Chủ Nhật" android:layout_alignParentLeft="true" style="@style/shaddow_bold_darkred" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+            <TextView android:textSize="21.0dp" android:textStyle="bold" android:id="@id/tvWidgetDayMonthYear" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:text="dd/mm/yyyy" android:layout_alignParentRight="true" style="@style/shaddow_bold_darkred" />
+        </LinearLayout>
+    </RelativeLayout>
+    <TextClock android:textSize="42.0dp" android:gravity="center" android:layout_gravity="center" android:id="@id/tcClock" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" android:layout_centerVertical="true" android:format12Hour="h:mm" style="@style/shaddow_bold_white" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="left|bottom" android:orientation="vertical" android:paddingLeft="6.0dp" android:paddingRight="7.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="3.0dp">
+        <TextView android:textSize="17.0dp" android:textStyle="bold" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-2.0dp" android:text="Âm lịch" style="@style/widget_shaddow_bold_white" />
+        <TextView android:textSize="21.0dp" android:textStyle="bold" android:id="@id/tvWidgetLunarDateMonth" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="dd/mm" style="@style/widget_shaddow_bold_lightblue" />
+    </LinearLayout>
+    <RelativeLayout android:layout_gravity="right|bottom" android:paddingRight="6.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="17.0dp" android:textStyle="bold" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-2.0dp" android:text="Năm" style="@style/widget_shaddow_bold_white" />
+            <TextView android:textSize="19.0dp" android:textStyle="bold" android:id="@id/tvWidgetLunarYear" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="Đinh Dậu" style="@style/widget_shaddow_bold_lightblue" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

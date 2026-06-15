@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#f1f1f1" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/header_height_min">
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:gravity="center" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hướng dẫn mua hàng bằng ví MoMo" android:layout_centerInParent="true" app:fontName="@string/font_times" app:useFont="true" app:useStroke="true" />
+    </RelativeLayout>
+    <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/black_70" android:paddingTop="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/momo_guide_1" app:fontName="@string/font_times" app:useFont="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/black_70" android:paddingTop="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/momo_guide_2" app:fontName="@string/font_times" app:useFont="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/black_70" android:paddingTop="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/momo_guide_3" app:fontName="@string/font_times" app:useFont="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/black_70" android:paddingTop="10.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/momo_guide_4" app:fontName="@string/font_times" app:useFont="true" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

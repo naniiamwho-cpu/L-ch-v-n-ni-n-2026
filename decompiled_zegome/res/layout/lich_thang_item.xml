@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/lich_thang_item_parent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_gravity="center|top" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="#ffffffff" android:gravity="center" android:id="@id/lich_grid_item_solar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h5" android:textColor="#ffffffff" android:gravity="center" android:id="@id/lich_grid_item_lunar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-10.0dp" android:text="14/12" android:layout_below="@id/lich_grid_item_solar" app:fontName="@string/font_times_bold" app:useFont="true" />
+    </RelativeLayout>
+    <ImageView android:layout_gravity="left|top" android:id="@id/lich_thang_grid_note" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_date_task" />
+    <ImageView android:layout_gravity="left|top" android:id="@id/lich_thang_grid_today" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+</FrameLayout>

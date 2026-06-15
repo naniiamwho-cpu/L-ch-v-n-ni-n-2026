@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/groupAll" android:background="@drawable/play_item_bg" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="74.0dp">
+        <ImageView android:id="@id/imgIcon" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginLeft="0.0dp" android:layout_marginTop="3.0dp" android:layout_marginBottom="3.0dp" android:src="@drawable/earn_loading_icon" android:layout_centerVertical="true" />
+        <RelativeLayout android:id="@id/group_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_toRightOf="@id/imgIcon" android:layout_centerInParent="true">
+            <TextView android:textSize="16.0dp" android:textColor="#ffffff" android:gravity="left|top" android:id="@id/txtNameApp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:maxLines="2" android:minLines="2" />
+            <RelativeLayout android:gravity="center_horizontal" android:id="@id/llRuby" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/txtNameApp">
+                <TextView android:textSize="22.0dp" android:textColor="#ffffff" android:id="@id/earn_icon_ruby1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-6.0dp" android:text="+" android:layout_alignParentBottom="true" />
+                <ImageView android:id="@id/earn_icon_ruby2" android:layout_width="@dimen/with_of_earn_ruby_icon" android:layout_height="@dimen/height_of_earn_ruby_icon" android:layout_marginLeft="7.0dp" android:src="@drawable/icon_ruby" android:layout_toRightOf="@id/earn_icon_ruby1" android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <ImageView android:background="@drawable/play_game_add_ruby" android:layout_width="@dimen/with_of_earn_ruby_downloading" android:layout_height="@dimen/height_of_earn_ruby_downloading" android:layout_marginRight="1.0dp" android:layout_marginBottom="2.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

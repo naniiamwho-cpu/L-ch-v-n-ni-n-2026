@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#000000" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/boith_dialog_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/marginTB" android:layout_marginRight="@dimen/marginTB" android:layout_centerHorizontal="true">
+        <TextView android:textSize="16.0sp" android:textStyle="italic" android:textColor="#ddcc62" android:id="@id/tvKQ_dialog_result_boi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/marginTB" android:text="@string/ket_qua" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/corner_dialog_boi" android:id="@id/tvExit_dialog_result_boi" android:background="@drawable/boith_dialog_x_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="X" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        <TextView android:textSize="@dimen/ts_message_dialog_boi" android:textColor="@color/text_yelow_result" android:id="@id/tvResult_dialog_result_boi" android:paddingBottom="@dimen/marginL_content_boi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/marginL_content_boi" android:layout_marginTop="15.0dp" android:layout_marginRight="@dimen/marginL_content_boi" android:layout_below="@id/tvKQ_dialog_result_boi" style="@style/tv_content_result_boi" />
+    </RelativeLayout>
+</RelativeLayout>

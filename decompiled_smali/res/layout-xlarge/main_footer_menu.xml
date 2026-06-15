@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rlBgFooter" android:background="@drawable/bg_cal_footer" android:layout_width="match_parent" android:layout_height="130.0dp" />
+    <LinearLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="100.0dp" android:layout_marginTop="3.0dp" android:layout_marginBottom="2.0dp" android:layout_weight="1.0">
+            <Button android:textSize="23.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/btDayDetail" android:background="#00000000" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dp" android:text="@string/menu_detail" android:drawableTop="@drawable/icon01_detail" android:layout_weight="1.0" android:onClick="onClickDayDetail" />
+            <Button android:textSize="23.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/btnMonthCalendar" android:background="#00000000" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/menu_month" android:drawableTop="@drawable/icon03_month_view" android:layout_weight="1.0" android:onClick="onClickMonthCalendar" />
+            <Button android:textSize="23.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/btChangeDate" android:background="#00000000" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/menu_change_date" android:includeFontPadding="false" android:drawableTop="@drawable/icon02_changedate" android:layout_weight="1.0" android:onClick="onClickChangeDate" />
+            <Button android:textSize="23.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/btnPray" android:background="#00000000" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/menu_pray" android:drawableTop="@drawable/icon04_pray" android:layout_weight="1.0" android:onClick="onClickPray" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

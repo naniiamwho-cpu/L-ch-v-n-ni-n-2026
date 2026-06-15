@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/menu_drawer_charge_mode_item_img" android:layout_width="72.0dp" android:layout_height="72.0dp" android:src="@drawable/stub" android:layout_centerHorizontal="true" />
+    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:gravity="center" android:id="@id/menu_drawer_charge_mode_item_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Title" android:layout_below="@id/menu_drawer_charge_mode_item_img" app:fontName="@string/font_times_bold" app:useFont="true" />
+</RelativeLayout>

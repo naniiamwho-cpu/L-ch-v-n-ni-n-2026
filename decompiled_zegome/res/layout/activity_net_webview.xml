@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_net_webview_title" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_height_min">
+        <TextView android:textSize="@dimen/text_size_h3_dp" android:textColor="@color/color_net_webview_title" android:gravity="center" android:id="@id/net_webview_tv_title" android:paddingLeft="45.0dp" android:paddingRight="45.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/net_webview_im_arrow_back" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@null" />
+    </RelativeLayout>
+    <View android:background="@color/color_net_webview_header_line" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+    <WebView android:id="@id/net_webview_webview" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+</LinearLayout>

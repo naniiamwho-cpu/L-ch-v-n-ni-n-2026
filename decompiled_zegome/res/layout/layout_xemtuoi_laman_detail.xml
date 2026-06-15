@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.zegome.support.widget.ZScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:background="@drawable/shape_skype_border_only" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/yellow_500" android:gravity="center" android:background="@drawable/shape_opacity_white" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Luận giải" android:textAllCaps="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:gravity="left" android:id="@id/xemtuoi_laman_detail_tv_inference" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hợp" app:fontName="@string/font_times" app:useFont="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/amber_500" android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="► Đối Sánh Sinh Mệnh: " app:fontName="@string/font_times_bold" app:useFont="true" />
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:gravity="left" android:id="@id/xemtuoi_laman_detail_tv_vs_owner_sinhmenh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="Hạn Tam Tai" app:fontName="@string/font_times" app:useFont="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/amber_500" android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="► Đối Sánh Thiên Can: " app:fontName="@string/font_times_bold" app:useFont="true" />
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:gravity="left" android:id="@id/xemtuoi_laman_detail_tv_vs_owner_thiencan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="Hạn Tam Tai" app:fontName="@string/font_times" app:useFont="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/amber_500" android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="► Đối Sánh Địa Chi: " app:fontName="@string/font_times_bold" app:useFont="true" />
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:gravity="left" android:id="@id/xemtuoi_laman_detail_tv_vs_owner_diachi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="Hạn Tam Tai" app:fontName="@string/font_times" app:useFont="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/amber_500" android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="► Đối Sánh Cung Mệnh: " app:fontName="@string/font_times_bold" app:useFont="true" />
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:gravity="left" android:id="@id/xemtuoi_laman_detail_tv_vs_owner_cungmenh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="Hạn Tam Tai" app:fontName="@string/font_times" app:useFont="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/amber_500" android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="► Đối Sánh Thiên Mệnh: " app:fontName="@string/font_times_bold" app:useFont="true" />
+                        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:gravity="left" android:id="@id/xemtuoi_laman_detail_tv_vs_owner_thienmenh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="Hạn Tam Tai" app:fontName="@string/font_times" app:useFont="true" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/shape_skype_border_only" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp">
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textStyle="bold" android:textColor="@color/yellow_500" android:gravity="center" android:background="@drawable/shape_opacity_white" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kết Quả" android:textAllCaps="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                <FrameLayout android:id="@id/xemtuoi_laman_detail_layout_rank" android:background="@drawable/circle_color_xemtuoi_result" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_margin="10.0dp">
+                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h0" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/xemtuoi_laman_detail_tv_result_mark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+                </FrameLayout>
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textColor="@color/white" android:gravity="left" android:id="@id/xemtuoi_laman_detail_tv_result_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hợp" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.zegome.support.widget.ZScrollView>
+</LinearLayout>

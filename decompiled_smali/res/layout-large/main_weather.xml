@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/frameWeather" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="right|top" android:orientation="horizontal" android:id="@id/layoutWeather" android:background="@drawable/weather_3200" android:layout_width="80.0dp" android:layout_height="80.0dp" android:onClick="openWeather">
+        <TextView android:textSize="22.0sp" android:gravity="center" android:id="@id/tvWeather" android:paddingRight="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0oC" style="@style/weather_blue" />
+    </LinearLayout>
+    <TextView android:textSize="20.0dp" android:gravity="right" android:layout_gravity="right|bottom" android:id="@id/tvCity" android:paddingRight="4.0dp" android:layout_width="140.0dp" android:layout_height="wrap_content" android:layout_marginTop="45.0dp" android:text="" style="@style/weather_city" />
+</FrameLayout>

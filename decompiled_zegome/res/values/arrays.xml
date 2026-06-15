@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_type">
+        <item>Dương</item>
+        <item>Âm</item>
+    </string-array>
+    <string-array name="gender">
+        <item>Nam</item>
+        <item>Nữ</item>
+    </string-array>
+    <string-array name="job_type">
+        <item>Xuất Hành</item>
+        <item>Khởi Công</item>
+        <item>Động Thổ</item>
+        <item>Đổ Trần</item>
+        <item>Khai Trương</item>
+        <item>Nhập Trạch</item>
+        <item>Cưới Hỏi</item>
+        <item>Mua Nhà</item>
+        <item>Mua Xe</item>
+    </string-array>
+    <string-array name="ngaytot_duration">
+        <item>30 ngày tới</item>
+        <item>1 Tháng tới</item>
+        <item>3 Tháng tới</item>
+        <item>6 Tháng tới</item>
+        <item>1 Năm tới</item>
+    </string-array>
+    <string-array name="note_reminder_array">
+        <item>Không báo</item>
+        <item>Một lần</item>
+        <item>Hàng ngày</item>
+    </string-array>
+    <string-array name="year_temp">
+        <item>2010</item>
+        <item>2011</item>
+        <item>2012</item>
+        <item>2013</item>
+        <item>2014</item>
+        <item>2015</item>
+        <item>2016</item>
+        <item>2017</item>
+        <item>2018</item>
+        <item>2019</item>
+        <item>2020</item>
+    </string-array>
+    <string-array name="zj_effects">
+        <item>Standard</item>
+        <item>Tablet</item>
+        <item>CubeIn</item>
+        <item>CubeOut</item>
+        <item>FlipVertical</item>
+        <item>FlipHorizontal</item>
+        <item>Stack</item>
+        <item>ZoomIn</item>
+        <item>ZoomOut</item>
+        <item>RotateUp</item>
+        <item>RotateDown</item>
+        <item>Accordion</item>
+    </string-array>
+</resources>

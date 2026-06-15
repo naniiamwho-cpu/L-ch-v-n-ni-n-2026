@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <WebView android:id="@id/adfly_webview_webview" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/adfly_webview_im_close" android:background="@drawable/bt_circle_black50" android:padding="5.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="10.0dp" android:src="@null" android:scaleType="fitXY" android:tint="@color/white" />
+</RelativeLayout>

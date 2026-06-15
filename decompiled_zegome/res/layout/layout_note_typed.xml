@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="200.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="#ffffffff" android:id="@id/layout_note_typed_tv_empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Không có ghi chú nào!" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="45.0dp">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h15" android:textColor="@color/white" android:gravity="center" android:id="@id/layout_note_typed_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lưu trên thiết bị" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+            <ImageView android:id="@id/layout_note_typed_im_add" android:padding="4.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/fun_ic_add" android:scaleType="fitXY" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <com.zegome.support.widget.ZNoScrollRecyclerView android:id="@id/layout_note_typed_recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:overScrollMode="never" />
+    </LinearLayout>
+</RelativeLayout>

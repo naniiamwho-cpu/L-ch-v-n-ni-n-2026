@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_v2" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="50.0dp">
+        <RelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/mission_layout_transaction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+            <ImageView android:id="@id/mission_im_transaction" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_history" android:layout_centerHorizontal="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h5_dp" android:textColor="@color/white" android:gravity="center" android:id="@id/mission_tv_history" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lịch sử" android:layout_below="@id/mission_im_transaction" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+        </RelativeLayout>
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h15_dp" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kiếm Zepoint" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+    </RelativeLayout>
+    <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/mission_recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

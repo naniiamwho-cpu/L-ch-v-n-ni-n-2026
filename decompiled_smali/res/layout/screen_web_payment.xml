@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/scroll" android:background="@drawable/bg" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_marginBottom="1.0dp">
+        <WebView android:id="@id/webPayment" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="7.0dp" android:layout_marginTop="25.0dp" android:layout_marginRight="7.0dp" android:layout_marginBottom="75.0dp" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="top" android:orientation="vertical" android:id="@id/llProgressBar" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ProgressBar android:layout_gravity="center" android:layout_width="120.0dp" android:layout_height="120.0dp" android:indeterminate="true" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center|bottom" android:layout_gravity="center|bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="20.0dp">
+        <Button android:enabled="false" android:id="@id/btnSubAgree" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="       ĐỒNG Ý       " android:onClick="registerSUB" />
+    </LinearLayout>
+    <include android:layout_gravity="top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-15.0dp" layout="@layout/content_top_frame" />
+    <include android:gravity="bottom" android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="-15.0dp" layout="@layout/content_bottom_frame" />
+</FrameLayout>

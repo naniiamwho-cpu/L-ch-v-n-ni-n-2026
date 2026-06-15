@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.zegome.support.widget.ZTextView android:textSize="20.0sp" android:textColor="@color/yellow_orange" android:gravity="center" android:id="@id/item_city_city" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" app:fontName="@string/font_times" app:strokeColor="@color/white" app:strokeWidth="@dimen/calendar_stroke_header" app:useFont="true" app:useStroke="true"
+      xmlns:app="http://schemas.android.com/apk/res-auto" />
+</LinearLayout>

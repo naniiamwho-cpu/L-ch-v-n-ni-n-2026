@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/rlMainScreen" android:background="@color/black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="top" android:layout_gravity="top" android:background="@drawable/bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/main_pager_margin_bottom">
+        <androidx.viewpager.widget.ViewPager android:id="@id/pager" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/topCalendar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" layout="@layout/main_top_frame" />
+        <include android:id="@id/adfly_ico" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-20.0dp" android:layout_below="@id/topCalendar" layout="@layout/main_adfly_icon" />
+        <include android:id="@id/weather" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="-25.0dp" android:layout_below="@id/topCalendar" layout="@layout/main_weather" />
+        <include android:id="@id/rlMainLunarCal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/rlMainBottomMenu" android:layout_centerHorizontal="true" layout="@layout/main_lunar_area" />
+        <include android:id="@id/rlMainBottomMenu" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-4.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" layout="@layout/main_footer_menu" />
+    </RelativeLayout>
+</FrameLayout>

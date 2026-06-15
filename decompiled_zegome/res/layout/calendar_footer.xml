@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="bottom" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/calendar_footer_shape_bottom" android:background="@drawable/shape_bottom" android:paddingTop="2.0dp" android:paddingBottom="1.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/calendar_footer_xem_ngay" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginBottom="2.0dp" android:src="@drawable/ic_footer_amlich" android:scaleType="fitCenter" android:contentDescription="@string/des_icon" />
+            <com.zegome.support.widget.ZTextView android:textSize="10.0dp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ngày Âm" android:maxLines="1" app:fontName="@string/font_times" app:useFont="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/calendar_footer_lich" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginBottom="2.0dp" android:src="@drawable/ic_footer_month_calendar" android:scaleType="fitCenter" android:contentDescription="@string/des_icon" />
+            <com.zegome.support.widget.ZTextView android:textSize="10.0dp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lịch Tháng" android:maxLines="1" app:fontName="@string/font_times" app:useFont="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/calendar_footer_vankhan" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/calendar_footer_vankhan_im" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginBottom="2.0dp" android:src="@drawable/ic_footer_vankhan" android:scaleType="fitCenter" android:contentDescription="@string/des_icon" />
+            <com.zegome.support.widget.ZTextView android:textSize="10.0dp" android:textColor="@color/white" android:id="@id/calendar_footer_vankhan_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Văn khấn" android:maxLines="1" app:fontName="@string/font_times" app:useFont="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/calendar_footer_bt_3" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/calendar_footer_bt_3_im" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginBottom="2.0dp" android:src="@drawable/ic_footer_ngaydep" android:scaleType="fitCenter" android:contentDescription="@string/des_icon" />
+            <com.zegome.support.widget.ZTextView android:textSize="10.0dp" android:textColor="@color/white" android:id="@id/calendar_footer_bt_3_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ngày Đẹp" android:maxLines="1" app:fontName="@string/font_times" app:useFont="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/calendar_footer_tuvi" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginBottom="2.0dp" android:src="@drawable/ic_footer_tuvi" android:scaleType="fitCenter" android:contentDescription="@string/des_icon" />
+            <com.zegome.support.widget.ZTextView android:textSize="10.0dp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tử Vi" android:maxLines="1" app:fontName="@string/font_times" app:useFont="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/calendar_footer_advance" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginBottom="2.0dp" android:src="@drawable/ic_footer_advance" android:scaleType="fitCenter" android:contentDescription="@string/des_icon" />
+            <com.zegome.support.widget.ZTextView android:textSize="10.0dp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Khám phá" android:maxLines="1" app:fontName="@string/font_times" app:useFont="true" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

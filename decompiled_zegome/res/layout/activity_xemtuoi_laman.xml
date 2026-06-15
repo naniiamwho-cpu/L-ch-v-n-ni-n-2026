@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_v2" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/header_height_min">
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h15_dp" android:textColor="@color/white" android:gravity="center" android:id="@id/xemtuoi_laman_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Xem Hợp Tuổi Làm Ăn" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" app:useStroke="true" />
+    </RelativeLayout>
+    <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+    <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/bottom_view_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <View android:id="@id/banner_ad_container_divider_line" android:background="@color/silver" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <FrameLayout android:id="@id/banner_ad_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <View android:layout_width="match_parent" android:layout_height="0.0dp" />
+        </LinearLayout>
+        <com.zegome.support.widget.pagers.ZViewPager android:id="@id/xemtuoi_laman_pager" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_view_container" />
+    </RelativeLayout>
+</LinearLayout>

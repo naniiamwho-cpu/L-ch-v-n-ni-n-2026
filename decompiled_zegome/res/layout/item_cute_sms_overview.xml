@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/and_trans" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/charge_mode_cute_sms_list_item_img" android:background="@drawable/ic_cutesms_item" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" />
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3" android:textColor="@color/white" android:id="@id/charge_mode_cute_sms_list_item_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Title" android:layout_toRightOf="@id/charge_mode_cute_sms_list_item_img" android:layout_centerVertical="true" android:layout_toEndOf="@id/charge_mode_cute_sms_list_item_img" app:fontName="@string/font_times_bold" app:useFont="true" />
+    </RelativeLayout>
+    <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="8.0dp" />
+</LinearLayout>

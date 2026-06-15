@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:qwerjk="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center|top" android:layout_gravity="center|top" android:id="@id/rlBgTop" android:background="@drawable/bg_top" android:layout_width="match_parent" android:layout_height="252.0dp" android:layout_marginTop="-55.0dp">
+        <LinearLayout android:gravity="center|bottom" android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.qwerjk.better_text.MagicTextView android:textSize="85.0sp" android:gravity="center|bottom" android:id="@id/tvTopCalendar" android:paddingBottom="4.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="9/2017" qwerjk:outerShadowColor="#555555" qwerjk:outerShadowDx="1.0" qwerjk:outerShadowDy="1.0" qwerjk:outerShadowRadius="2.0" qwerjk:strokeColor="#ffffff" qwerjk:strokeJoinStyle="round" qwerjk:strokeMiter="2.0" qwerjk:strokeWidth="2.0" style="@style/solar_red" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp">
+        <TextView android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_weight="0.2" />
+        <Button android:textSize="35.0sp" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tvMainToday" android:background="@drawable/icon_today" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginLeft="2.0dp" android:onClick="onClickGoBackToday" style="@style/go_back_today" />
+        <TextView android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_weight="0.8" />
+        <Button android:textSize="18.0sp" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tvMainShare" android:background="@drawable/icon_share" android:layout_width="80.0dp" android:layout_height="80.0dp" android:onClick="onClickScreenSharing" />
+        <TextView android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_weight="0.2" />
+    </LinearLayout>
+    <ImageView android:textStyle="bold" android:layout_gravity="left|top" android:id="@id/btSlideMenu" android:background="@drawable/menu_icon" android:layout_width="84.0dp" android:layout_height="80.0dp" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:onClick="onClickSlideMenu" />
+    <ImageView android:textStyle="bold" android:layout_gravity="right|top" android:id="@id/imgNotes" android:background="@drawable/icon_notes" android:layout_width="84.0dp" android:layout_height="84.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="10.0dp" android:onClick="onClickNotes" />
+</FrameLayout>

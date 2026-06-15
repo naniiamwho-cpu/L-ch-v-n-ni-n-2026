@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:background="@drawable/splash_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/rlLandingLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <WebView android:id="@id/webLandingAdvView" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ImageView android:id="@id/imgLandingAdvClose" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dp" android:layout_marginTop="25.0dp" android:src="@drawable/icon_close2" android:layout_alignParentLeft="true" />
+        </RelativeLayout>
+        <ProgressBar android:id="@id/advLoading" android:layout_width="90.0dp" android:layout_height="90.0dp" />
+    </RelativeLayout>
+</RelativeLayout>

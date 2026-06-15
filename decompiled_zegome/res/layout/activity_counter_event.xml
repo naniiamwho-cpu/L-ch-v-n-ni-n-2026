@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="46.0dp">
+            <com.ogaclejapan.smarttablayout.SmartTabLayout android:id="@id/counter_event_smart_tab" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_centerInParent="true" app:stl_defaultTabTextAllCaps="true" app:stl_defaultTabTextColor="@color/white" app:stl_defaultTabTextHorizontalPadding="16.0dp" app:stl_defaultTabTextSize="@dimen/text_size_h4_dp" app:stl_dividerColor="@color/and_trans" app:stl_dividerThickness="0.0dp" app:stl_drawDecorationAfterTab="false" app:stl_indicatorColor="#33000000" app:stl_indicatorCornerRadius="16.0dp" app:stl_indicatorGravity="center" app:stl_indicatorInterpolation="smart" app:stl_indicatorThickness="32.0dp" app:stl_underlineColor="@color/and_trans" app:stl_underlineThickness="0.0dp" />
+        </RelativeLayout>
+        <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+        <androidx.viewpager.widget.ViewPager android:id="@id/counter_event_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+    <include android:visibility="gone" layout="@layout/layout_base_send_progress" />
+</RelativeLayout>

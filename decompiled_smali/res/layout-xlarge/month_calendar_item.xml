@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:background="#a6c245" android:layout_width="match_parent" android:layout_height="80.0dp" android:layout_marginTop="1.0dp" android:layout_marginBottom="1.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="30.0dp" android:gravity="center" android:id="@id/dayofweek" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_marginTop="5.0dp" android:text="15" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" style="@style/widget_shaddow_bold_white" />
+    <ImageView android:id="@id/icon_note_small" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginLeft="7.0dp" android:layout_marginBottom="4.0dp" android:src="@drawable/icon_note_lunar" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+    <TextView android:textSize="24.0dp" android:textColor="#000080" android:gravity="right|bottom" android:id="@id/tvNgayAm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="7.0dp" android:text="22" android:layout_below="@id/dayofweek" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <ImageView android:id="@id/icon_zodiac_day" android:visibility="gone" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="7.0dp" android:src="@drawable/star_yellow" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+</RelativeLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.gms.ads.nativead.NativeAdView android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/ads_nati_root" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ads_nati_content_view" android:paddingLeft="16.0dp" android:paddingTop="5.0dp" android:paddingRight="16.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="16.0dp" android:paddingVertical="5.0dp">
+            <com.facebook.shimmerr.ShimmerTextButton android:textSize="@dimen/ads_text_size_h2_dp" android:textStyle="bold" android:textColor="@android:color/white" android:gravity="center" android:id="@id/ads_nati_bt_cta" android:background="@drawable/ads_bt_round_gradient" android:layout_width="match_parent" android:layout_height="@dimen/ads_button_height_h0" android:minHeight="0.0dp" android:text="" />
+            <com.google.android.gms.ads.nativead.MediaView android:layout_gravity="center_horizontal" android:id="@id/ads_nati_media" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="3.0dp" android:layout_weight="1.0" android:contentDescription="@string/ads_des_media" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/ads_nati_app_icon" android:background="@android:color/white" android:layout_width="48.0dp" android:layout_height="48.0dp" android:scaleType="fitXY" android:adjustViewBounds="true" android:contentDescription="@string/ads_des_icon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="5.0dp" android:paddingEnd="0.0dp">
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:gravity="center" android:id="@id/ads_nati_attribution" android:background="@drawable/ads_nati_attr_2" style="@style/AdAttribution2" />
+                        <TextView android:textSize="@dimen/ads_text_size_h4_dp" android:textStyle="bold" android:textColor="@color/ads_color_black_80" android:ellipsize="end" android:id="@id/ads_nati_headline" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:maxLines="1" android:textAllCaps="false" android:layout_marginStart="3.0dp" />
+                    </LinearLayout>
+                    <TextView android:textSize="@dimen/ads_text_size_h5_dp" android:textColor="@color/ads_color_black_70" android:ellipsize="end" android:id="@id/ads_nati_body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:maxLines="2" android:layout_marginEnd="5.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</com.google.android.gms.ads.nativead.NativeAdView>

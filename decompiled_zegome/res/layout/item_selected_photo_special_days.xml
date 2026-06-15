@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/shape_white_stroke" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:padding="@dimen/padding_small_dp4" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h5" android:textColor="@color/white" android:id="@id/item_selected_photo_special_days_tv_day" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="28/01/2017" android:layout_centerVertical="true" app:fontName="@string/font_times_bold" app:useFont="true"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:background="@drawable/note_shape_white" android:layout_width="1.0dp" android:layout_height="match_parent" />
+        <ImageView android:id="@id/item_selected_photo_special_days_im_delete" android:background="@drawable/ic_fun_delete" android:padding="@dimen/padding_small_dp6" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

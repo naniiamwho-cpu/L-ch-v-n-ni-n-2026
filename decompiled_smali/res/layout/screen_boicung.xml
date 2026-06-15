@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#000000" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_gravity="center_horizontal" android:background="@drawable/boith_bg" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/dialog_boi">
+            <TextView android:textSize="@dimen/ts_title_dialog_boi" android:textStyle="bold" android:textColor="@color/text_Yelow" android:gravity="center_horizontal" android:id="@id/tvTitleName_dialog_boicung" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="60.0dp" android:layout_marginBottom="15.0dp" android:text="@string/title_dialog_boicung" />
+            <TextView android:id="@id/tvMessage_dialog_boicung" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/marginTB" android:text="@string/message_dialog_boicung" style="@style/tv_menu_item_style" />
+            <LinearLayout android:background="@drawable/boith_dialog_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/marginTB">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <Button android:textSize="35.0sp" android:textColor="@color/text_Yelow" android:layout_gravity="center" android:id="@id/dayP" android:background="#00000000" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" />
+                    <TextSwitcher android:layout_gravity="center" android:id="@id/day" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <Button android:textSize="35.0sp" android:textColor="@color/text_Yelow" android:layout_gravity="center" android:id="@id/dayM" android:background="#00000000" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" />
+                </LinearLayout>
+                <View android:background="@color/corner_dialog_boi" android:layout_width="1.0dp" android:layout_height="match_parent" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <Button android:textSize="35.0sp" android:textColor="@color/text_Yelow" android:layout_gravity="center" android:id="@id/monthP" android:background="#00000000" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" />
+                    <TextSwitcher android:layout_gravity="center" android:id="@id/month" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <Button android:textSize="35.0sp" android:textColor="@color/text_Yelow" android:layout_gravity="center" android:id="@id/monthM" android:background="#00000000" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" />
+                </LinearLayout>
+            </LinearLayout>
+            <Button android:textSize="@dimen/ts_OK_dialog_boi" android:textColor="@color/text_Yelow" android:layout_gravity="center_horizontal" android:id="@id/btOK_dialog_boicung" android:background="@drawable/boith_dialog" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="130.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/marginTB" android:text="@string/boi" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/rlLoadingMask" android:background="#ee4c808d" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ProgressBar android:id="@id/pbLoadingBar" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+            <TextView android:gravity="center_horizontal" android:id="@id/tvLoadingLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_5dp" android:text="@string/ad_rewarded_loading" android:layout_below="@id/pbLoadingBar" android:layout_centerHorizontal="true" style="@style/regular_white" />
+        </RelativeLayout>
+    </FrameLayout>
+</RelativeLayout>

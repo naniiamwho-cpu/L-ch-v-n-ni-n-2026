@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:background="#ffbb3333" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_center" android:paddingTop="8.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:background="@drawable/shape_skype_border_only" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <com.zegome.support.widget.roll.ZVnDateRollView android:id="@id/dialog_calendar_solar_rollview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" app:roll_calendar_type="solar" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+            <Button android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/dialog_calendar_solar_bt_ok" android:background="@drawable/dialog_button" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:minWidth="120.0dp" android:text="Đồng ý" />
+            <Button android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/dialog_calendar_solar_bt_cancel" android:background="@drawable/dialog_button" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:minWidth="120.0dp" android:text="Để sau" />
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:background="@drawable/dialog_frame_border" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

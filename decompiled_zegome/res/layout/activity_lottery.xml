@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/bg_v2" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/bottom_view_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:id="@id/banner_ad_container_divider_line" android:background="@color/silver" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.5dp" />
+        <FrameLayout android:id="@id/banner_ad_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <View android:layout_width="match_parent" android:layout_height="0.0dp" />
+    </LinearLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_view_container">
+        <LinearLayout android:orientation="vertical" android:id="@id/listview_layout_wvcontainer" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/header_height_min">
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h15_dp" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Kết quả Xổ số" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" app:useStroke="true" />
+            </RelativeLayout>
+            <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+            <RelativeLayout android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/lottery_error_notify" android:background="@drawable/bt_default_no_padding" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_alignParentRight="true" android:onClick="onErrorNotify" android:layout_alignParentEnd="true">
+                    <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3_dp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Báo lỗi" app:fontName="@string/font_times_bold" app:useFont="true" />
+                </RelativeLayout>
+                <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2_dp" android:textColor="@color/yellow_500" android:gravity="center" android:layout_gravity="center" android:id="@id/lottery_day_for_check" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="7-5-2017" app:fontName="@string/font_times_bold" app:useFont="true" />
+            </RelativeLayout>
+            <com.zegome.support.widget.pagers.ZViewPager android:id="@id/lottery_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </LinearLayout>
+        <include layout="@layout/layout_base_send_progress" />
+    </RelativeLayout>
+</RelativeLayout>

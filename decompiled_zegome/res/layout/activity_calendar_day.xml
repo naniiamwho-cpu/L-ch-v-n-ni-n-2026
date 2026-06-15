@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/calendar_day_root" android:background="@drawable/bg_v2" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/calendar_footer_lunar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" layout="@layout/calendar_footer_lunar" />
+    <RelativeLayout android:id="@id/calendar_solar_root" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/calendar_footer_lunar">
+        <com.zegome.support.widget.pagers.ZJViewPager android:id="@id/lich_day_zj_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/calendar_solar_root_lottie_icon_view" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="180.0dp" android:layout_height="wrap_content" android:layout_marginBottom="50.0dp" android:scaleType="fitCenter" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_alignParentEnd="true" app:lottie_autoPlay="true" app:lottie_loop="true" app:lottie_rawRes="@raw/hand_left_swipe" />
+    </RelativeLayout>
+    <include android:id="@id/calendar_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" layout="@layout/calendar_header" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/calendar_footer_lunar" android:layout_below="@id/calendar_header">
+        <ImageView android:id="@id/calendar_im_fb" android:background="@drawable/circle_stroke_no_color" android:padding="1.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="6.0dp" android:src="@null" android:contentDescription="@string/des_icon" android:layout_marginStart="6.0dp" />
+        <ImageView android:id="@id/calendar_im_camera" android:background="@drawable/circle_stroke_no_color" android:padding="1.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="6.0dp" android:src="@drawable/ic_arc_im_gallery" android:layout_below="@id/calendar_im_fb" android:contentDescription="@string/des_icon" android:layout_marginStart="6.0dp" />
+        <ImageView android:id="@id/calendar_im_color_board" android:background="@drawable/circle_stroke_no_color" android:padding="1.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="6.0dp" android:src="@drawable/ic_arc_im_color_board" android:contentDescription="@string/des_icon" android:layout_marginEnd="6.0dp" android:layout_alignParentEnd="true" />
+        <RelativeLayout android:id="@id/calendar_day_layout_note" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/calendar_im_color_board">
+            <ImageView android:id="@id/calendar_day_im_note" android:background="@drawable/circle_stroke_no_color" android:padding="1.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="6.0dp" android:layout_marginRight="6.0dp" android:src="@drawable/ic_main_note" android:contentDescription="@string/des_icon" android:layout_marginEnd="6.0dp" android:layout_alignParentEnd="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h6" android:textColor="@color/white" android:gravity="center" android:id="@id/calendar_day_note_total" android:background="@drawable/shape_note_counter_bg" android:layout_width="16.0dp" android:layout_height="16.0dp" android:text="20" android:layout_alignBottom="@id/calendar_day_im_note" android:layout_alignParentEnd="true" app:fontName="@string/font_times" app:useFont="true" />
+        </RelativeLayout>
+        <FrameLayout android:id="@id/calendar_freespace_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/lich_day_layout_ads" android:paddingBottom="52.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="320.0dp" android:layout_alignParentBottom="true" android:alpha="1.0E-4">
+        <FrameLayout android:id="@id/native_ad_container" android:paddingLeft="6.0dp" android:paddingRight="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/lich_day_bt_close_ads" android:padding="5.0dp" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/ic_close" android:contentDescription="@string/des_icon" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/fragment_ads_hub" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/fragment_adfly" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

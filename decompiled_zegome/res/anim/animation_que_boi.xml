@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="200" android:drawable="@drawable/z1" />
+    <item android:duration="200" android:drawable="@drawable/z2" />
+    <item android:duration="200" android:drawable="@drawable/z3" />
+    <item android:duration="200" android:drawable="@drawable/z4" />
+    <item android:duration="200" android:drawable="@drawable/z5" />
+    <item android:duration="200" android:drawable="@drawable/z6" />
+    <item android:duration="200" android:drawable="@drawable/z7" />
+    <item android:duration="200" android:drawable="@drawable/z8" />
+    <item android:duration="200" android:drawable="@drawable/z9" />
+</animation-list>

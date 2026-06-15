@@ -1,0 +1,11 @@
+.class public interface abstract Lcom/google/android/gms/internal/ads/Ep;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/os/IInterface;
+
+
+# virtual methods
+.method public abstract E0(LR0/a;Lcom/google/android/gms/internal/ads/vk;I)Lcom/google/android/gms/internal/ads/Bp;
+.end method

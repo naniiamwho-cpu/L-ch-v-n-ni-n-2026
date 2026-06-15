@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/ads_color_black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ads_intro_page_im_intro_2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@string/ads_des_icon" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/ads_intro_page_lottie_intro_2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <FrameLayout android:id="@id/ads_intro_page_layout_bottom" android:paddingTop="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/native_ad_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <View android:id="@id/ads_intro_page_ad_spacer" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_above="@id/ads_intro_page_layout_bottom" />
+    <View android:id="@id/ads_intro_page_layout_text_area_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="150.0dp" android:layout_above="@id/ads_intro_page_ad_spacer" />
+    <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/ads_intro_page_ad_spacer">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ads_intro_page_layout_next" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:paddingVertical="4.0dp">
+            <LinearLayout android:orientation="horizontal" android:id="@id/ads_intro_page_dot_container" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+                <FrameLayout android:id="@id/ads_intro_page_dot_1" android:background="@drawable/ads_item_dot_unselected" android:layout_width="@dimen/ads_intro_dot_size" android:layout_height="@dimen/ads_intro_dot_size" />
+                <FrameLayout android:id="@id/ads_intro_page_dot_2" android:background="@drawable/ads_item_dot_unselected" android:layout_width="@dimen/ads_intro_dot_size" android:layout_height="@dimen/ads_intro_dot_size" android:layout_marginStart="4.0dp" />
+                <FrameLayout android:id="@id/ads_intro_page_dot_3" android:background="@drawable/ads_item_dot_unselected" android:layout_width="@dimen/ads_intro_dot_size" android:layout_height="@dimen/ads_intro_dot_size" android:layout_marginStart="4.0dp" />
+                <FrameLayout android:id="@id/ads_intro_page_dot_4" android:background="@drawable/ads_item_dot_unselected" android:layout_width="@dimen/ads_intro_dot_size" android:layout_height="@dimen/ads_intro_dot_size" android:layout_marginStart="4.0dp" />
+                <FrameLayout android:id="@id/ads_intro_page_dot_5" android:background="@drawable/ads_item_dot_unselected" android:layout_width="@dimen/ads_intro_dot_size" android:layout_height="@dimen/ads_intro_dot_size" android:layout_marginStart="4.0dp" />
+            </LinearLayout>
+            <View android:id="@id/ads_intro_page_dot_spacer" android:layout_width="0.0dp" android:layout_height="1.0dp" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/ads_text_size_h4_dp" android:textColor="@color/ads_color_blue_500" android:gravity="center" android:id="@id/ads_intro_page_bt_next" android:paddingLeft="16.0dp" android:paddingTop="5.0dp" android:paddingRight="16.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="8.0dp" android:text="@string/ads_intro_tv_next" android:textAllCaps="true" android:layout_marginEnd="16.0dp" android:paddingHorizontal="16.0dp" android:paddingVertical="5.0dp" />
+        </LinearLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/ads_intro_page_layout_next">
+            <ImageView android:id="@id/ads_intro_page_im_intro" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@string/ads_des_icon" />
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/ads_intro_page_lottie_intro" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ads_intro_page_layout_guideline" android:paddingLeft="16.0dp" android:paddingTop="50.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:paddingHorizontal="16.0dp">
+                <TextView android:textSize="@dimen/ads_text_size_h15" android:textStyle="bold" android:textColor="@color/ads_color_black_90" android:gravity="center_horizontal" android:id="@id/ads_intro_page_tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <TextView android:textSize="@dimen/ads_text_size_h3" android:textColor="@color/ads_color_black_60" android:gravity="center_horizontal" android:id="@id/ads_intro_page_tv_content" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </LinearLayout>
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/ads_intro_page_lottie_swipe" android:layout_width="150.0dp" android:layout_height="150.0dp" android:scaleType="fitCenter" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" app:lottie_autoPlay="true" app:lottie_loop="true" app:lottie_rawRes="@raw/hand_left_swipe" app:lottie_speed="1.0" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <include android:id="@id/ads_intro_page_native_fullscreen" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/ads_nati_full_cd" />
+    <TextView android:textSize="@dimen/ads_text_size_h3" android:textColor="#40ffffff" android:gravity="center" android:id="@id/ads_intro_page_bt_skip" android:background="@drawable/ads_bt_bg_skip" android:paddingLeft="16.0dp" android:paddingTop="4.0dp" android:paddingRight="16.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dp" android:layout_margin="10.0dp" android:text="@string/ads_intro_tv_next" android:layout_alignParentEnd="true" android:paddingHorizontal="16.0dp" android:paddingVertical="4.0dp" />
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/rewarded_dialog_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/text_size_17dp" android:textColor="@color/ruby_color_cyan" android:gravity="center" android:layout_gravity="center" android:id="@id/tvAskingMessage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/space_12dp" android:text="@string/ad_rewarded_asking_message" />
+        <TextView android:textSize="@dimen/text_size_17dp" android:textColor="@color/ruby_color_yellow" android:gravity="center" android:layout_gravity="center" android:id="@id/tvDelayMessage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/space_10dp" android:text="@string/ad_rewarded_asking_delay" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <Button android:textSize="@dimen/text_size_17dp" android:textColor="@color/ruby_color_white" android:id="@id/btOpen" android:background="@drawable/rewarded_button_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_marginRight="@dimen/space_15dp" android:minWidth="130.0dp" android:minHeight="@dimen/space_35dp" android:text="@string/ad_rewarded_asking_button1" />
+            <Button android:textSize="@dimen/text_size_17dp" android:textColor="@color/ruby_color_white" android:id="@id/btSkip" android:background="@drawable/rewarded_button_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_marginRight="@dimen/space_5dp" android:minWidth="130.0dp" android:minHeight="@dimen/space_35dp" android:text="@string/ad_rewarded_asking_button2" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

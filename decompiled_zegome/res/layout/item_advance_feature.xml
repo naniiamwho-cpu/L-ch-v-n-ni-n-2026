@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/item_advance_feature_root" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <com.zegome.support.widget.CircleImageView android:id="@id/item_advance_feature_im_icon" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_centerHorizontal="true" app:civ_border_color="@color/white" app:civ_border_width="1.0dp" />
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h6" android:textColor="@color/white" android:id="@id/item_advance_feature_tv_vip" android:background="@drawable/shape_round_vip_feature" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VIP" android:layout_marginStart="-15.0dp" android:layout_toEndOf="@id/item_advance_feature_im_icon" app:fontName="@string/font_times" app:useFont="true" />
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h5" android:textColor="@color/primary_text_2_content" android:gravity="center" android:id="@id/item_advance_feature_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="8.0dp" android:text="Tử Vi 2018" android:maxLines="2" android:layout_below="@id/item_advance_feature_im_icon" android:layout_centerHorizontal="true" app:fontName="@string/font_times" app:useFont="true" />
+        <ImageView android:id="@id/item_advance_feature_im_vip" android:padding="2.0dp" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_rewarded_video" android:layout_alignBottom="@id/item_advance_feature_im_icon" android:layout_centerHorizontal="true" android:layout_marginStart="-10.0dp" android:layout_toEndOf="@id/item_advance_feature_im_icon" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/flMainLunarCal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:qwerjk="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_gravity="center|bottom" android:id="@id/rlBgBottom" android:background="@drawable/bg_bottom" android:layout_width="match_parent" android:layout_height="145.0dp" />
+    <RelativeLayout android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/rlBgLunarDay" android:background="@drawable/bg_lunar_day" android:layout_width="130.0dp" android:layout_height="112.0dp" android:layout_marginBottom="-2.0dp">
+        <LinearLayout android:gravity="center|bottom" android:layout_gravity="center|bottom" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.qwerjk.better_text.MagicTextView android:textSize="38.0dp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tvLularDateBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-2.0dp" android:text="20" qwerjk:outerShadowColor="#000000" qwerjk:outerShadowDx="0.0" qwerjk:outerShadowDy="3.0" qwerjk:outerShadowRadius="2.0" />
+            <ImageView android:gravity="center" android:background="@drawable/lunar_line" android:layout_width="45.0dp" android:layout_height="wrap_content" android:layout_marginTop="-4.0dp" />
+            <TextView android:textSize="20.0dp" android:textStyle="bold" android:textColor="#00ffff" android:layout_gravity="center_horizontal" android:id="@id/tvLularDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-4.0dp" android:text="8" android:shadowColor="#000000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="2.0" />
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="16.0dp" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_gravity="center|top" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="bottom" android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="50.0dp">
+        <LinearLayout android:layout_gravity="center|top" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:baselineAligned="false">
+            <LinearLayout android:gravity="top" android:layout_gravity="center|top" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="17.0sp" android:gravity="center" android:layout_gravity="center" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ngày" style="@style/lunar_white" />
+                <TextView android:textSize="17.0sp" android:gravity="center" android:layout_gravity="center" android:id="@id/tvLularDayStrBar" android:padding="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Đinh Dậu" style="@style/lunar_green" />
+                <ImageView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:src="@drawable/white_line" />
+                <TextView android:textSize="17.0sp" android:layout_gravity="center_horizontal" android:id="@id/tvLularTimeBar" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:text="00:00:00" style="@style/lunar_cyan" />
+            </LinearLayout>
+            <LinearLayout android:gravity="bottom" android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <LinearLayout android:layout_gravity="center|top" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="17.0sp" android:gravity="center" android:layout_gravity="center" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tháng" style="@style/lunar_white" />
+                <TextView android:textSize="17.0sp" android:gravity="center" android:layout_gravity="center" android:id="@id/tvLularMonthStrBar" android:padding="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bính Tuất" style="@style/lunar_green" />
+                <ImageView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:src="@drawable/white_line" />
+                <TextView android:textSize="17.0sp" android:gravity="center" android:id="@id/tvLularMonthYearBar" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:text="8/2017" style="@style/lunar_cyan" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/llLunarZodiac" android:background="#60505050" android:layout_width="match_parent" android:layout_height="20.0dp">
+            <ImageView android:gravity="right|top" android:layout_gravity="right|top" android:id="@id/imgZodiacDay1" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="2.0dp" android:layout_marginRight="3.0dp" android:src="@drawable/star_yellow" />
+            <TextView android:gravity="center" android:id="@id/tvZodiacHours" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Giờ Hoàng Đạo:" style="@style/lunar_zodiac" />
+            <ImageView android:gravity="left|top" android:layout_gravity="left|top" android:id="@id/imgZodiacDay2" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginLeft="3.0dp" android:layout_marginTop="2.0dp" android:src="@drawable/star_yellow" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

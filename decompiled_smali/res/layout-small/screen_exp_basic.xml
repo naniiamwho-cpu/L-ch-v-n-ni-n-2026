@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/llSlidemenuitem" android:background="@drawable/slider_main_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/linearMucLuc" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:background="@drawable/slider_item_selector" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:onClick="onClickDayDetail">
+                <Button android:id="@id/btDayDetail" android:background="#00000000" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/menu_detail" android:drawableLeft="@drawable/icon01_detail" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/shaddow_bold_white" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:background="@drawable/slider_item_selector" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:onClick="onClickMonthCalendar">
+                <Button android:id="@id/btnMonthCalendar" android:background="#00000000" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/menu_month" android:drawableLeft="@drawable/icon03_month_view" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/shaddow_bold_white" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:background="@drawable/slider_item_selector" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:onClick="onClickChangeDate">
+                <Button android:id="@id/btChangeDate" android:background="#00000000" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/menu_change_date" android:drawableLeft="@drawable/icon02_changedate" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/shaddow_bold_white" />
+            </LinearLayout>
+            <LinearLayout android:background="@drawable/slider_item_selector" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:onClick="onClickPray">
+                <Button android:id="@id/btnPray" android:background="#00000000" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/menu_pray" android:drawableLeft="@drawable/icon04_pray" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/shaddow_bold_white" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:gravity="center" android:background="@drawable/slider_top_bg" android:layout_width="match_parent" android:layout_height="8.0dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:id="@id/slideBasicHoroscopeYear" android:background="@drawable/slider_item_selector_blue" android:paddingLeft="@dimen/slide_menu_padding_left" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/horoscope_year" android:drawableLeft="@drawable/slide_icon_hs_year" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_item" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/ivHsYearNew" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/space_5dp" android:src="@drawable/icon_new" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/slideBasicBiorhythm" android:background="@drawable/slider_item_selector_blue" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tvBiorhythm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/biorhythm" android:drawableLeft="@drawable/slide_icon_biorhythm" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_item" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:id="@id/slideBasicGoingOut" android:background="@drawable/slider_item_selector_blue" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/going_out" android:drawableLeft="@drawable/slide_icon_goingout" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_item" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:id="@id/slideBasicZodiac12" android:background="@drawable/slider_item_selector_blue" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/zodiac12" android:drawableLeft="@drawable/slide_icon_zodiac12" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_item" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:id="@id/slideBasicHoroscope" android:background="@drawable/slider_item_selector_blue" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tvCamNang_slidingmenu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/horoscope" android:drawableLeft="@drawable/slide_icon_horoscope" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_item" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:id="@id/slideBasicSetting" android:background="@drawable/slider_item_selector_blue" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/setting" android:drawableLeft="@drawable/slide_icon_setting" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_item" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" " android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:id="@id/slideBasicEmail" android:background="@drawable/slider_item_selector_blue" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/email" android:drawableLeft="@drawable/slide_icon_email" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_item" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:id="@id/slideBasicAbout" android:background="@drawable/slider_item_selector_blue" android:paddingLeft="@dimen/slide_menu_margin" android:paddingTop="@dimen/slide_menu_padding" android:paddingBottom="@dimen/slide_menu_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/infor" android:drawableLeft="@drawable/slide_icon_info" android:drawablePadding="@dimen/slide_menu_text_margin" style="@style/slide_item" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="2.0dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/zegome/app/lichvannien/note/u;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/zegome/app/lichvannien/note/MyEditText$a;
+
+
+# instance fields
+.field public final synthetic a:Lcom/zegome/app/lichvannien/note/NoteEditActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/zegome/app/lichvannien/note/NoteEditActivity;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/zegome/app/lichvannien/note/u;->a:Lcom/zegome/app/lichvannien/note/NoteEditActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onDismiss()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/zegome/app/lichvannien/note/u;->a:Lcom/zegome/app/lichvannien/note/NoteEditActivity;
+
+    invoke-static {v0}, Lcom/zegome/app/lichvannien/note/NoteEditActivity;->n5(Lcom/zegome/app/lichvannien/note/NoteEditActivity;)V
+
+    return-void
+.end method

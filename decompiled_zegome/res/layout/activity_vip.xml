@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_v2" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/header_shape_top" android:background="@drawable/shape_top" android:paddingLeft="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="50.0dp" android:paddingStart="8.0dp">
+        <RelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/vip_layout_transaction" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+            <ImageView android:id="@id/vip_im_transaction" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_history" android:layout_centerHorizontal="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h5_dp" android:textColor="@color/white" android:gravity="center" android:id="@id/vip_tv_transaction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lịch sử" android:layout_below="@id/vip_im_transaction" android:layout_centerInParent="true" app:fontName="@string/font_times" app:useFont="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/vip_layout_user" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+            <ImageView android:id="@id/vip_im_avatar" android:background="@drawable/shape_stroke_advance_icon" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/user_anonymous" android:scaleType="fitXY" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h6_dp" android:textColor="@color/white" android:id="@id/vip_tv_vip" android:background="@drawable/shape_round_vip_feature" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-10.0dp" android:text="VIP" android:layout_toRightOf="@id/vip_im_avatar" android:layout_alignTop="@id/vip_im_avatar" android:layout_marginStart="-10.0dp" android:layout_toEndOf="@id/vip_im_avatar" app:fontName="@string/font_times_bold" app:useFont="true" />
+        </RelativeLayout>
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h15" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nâng cấp VIP" android:layout_centerInParent="true" app:fontName="@string/font_times_bold" app:useFont="true" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/vip_layout_zepoint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="50.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+            <ImageView android:id="@id/vip_im_zepoint" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_zepoint" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h3_dp" android:textColor="@color/white" android:id="@id/vip_tv_zepoint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" app:fontName="@string/font_times_bold" app:useFont="true" />
+        </LinearLayout>
+    </RelativeLayout>
+    <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/header_line_height" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/vip_recyclerview_skus" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <include layout="@layout/layout_base_send_progress" />
+    </RelativeLayout>
+</LinearLayout>

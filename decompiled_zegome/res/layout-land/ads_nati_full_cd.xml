@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/ads_nati_full_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/ads_nati_full_countdown_container" android:background="@drawable/ads_bt_bg_close" android:visibility="gone" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginLeft="24.0dp" android:layout_marginTop="32.0dp" android:layout_marginRight="24.0dp" android:layout_alignParentEnd="true" android:layout_marginHorizontal="24.0dp">
+        <ImageView android:layout_gravity="center" android:id="@id/ads_nati_full_im_close" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ads_ic_baseline_close_24" android:contentDescription="@string/ads_des_icon" app:tint="@color/ads_color_black_60" />
+        <ImageView android:layout_gravity="center" android:id="@id/ads_nati_full_im_close_ex" android:visibility="gone" android:layout_width="5.0dp" android:layout_height="5.0dp" android:contentDescription="@string/ads_des_icon" />
+        <TextView android:textSize="16.0dp" android:textStyle="bold" android:textColor="@color/ads_color_black_60" android:layout_gravity="center" android:id="@id/ads_nati_full_tv_countdown" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ads_nati_full_layout_num_of_ads" android:padding="12.0dp" android:paddingTop="8.0dp" android:visibility="gone" android:layout_width="240.0dp" android:layout_height="80.0dp" android:layout_alignParentBottom="true" android:layout_marginEnd="12.0dp" android:layout_alignParentEnd="true">
+        <ProgressBar android:id="@id/ads_nati_full_progress" android:layout_width="match_parent" android:layout_height="6.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:max="100" android:progress="30" android:indeterminate="false" android:progressDrawable="@drawable/ads_bg_progress" android:layout_marginHorizontal="5.0dp" style="?android:progressBarStyleHorizontal" />
+        <TextView android:textSize="@dimen/ads_text_size_h4_dp" android:textColor="@color/ads_color_grey" android:ellipsize="end" android:id="@id/ads_nati_full_tv_num_of_ads" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="6.0dp" android:text="" android:maxLines="1" android:textAllCaps="false" />
+    </LinearLayout>
+</RelativeLayout>

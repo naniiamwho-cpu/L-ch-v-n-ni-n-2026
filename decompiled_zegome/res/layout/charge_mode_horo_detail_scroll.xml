@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/charge_mode_horoscope_daily_lead_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:shadowColor="#ff000000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+        <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/charge_mode_horoscope_daily_detail_title_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:shadowColor="#ff000000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+        <com.zegome.support.widget.ZTextView android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/charge_mode_horoscope_daily_detail_content_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:shadowColor="#ff000000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="3.0" app:fontName="@string/font_times_bold" app:useFont="true" />
+    </LinearLayout>
+</ScrollView>

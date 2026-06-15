@@ -1,0 +1,19 @@
+version: 3.0.2
+apkFileName: Lich+Van+Nien+-+Lịch+VN+2026_17.7_APKPure.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 19
+  targetSdkVersion: 35
+versionInfo:
+  versionCode: 217
+  versionName: 17.7
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- jpg
+- png
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm

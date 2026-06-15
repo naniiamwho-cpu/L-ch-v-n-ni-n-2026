@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/widget_black_bg" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="top" android:orientation="vertical" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="match_parent" android:layout_height="46.0dp">
+            <Button android:gravity="center" android:id="@id/wm_prev" android:background="@drawable/selector_menu_bg" android:paddingLeft="10.0dp" android:paddingRight="0.0dp" android:layout_width="50.0dp" android:layout_height="match_parent" android:drawableLeft="@drawable/widget_xg_left" android:drawableStart="@drawable/widget_xg_left" android:paddingStart="10.0dp" android:paddingEnd="0.0dp" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/wm_month_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="THÁNG 1/2017" android:layout_weight="1.0" />
+            <Button android:id="@id/wm_next" android:background="@drawable/selector_menu_bg" android:paddingLeft="0.0dp" android:paddingRight="10.0dp" android:layout_width="50.0dp" android:layout_height="match_parent" android:drawableRight="@drawable/widget_xg_right" android:drawableEnd="@drawable/widget_xg_right" android:paddingStart="0.0dp" android:paddingEnd="10.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@color/white" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center_vertical" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T2" android:layout_weight="1.0" />
+                <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T3" android:layout_weight="1.0" />
+                <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T4" android:layout_weight="1.0" />
+                <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T5" android:layout_weight="1.0" />
+                <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T6" android:layout_weight="1.0" />
+                <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/sunday" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T7" android:layout_weight="1.0" />
+                <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/red" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CN" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <FrameLayout android:id="@id/wm_0" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar0" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao0" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao0" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note0" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today0" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_1" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar1" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao1" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao1" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note1" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today1" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_2" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar2" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao2" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao2" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note2" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today2" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_3" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar3" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao3" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao3" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note3" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today3" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_4" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar4" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao4" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao4" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note4" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today4" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_5" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/sunday" android:gravity="center" android:id="@id/wm_solar5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar5" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao5" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao5" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note5" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today5" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_6" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/red" android:gravity="center" android:id="@id/wm_solar6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar6" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao6" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao6" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note6" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today6" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_weight="1.0">
+                <FrameLayout android:id="@id/wm_7" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar7" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao7" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao7" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note7" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today7" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_8" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar8" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao8" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao8" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note8" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today8" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_9" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar9" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao9" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao9" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note9" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today9" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_10" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar10" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao10" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao10" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note10" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today10" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_11" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar11" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar11" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar11" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao11" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao11" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note11" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today11" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_12" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/sunday" android:gravity="center" android:id="@id/wm_solar12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar12" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao12" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao12" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note12" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today12" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_13" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/red" android:gravity="center" android:id="@id/wm_solar13" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar13" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar13" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao13" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao13" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note13" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today13" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_weight="1.0">
+                <FrameLayout android:id="@id/wm_14" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar14" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar14" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar14" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao14" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao14" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note14" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today14" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_15" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar15" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar15" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar15" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao15" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao15" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note15" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today15" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_16" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar16" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao16" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao16" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note16" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today16" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_17" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar17" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar17" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar17" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao17" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao17" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note17" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today17" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_18" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar18" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar18" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar18" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao18" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao18" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note18" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today18" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_19" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/sunday" android:gravity="center" android:id="@id/wm_solar19" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar19" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar19" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao19" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao19" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note19" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today19" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_20" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/red" android:gravity="center" android:id="@id/wm_solar20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar20" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao20" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao20" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note20" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today20" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_weight="1.0">
+                <FrameLayout android:id="@id/wm_21" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar21" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar21" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar21" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao21" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao21" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note21" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today21" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_22" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar22" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar22" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar22" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao22" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao22" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note22" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today22" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_23" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar23" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar23" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar23" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao23" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao23" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note23" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today23" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_24" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar24" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar24" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar24" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao24" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao24" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note24" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today24" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_25" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar25" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar25" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar25" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao25" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao25" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note25" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today25" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_26" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/sunday" android:gravity="center" android:id="@id/wm_solar26" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar26" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar26" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao26" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao26" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note26" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today26" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_27" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/red" android:gravity="center" android:id="@id/wm_solar27" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar27" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar27" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao27" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao27" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note27" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today27" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_weight="1.0">
+                <FrameLayout android:id="@id/wm_28" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar28" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar28" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar28" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao28" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao28" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note28" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today28" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_29" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar29" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar29" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar29" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao29" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao29" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note29" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today29" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_30" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar30" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao30" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao30" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note30" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today30" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_31" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar31" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar31" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar31" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao31" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao31" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note31" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today31" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_32" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar32" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar32" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar32" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao32" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao32" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note32" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today32" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_33" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/sunday" android:gravity="center" android:id="@id/wm_solar33" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar33" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar33" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao33" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao33" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note33" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today33" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_34" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/red" android:gravity="center" android:id="@id/wm_solar34" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar34" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar34" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao34" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao34" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note34" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today34" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_weight="1.0">
+                <FrameLayout android:id="@id/wm_35" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar35" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar35" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar35" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao35" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao35" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note35" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today35" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_36" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar36" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar36" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar36" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao36" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao36" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note36" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today36" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_37" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar37" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar37" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar37" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao37" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao37" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note37" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today37" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_38" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar38" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar38" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar38" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao38" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao38" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note38" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today38" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_39" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/wm_solar39" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar39" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar39" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao39" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao39" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note39" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today39" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_40" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/sunday" android:gravity="center" android:id="@id/wm_solar40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar40" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao40" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao40" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note40" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today40" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/wm_41" android:background="#11000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/red" android:gravity="center" android:id="@id/wm_solar41" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_centerHorizontal="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/navy" android:gravity="center" android:id="@id/wm_lunar41" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="14/12" android:layout_below="@id/wm_solar41" />
+                    </RelativeLayout>
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hoangdao41" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hoangdao_small" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_hacdao41" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lunar_ic_hacdao_small" />
+                    <ImageView android:layout_gravity="right|top" android:id="@id/wm_note41" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_note" />
+                    <ImageView android:layout_gravity="left|top" android:id="@id/wm_today41" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_today_bg" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/shape_opacity_white" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h2" android:textStyle="bold" android:textColor="@color/yellow_500" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Xếp hạng đánh giá" app:fontName="@string/font_times_bold" app:useFont="true" />
+        <com.zegome.support.widget.ZTextView android:textSize="@dimen/text_size_h4" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="(Tốt hơn từ trên xuống)" app:fontName="@string/font_times_italic" app:useFont="true" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/xemtuoi_kethon_detail_recyclerview" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/layout_roll_wheel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.zegome.support.widget.roll.RollView android:id="@id/layout_roll_wheel_day" android:paddingLeft="2.0dp" android:paddingTop="5.0dp" android:paddingRight="2.0dp" android:paddingBottom="5.0dp" android:visibility="visible" android:layout_width="60.0dp" android:layout_height="110.0dp" />
+    <com.zegome.support.widget.roll.RollView android:id="@id/layout_roll_wheel_month" android:paddingLeft="2.0dp" android:paddingTop="5.0dp" android:paddingRight="2.0dp" android:paddingBottom="5.0dp" android:visibility="visible" android:layout_width="120.0dp" android:layout_height="110.0dp" />
+    <com.zegome.support.widget.roll.RollView android:id="@id/layout_roll_wheel_year" android:paddingLeft="2.0dp" android:paddingTop="5.0dp" android:paddingRight="2.0dp" android:paddingBottom="5.0dp" android:visibility="visible" android:layout_width="60.0dp" android:layout_height="110.0dp" />
+</LinearLayout>

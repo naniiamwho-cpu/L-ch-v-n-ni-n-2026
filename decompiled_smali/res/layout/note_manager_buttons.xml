@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:layout_gravity="left|bottom" android:id="@id/btnAdding" android:background="@drawable/icon_adding" android:layout_width="45.0dp" android:layout_height="45.0dp" android:layout_marginLeft="15.0dp" android:layout_marginBottom="0.0dp" android:onClick="onClickAdding" />
+    <Button android:layout_gravity="left|bottom" android:id="@id/btnSorting" android:background="@drawable/icon_note_sorting" android:layout_width="47.0dp" android:layout_height="45.0dp" android:layout_marginLeft="16.0dp" android:layout_marginBottom="0.0dp" android:onClick="onClickSorting" />
+    <TextView android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <Button android:layout_gravity="right|bottom" android:id="@id/btnCloudDownloading" android:background="@drawable/icon_cloud_down" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="0.0dp" android:onClick="onClickCloudDownload" />
+    <Button android:layout_gravity="right|bottom" android:id="@id/btnCloudUploading" android:background="@drawable/icon_cloud_up" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginRight="2.0dp" android:layout_marginBottom="0.0dp" android:onClick="onClickCloudUpload" />
+</LinearLayout>

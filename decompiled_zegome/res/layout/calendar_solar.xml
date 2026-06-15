@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/calendar_solar_im_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <FrameLayout android:background="@drawable/shape_calendar_day_grey" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:id="@id/calendar_solar_layout_content" android:paddingBottom="50.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/calendar_solar_layout_quote" android:background="@drawable/lich_solar_textbg" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="3.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/calendar_default_small_font" android:textColor="@color/calendar_default_blue" android:ellipsize="end" android:gravity="center" android:id="@id/calendar_solar_tv_quote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Người có đức thì không lẻ loi, tất có bạn cũng trọng đạo đức như mình. Đức bất cô, tất hữu tân." android:maxLines="4" android:layout_centerHorizontal="true" app:fontName="@string/font_times_italic" app:useFont="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/calendar_default_small_font" android:textColor="@color/red" android:id="@id/calendar_solar_tv_quote_author" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Khổng Tử" android:layout_below="@id/calendar_solar_tv_quote" android:layout_centerHorizontal="true" app:fontName="@string/font_times_italic" app:useFont="true" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/calendar_solar_layout_day_of_week" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layout_above="@id/calendar_solar_layout_quote">
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/calendar_solar_day_of_week" android:textColor="@color/z_violet" android:id="@id/calendar_solar_tv_day_of_week" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thứ Năm" android:layout_centerHorizontal="true" app:fontName="@string/font_times_bold" app:strokeColor="@color/white" app:strokeWidth="@dimen/calendar_stroke_header" app:useFont="true" app:useStroke="true" />
+            <com.zegome.support.widget.ZTextView android:textSize="@dimen/calendar_default_small_font" android:textStyle="italic" android:textColor="@color/red_700" android:ellipsize="end" android:gravity="center" android:id="@id/calendar_solar_tv_day_event" android:background="@drawable/lich_solar_textbg" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ngày thành lập Quân đội Nhân dân Việt Nam!" android:maxLines="5" android:layout_centerHorizontal="true" />
+        </LinearLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/calendar_solar_layout_day_of_week">
+            <RelativeLayout android:gravity="center_horizontal" android:id="@id/calendar_solar_layout_num_1" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/calendar_solar_im_num12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/n_blue2" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" android:layout_alignParentStart="true" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/calendar_solar_layout_num_2" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:gravity="right" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="0.5">
+                    <ImageView android:id="@id/calendar_solar_im_num1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/n_blue2" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_alignParentBottom="true" android:contentDescription="@string/des_icon" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <RelativeLayout android:gravity="left" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="0.5">
+                    <ImageView android:id="@id/calendar_solar_im_num2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/n_blue2" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_alignParentBottom="true" android:contentDescription="@string/des_icon" android:layout_alignParentStart="true" />
+                </RelativeLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>
